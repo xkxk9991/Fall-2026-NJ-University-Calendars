@@ -12,7 +12,7 @@ X-WR-CALDESC:Full Fall 2026 semester: welcome week\, campus life\, academic
  hed weekly.
 BEGIN:VEVENT
 UID:ru-n-fall2026newinternational-9af4619c70@nascentmaterials.com
-DTSTAMP:20260814T171701Z
+DTSTAMP:20260816T121526Z
 DTSTART:20260827T113000Z
 DTEND:20260827T210000Z
 SUMMARY:[MAJOR] RU-N - Fall 2026 New International Student Orientation - Da
@@ -29,7 +29,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ru-n-fall2026newinternational-46f2a67b61@nascentmaterials.com
-DTSTAMP:20260814T171701Z
+DTSTAMP:20260816T121526Z
 DTSTART:20260828T113000Z
 DTEND:20260828T210000Z
 SUMMARY:[MAJOR] RU-N - Fall 2026 New International Student Orientation - Da
@@ -45,7 +45,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ru-n-weeksofwelcome2026fullpr-18ef5ceb4d@nascentmaterials.com
-DTSTAMP:20260814T171701Z
+DTSTAMP:20260816T121526Z
 DTSTART;VALUE=DATE:20260831
 DTEND;VALUE=DATE:20260912
 SUMMARY:[MAJOR] RU-N - Weeks of Welcome 2026 (full program span)
@@ -63,7 +63,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ru-n-convocationfestival-0427e6a867@nascentmaterials.com
-DTSTAMP:20260814T171701Z
+DTSTAMP:20260816T121526Z
 DTSTART:20260831T193000Z
 DTEND:20260831T223000Z
 SUMMARY:[MAJOR] RU-N - Convocation & Festival
@@ -80,7 +80,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ru-n-firstdayofclassesfall202-1049905c77@nascentmaterials.com
-DTSTAMP:20260814T171701Z
+DTSTAMP:20260816T121526Z
 DTSTART;VALUE=DATE:20260901
 DTEND;VALUE=DATE:20260902
 SUMMARY:[MAJOR] RU-N - First Day of Classes - Fall 2026
@@ -95,7 +95,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ru-n-midnightmadnessnight1-704b7fd06c@nascentmaterials.com
-DTSTAMP:20260814T171701Z
+DTSTAMP:20260816T121526Z
 DTSTART:20260904T010000Z
 DTEND:20260904T040000Z
 SUMMARY:[minor] RU-N - Midnight Madness (Night 1)
@@ -111,7 +111,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ru-n-midnightmadnessnight2-42dd5b6ea6@nascentmaterials.com
-DTSTAMP:20260814T171701Z
+DTSTAMP:20260816T121526Z
 DTSTART:20260905T010000Z
 DTEND:20260905T040000Z
 SUMMARY:[minor] RU-N - Midnight Madness (Night 2)
@@ -124,29 +124,36 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:ru-n-runresourcefair-15ef906ddf@nascentmaterials.com
-DTSTAMP:20260814T171701Z
-DTSTART:20260907T153000Z
-DTEND:20260907T170000Z
+UID:ru-n-runresourcefair-bf4caf58ff@nascentmaterials.com
+DTSTAMP:20260816T121526Z
+DTSTART:20260902T183000Z
+DTEND:20260902T195000Z
 SUMMARY:[MAJOR] RU-N - RU-N Resource Fair
 LOCATION:Samuels Plaza\, 350 Martin Luther King Jr Blvd\, Newark NJ 07102 (
  outdoor)
 DESCRIPTION:SCALE: MAJOR\n\nStudents learn about campus resources and conne
  ct with the staff and students supporting them. Table-based\, outdoor\, hi
- gh foot traffic. WARNING: listed for Mon Sep 7\, which the registrar's cal
- endar shows as Labor Day with offices closed - one of the two is likely to
-  shift. Verify before committing.\n\nOUTREACH NOTE: TOP TABLING TARGET. Ex
- ternal parties submit a Table Request Form to events@newark.rutgers.edu. C
- ertificate of Insurance naming Rutgers is required. Lead time is already t
- ight.\n\nSOURCE: https://events.newark.rutgers.edu/event/ru-n-resource-fai
- r\n\n(Compiled 2026-08-10. Verify before acting.)
+ gh foot traffic. MOVED 2026-08-16 from Mon Sep 7 to Wed Sep 2. RaiderLink 
+ (the system of record\, event id 377995\, hosted by SOAR with New Student 
+ & Family Programs) lists Wed Sep 2 only\, 92 registered. The Localist mirr
+ or at events.newark.rutgers.edu carries the same event as a recurring seri
+ es with a second instance on Mon Sep 7 - which the registrar shows as Labo
+ r Day with all offices closed. Treated as an orphaned Localist recurrence.
+  SECOND DATA ERROR\, unresolved: both sources print the start as 2:30 AM a
+ gainst a 3:50 PM end\; 2:30 PM is entered here as the only reading consist
+ ent with the end time and with the historic 11:30am-12:50pm / 2:30-3:50pm 
+ slots.\n\nOUTREACH NOTE: TOP TABLING TARGET. External parties submit a Tab
+ le Request Form to events@newark.rutgers.edu. Certificate of Insurance nam
+ ing Rutgers is required. Lead time is already tight.\n\nSOURCE: https://ev
+ ents.newark.rutgers.edu/event/ru-n-resource-fair\n\n(Compiled 2026-08-10. 
+ Verify before acting.)
 CATEGORIES:RU-N\,MAJOR
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ru-n-monarchwelcome-f4e3d2112f@nascentmaterials.com
-DTSTAMP:20260814T171701Z
+DTSTAMP:20260816T121526Z
 DTSTART:20260908T220000Z
 DTEND:20260909T000000Z
 SUMMARY:[minor] RU-N - Monarch Welcome
@@ -162,7 +169,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ru-n-popupfarmersmarket-227119272d@nascentmaterials.com
-DTSTAMP:20260814T171701Z
+DTSTAMP:20260816T121526Z
 DTSTART:20260909T150000Z
 DTEND:20260909T180000Z
 SUMMARY:[minor] RU-N - Pop-Up Farmers Market
@@ -177,7 +184,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ru-n-studentorganizationshowc-6e2cc89a9f@nascentmaterials.com
-DTSTAMP:20260814T171701Z
+DTSTAMP:20260816T121526Z
 DTSTART:20260909T183000Z
 DTEND:20260909T195000Z
 SUMMARY:[MAJOR] RU-N - Student Organization Showcase
@@ -195,7 +202,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ru-n-rainbowwelcome-80622ef7a4@nascentmaterials.com
-DTSTAMP:20260814T171701Z
+DTSTAMP:20260816T121526Z
 DTSTART:20260909T220000Z
 DTEND:20260910T000000Z
 SUMMARY:[minor] RU-N - Rainbow Welcome
@@ -210,7 +217,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ru-n-fall2026raidercareerandi-9c63b483b9@nascentmaterials.com
-DTSTAMP:20260814T171701Z
+DTSTAMP:20260816T121526Z
 DTSTART:20261014T150000Z
 DTEND:20261014T200000Z
 SUMMARY:[MAJOR] RU-N - Fall 2026 Raider Career and Internship Fair
@@ -228,13 +235,15 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ru-n-labordayuniversityclosed-1094419a23@nascentmaterials.com
-DTSTAMP:20260814T171701Z
+DTSTAMP:20260816T121526Z
 DTSTART;VALUE=DATE:20260907
 DTEND;VALUE=DATE:20260908
 SUMMARY:[MAJOR] RU-N - Labor Day - University Closed
 LOCATION:Rutgers-Newark
-DESCRIPTION:SCALE: MAJOR\n\nUniversity offices closed. NOTE: the RU-N Resou
- rce Fair is listed for this same day - one of the two is wrong.\n\nSOURCE:
+DESCRIPTION:SCALE: MAJOR\n\nUniversity offices closed. RESOLVED 2026-08-16:
+  the RU-N Resource Fair that was listed for this same day has been moved t
+ o Wed Sep 2 to match RaiderLink\, the system of record. The Sep 7 listing 
+ survives only on the Localist mirror as an orphaned recurrence.\n\nSOURCE:
   https://myrun.newark.rutgers.edu/f26\n\n(Compiled 2026-08-10. Verify befo
  re acting.)
 CATEGORIES:RU-N\,MAJOR
@@ -243,7 +252,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ru-n-lastdaytoaddaclassdropwi-2c03836e5c@nascentmaterials.com
-DTSTAMP:20260814T171701Z
+DTSTAMP:20260816T121526Z
 DTSTART;VALUE=DATE:20260910
 DTEND;VALUE=DATE:20260911
 SUMMARY:[MAJOR] RU-N - Last day to ADD a class / drop without a W
@@ -257,7 +266,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ru-n-lastdaytowithdrawwithawg-b9157d34b4@nascentmaterials.com
-DTSTAMP:20260814T171701Z
+DTSTAMP:20260816T121526Z
 DTSTART;VALUE=DATE:20261026
 DTEND;VALUE=DATE:20261027
 SUMMARY:[MAJOR] RU-N - Last day to withdraw with a W grade
@@ -271,7 +280,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ru-n-spring2027registrationop-73f52c54cd@nascentmaterials.com
-DTSTAMP:20260814T171701Z
+DTSTAMP:20260816T121526Z
 DTSTART;VALUE=DATE:20261105
 DTEND;VALUE=DATE:20261114
 SUMMARY:[minor] RU-N - Spring 2027 registration opens
@@ -286,7 +295,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ru-n-thanksgivingrecess-aa2087bc74@nascentmaterials.com
-DTSTAMP:20260814T171701Z
+DTSTAMP:20260816T121526Z
 DTSTART;VALUE=DATE:20261126
 DTEND;VALUE=DATE:20261130
 SUMMARY:[MAJOR] RU-N - Thanksgiving Recess
@@ -300,7 +309,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ru-n-lastdayofclasses-40a0dbcf5b@nascentmaterials.com
-DTSTAMP:20260814T171701Z
+DTSTAMP:20260816T121526Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:[MAJOR] RU-N - Last Day of Classes
@@ -314,7 +323,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ru-n-readingdays-aa7a5bcbd5@nascentmaterials.com
-DTSTAMP:20260814T171701Z
+DTSTAMP:20260816T121526Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261215
 SUMMARY:[minor] RU-N - Reading Days
@@ -328,7 +337,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ru-n-finalexamperiod-31849c19f9@nascentmaterials.com
-DTSTAMP:20260814T171701Z
+DTSTAMP:20260816T121526Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261223
 SUMMARY:[MAJOR] RU-N - Final Exam Period
@@ -343,7 +352,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ru-n-aminataabbeylincolnssong-e2f2a0cd1f@nascentmaterials.com
-DTSTAMP:20260814T171701Z
+DTSTAMP:20260816T121526Z
 DTSTART:20260924T180000Z
 DTEND:20260924T200000Z
 SUMMARY:[MAJOR] RU-N - Aminata: Abbey Lincoln's Song of Faith - author talk
@@ -360,7 +369,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ru-n-agentsofchangeleadership-07a92bafb6@nascentmaterials.com
-DTSTAMP:20260814T171701Z
+DTSTAMP:20260816T121526Z
 DTSTART:20260925T130000Z
 DTEND:20260925T210000Z
 SUMMARY:[MAJOR] RU-N - Agents of Change leadership retreat
@@ -375,7 +384,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ru-n-leadershipbrunchmonthly-c680daddb7@nascentmaterials.com
-DTSTAMP:20260814T171701Z
+DTSTAMP:20260816T121526Z
 DTSTART:20261002T140000Z
 DTEND:20261002T180000Z
 SUMMARY:[minor] RU-N - Leadership bRU-Nch (monthly)
@@ -390,7 +399,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ru-n-firstyearleadershipretre-f7521f6e6d@nascentmaterials.com
-DTSTAMP:20260814T171701Z
+DTSTAMP:20260816T121526Z
 DTSTART;VALUE=DATE:20261009
 DTEND;VALUE=DATE:20261012
 SUMMARY:[minor] RU-N - First Year Leadership Retreat: Navigating Your Poten
@@ -405,7 +414,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ru-n-homecomingmenssoccervsro-062aa74505@nascentmaterials.com
-DTSTAMP:20260814T171701Z
+DTSTAMP:20260816T121526Z
 DTSTART:20261024T180000Z
 DTEND:20261024T200000Z
 SUMMARY:[MAJOR] RU-N - Homecoming: Men's Soccer vs Rowan
@@ -421,7 +430,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ru-n-basicneedsexpo-220574c323@nascentmaterials.com
-DTSTAMP:20260814T171701Z
+DTSTAMP:20260816T121526Z
 DTSTART:20261117T170000Z
 DTEND:20261117T200000Z
 SUMMARY:[MAJOR] RU-N - Basic Needs Expo
@@ -437,7 +446,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ru-n-farmersmarketmonthlyseri-3e5b405b3f@nascentmaterials.com
-DTSTAMP:20260814T171701Z
+DTSTAMP:20260816T121526Z
 DTSTART:20260916T183000Z
 DTEND:20260916T200000Z
 SUMMARY:[minor] RU-N - Farmers Market (monthly series)
@@ -452,7 +461,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ru-n-freshrootsfreeproducedis-119a9281bd@nascentmaterials.com
-DTSTAMP:20260814T171701Z
+DTSTAMP:20260816T121526Z
 DTSTART:20260826T150000Z
 DTEND:20260826T180000Z
 RRULE:FREQ=WEEKLY;INTERVAL=2;BYDAY=WE;UNTIL=20261210T045959Z
@@ -468,7 +477,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ru-n-swapandshopfreethriftmon-9ea07fbebd@nascentmaterials.com
-DTSTAMP:20260814T171701Z
+DTSTAMP:20260816T121526Z
 DTSTART:20260917T160000Z
 DTEND:20260917T210000Z
 SUMMARY:[minor] RU-N - Swap and Shop free thrift (monthly)
@@ -482,7 +491,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ru-n-runtoleadmasterclassseri-0737e8d160@nascentmaterials.com
-DTSTAMP:20260814T171701Z
+DTSTAMP:20260816T121526Z
 DTSTART:20260917T183000Z
 DTEND:20260917T200000Z
 SUMMARY:[minor] RU-N - RU-N to Lead Masterclass Series
@@ -498,7 +507,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ru-n-deadlinecertificateofins-6d89cb1fbf@nascentmaterials.com
-DTSTAMP:20260814T171701Z
+DTSTAMP:20260816T121526Z
 DTSTART;VALUE=DATE:20260929
 DTEND;VALUE=DATE:20260930
 SUMMARY:[MAJOR] RU-N - [DEADLINE] Certificate of Insurance due for any RU-N
@@ -520,7 +529,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ru-n-prcctablingslotshowexter-919015da8c@nascentmaterials.com
-DTSTAMP:20260814T171701Z
+DTSTAMP:20260816T121526Z
 DTSTART;VALUE=DATE:20260901
 DTEND;VALUE=DATE:20260902
 SUMMARY:[minor] RU-N - PRCC tabling slots - how external access actually wo
@@ -539,6 +548,116 @@ DESCRIPTION:SCALE: minor\n\nPROCESS HAS CHANGED: the Office of Reservations
  tgers.edu/spaces/paul-robeson-campus-center/prcc-nsp-tablings\n\n(Compiled
   2026-08-10. Verify before acting.)
 CATEGORIES:RU-N\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ru-n-crexbravenblockpartyweek-fbb02390ca@nascentmaterials.com
+DTSTAMP:20260816T121526Z
+DTSTART:20260902T140000Z
+DTEND:20260902T160000Z
+SUMMARY:[minor] RU-N - CRE x Braven Block Party (Weeks of Welcome)
+LOCATION:Engelhard Hall\, CRE Multipurpose Room Suite 101
+DESCRIPTION:SCALE: minor\n\nSemester kickoff block party run by Career Reso
+ urces & Exploration with Braven.\n\nOUTREACH NOTE: Career-services-run - t
+ he office that also handles employer access.\n\nSOURCE: https://careers.ne
+ wark.rutgers.edu/events/2026/09/02/cre-x-braven-block-party-weeks-of-welco
+ me-fa26/\n\n(Compiled 2026-08-10. Verify before acting.)
+CATEGORIES:RU-N\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ru-n-mondayclassesmeetontuesd-b36b43f1a9@nascentmaterials.com
+DTSTAMP:20260816T121526Z
+DTSTART;VALUE=DATE:20260908
+DTEND;VALUE=DATE:20260909
+SUMMARY:[minor] RU-N - Monday classes meet on Tuesday
+LOCATION:Rutgers-Newark
+DESCRIPTION:SCALE: minor\n\nClass-day designation change making up the Labo
+ r Day Monday.\n\nSOURCE: https://myrun.newark.rutgers.edu/f26\n\n(Compiled
+  2026-08-10. Verify before acting.)
+CATEGORIES:RU-N\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ru-n-lastdaytowithdrawfromall-739c03c22b@nascentmaterials.com
+DTSTAMP:20260816T121526Z
+DTSTART;VALUE=DATE:20260914
+DTEND;VALUE=DATE:20260915
+SUMMARY:[minor] RU-N - Last day to withdraw from all classes - 100% refund
+LOCATION:Rutgers-Newark
+DESCRIPTION:SCALE: minor\n\nFull-refund withdrawal deadline.\n\nSOURCE: htt
+ ps://myrun.newark.rutgers.edu/f26\n\n(Compiled 2026-08-10. Verify before a
+ cting.)
+CATEGORIES:RU-N\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ru-n-wintersessionregistratio-b37cc10b6e@nascentmaterials.com
+DTSTAMP:20260816T121526Z
+DTSTART;VALUE=DATE:20261005
+DTEND;VALUE=DATE:20261006
+SUMMARY:[minor] RU-N - Winter Session registration begins
+LOCATION:Rutgers-Newark
+DESCRIPTION:SCALE: minor\n\nWinter Session registration opens.\n\nSOURCE: h
+ ttps://myrun.newark.rutgers.edu/f26\n\n(Compiled 2026-08-10. Verify before
+  acting.)
+CATEGORIES:RU-N\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ru-n-fridayclassesmeetonwedne-a35267e070@nascentmaterials.com
+DTSTAMP:20260816T121526Z
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261126
+SUMMARY:[minor] RU-N - Friday classes meet on Wednesday
+LOCATION:Rutgers-Newark
+DESCRIPTION:SCALE: minor\n\nClass-day designation change ahead of Thanksgiv
+ ing recess.\n\nSOURCE: https://myrun.newark.rutgers.edu/f26\n\n(Compiled 2
+ 026-08-10. Verify before acting.)
+CATEGORIES:RU-N\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ru-n-wintersessionbeginswinte-2089c1a43b@nascentmaterials.com
+DTSTAMP:20260816T121526Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20270101
+SUMMARY:[minor] RU-N - Winter Session begins / Winter Recess
+LOCATION:Rutgers-Newark
+DESCRIPTION:SCALE: minor\n\nWinter Session begins Dec 23\; winter recess ru
+ ns Dec 25 - Jan 18\, 2027.\n\nSOURCE: https://myrun.newark.rutgers.edu/f26
+ \n\n(Compiled 2026-08-10. Verify before acting.)
+CATEGORIES:RU-N\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ru-n-actionweeksofwelcomedayb-bcd88ee2b5@nascentmaterials.com
+DTSTAMP:20260816T121526Z
+DTSTART;VALUE=DATE:20260824
+DTEND;VALUE=DATE:20260825
+SUMMARY:[MAJOR] RU-N - [ACTION] Weeks of Welcome day-by-day schedule still 
+ unpublished
+LOCATION:Online
+DESCRIPTION:SCALE: MAJOR\n\nAs of 2026-08-16 the official Weeks of Welcome 
+ page still reads 'Stay tuned - the full calendar of events is coming soon!
+ '. Individual WoW events are trickling into RaiderLink one at a time rathe
+ r than landing as a block. Nothing is invented to fill the gap. Do NOT use
+  studentaffairs.newark.rutgers.edu/campus-life-events/student-life-leaders
+ hip/weeks-welcome - it still serves Fall 2025 content\, and myrun.newark.r
+ utgers.edu/wow-2 serves Fall 2023. Re-check www.newark.rutgers.edu/event/w
+ eeks-welcome.\n\nOUTREACH NOTE: 2025's schedule went live in early August\
+ , so this year is running late. No Homecoming\, Family Weekend\, Spirit We
+ ek\, Raider Madness or Destress Fest dates are published either.\n\nSOURCE
+ : https://www.newark.rutgers.edu/event/weeks-welcome\n\n(Compiled 2026-08-
+ 10. Verify before acting.)
+CATEGORIES:RU-N\,MAJOR
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
