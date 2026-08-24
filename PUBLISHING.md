@@ -9,7 +9,7 @@ You don't do anything. A Cowork scheduled task runs every Sunday morning, re-che
 1. **Sunday 08:01** — the scheduled task `nj-campus-calendars-weekly-refresh` fires.
 2. It re-researches the standing gaps, extends the data tables in `Project Resources/semester_events.py`, and regenerates all eight files with `Project Resources/gen_ics.py`.
 3. It validates with `Project Resources/validate_ics.py`, then runs `push-calendars.sh`, which validates again and pushes if anything changed or is still pending.
-3a. It confirms `git rev-list --count origin/main..HEAD` is `0`. If it isn't, the task tells you — that check is never suppressed.
+3a. It confirms `git rev-list --count origin/main..HEAD` is `0`. If it isn't, the task tells you — that check is never suppressed. The hourly launchd job below is the backstop if it still can't push.
 4. GitHub Pages redeploys within about a minute.
 5. Google refreshes external calendar subscriptions **roughly once every 24 hours**, sometimes less often. A Sunday morning update typically surfaces Monday or Tuesday. That's a Google limitation with no workaround.
 
@@ -20,7 +20,7 @@ The task is silent on a normal, fully-published run. It speaks up if the publish
 If you've changed something and want it live now:
 
 ```bash
-"/Users/xunkaichen/Desktop/Claude CoWork OS/Campus Outreach/Fall 2026 Calendars/github-repo/push-calendars.sh"
+"/Users/xunkaichen/nascent-calendars-repo/push-calendars.sh"
 ```
 
 It prints what it did and appends the same to `~/Library/Logs/campus-calendars-push.log`.
@@ -32,7 +32,7 @@ The failure mode worth knowing about: a commit gets made, the push fails, and no
 To check at any time:
 
 ```bash
-git -C "/Users/xunkaichen/Desktop/Claude CoWork OS/Campus Outreach/Fall 2026 Calendars/github-repo" fetch -q origin && git -C "/Users/xunkaichen/Desktop/Claude CoWork OS/Campus Outreach/Fall 2026 Calendars/github-repo" rev-list --count origin/main..HEAD
+git -C "/Users/xunkaichen/nascent-calendars-repo" fetch -q origin && git -C "/Users/xunkaichen/nascent-calendars-repo" rev-list --count origin/main..HEAD
 ```
 
 `0` means everything is published. Any other number is how many commits are sitting locally, unpublished — just run `push-calendars.sh` again and it will send them.
@@ -46,15 +46,31 @@ Both causes are now fixed:
 
 `push-calendars.sh` **refuses to push** if any calendar is missing, empty, truncated, missing its `BEGIN:`/`END:VCALENDAR` wrapper, has unbalanced event blocks, or has fewer `UID:` lines than events. A corrupt feed reaching subscribers is worse than a stale one — if validation fails, what's live stays the last known-good version and the error lands in the log.
 
-## Why there's no launchd job any more
+## The two-sided safety net
 
-There used to be an hourly `com.nascent.calendars-push` LaunchAgent, on the assumption that Claude couldn't reach github.com and something local had to do the pushing.
+Publishing is deliberately redundant, because each side fails differently.
 
-It never worked. This repo lives under `~/Desktop`, which macOS protects with TCC, and background launchd agents don't get access to it. Every run failed with `Operation not permitted` (status 126). Fixing it would have meant granting Full Disk Access to `/bin/bash` — a broad permission for one small job.
+**Side 1 — the Cowork task** researches, regenerates, validates, commits and pushes. Its weakness: Claude's sandbox loses network access to github.com intermittently. It was unreachable on 10 Aug, reachable on 11 Aug, unreachable on 16 and 24 Aug, reachable again that evening. Four flips in two weeks.
 
-It's also no longer needed: Claude's sandbox can reach github.com now and your `gh` credentials work, so the Sunday task pushes directly. The agent was unloaded and removed on 2026-08-11.
+**Side 2 — an hourly launchd job on this Mac** (`com.nascent.calendars-push`) runs the same script. Your Mac's network has never been the problem. If the task commits but can't push, this picks it up within the hour and publishes it. When there's nothing pending it exits in milliseconds.
 
-**The one trade-off:** Cowork scheduled tasks only run while the app is open. If Cowork is closed on Sunday morning, the refresh happens whenever you next launch it, not at 08:01. In practice that means the calendars update within a day or two of Sunday rather than exactly on it — which is well inside Google's own polling lag anyway.
+That is why the repo lives at `~/nascent-calendars-repo` and **not** under `~/Desktop`. macOS TCC denies background launchd agents access to Desktop, Documents and Downloads. The first version of this job did live on the Desktop and failed *every single run* for three months with `Operation not permitted`, status 126, while appearing to be installed. Moving the repo out is what makes the agent work without granting Full Disk Access to `/bin/bash`.
+
+A symlink at the old path (`Fall 2026 Calendars/github-repo`) still resolves for anything that has Desktop access, so existing references keep working.
+
+Check the agent:
+
+```bash
+launchctl list | grep calendars-push
+```
+
+Second column is the last exit status. `0` is healthy; `126` means TCC is blocking it again — check nothing has moved back under `~/Desktop`.
+
+To stop it:
+
+```bash
+launchctl unload ~/Library/LaunchAgents/com.nascent.calendars-push.plist
+```
 
 ## Turning on Pages (already done, for reference)
 
