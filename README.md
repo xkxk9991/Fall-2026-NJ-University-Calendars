@@ -74,4 +74,3 @@ UIDs are content-hashed from school + title + start date, so they stay stable ac
 Every event links to its source in the description field. Primary sources are the eight registrars' academic calendars, university event feeds (Localist at Rutgers–Newark, iCal feeds at Princeton), and career services pages.
 
 Compiled 2026-08-10. Last refreshed 2026-08-24.
-# test marker
