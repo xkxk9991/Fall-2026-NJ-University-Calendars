@@ -16,7 +16,7 @@ set -uo pipefail
 # from Desktop/Documents/Downloads, which is why the original hourly job only
 # ever produced "Operation not permitted". A symlink at the old Desktop path
 # keeps existing references working for anything that does have Desktop access.
-REPO="$HOME/nascent-calendars-repo"
+REPO="$HOME/fall-2026-calendars-repo"
 LOG="$HOME/Library/Logs/campus-calendars-push.log"
 EXPECTED_FILES=8
 

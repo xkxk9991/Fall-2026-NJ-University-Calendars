@@ -13,7 +13,7 @@
     <key>ProgramArguments</key>
     <array>
         <string>/bin/bash</string>
-        <string>/Users/xunkaichen/nascent-calendars-repo/push-calendars.sh</string>
+        <string>/Users/xunkaichen/fall-2026-calendars-repo/push-calendars.sh</string>
     </array>
 
     <!-- Every hour. The script exits in milliseconds when there is nothing to

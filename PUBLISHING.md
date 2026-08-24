@@ -20,7 +20,7 @@ The task is silent on a normal, fully-published run. It speaks up if the publish
 If you've changed something and want it live now:
 
 ```bash
-"/Users/xunkaichen/nascent-calendars-repo/push-calendars.sh"
+"/Users/xunkaichen/fall-2026-calendars-repo/push-calendars.sh"
 ```
 
 It prints what it did and appends the same to `~/Library/Logs/campus-calendars-push.log`.
@@ -32,7 +32,7 @@ The failure mode worth knowing about: a commit gets made, the push fails, and no
 To check at any time:
 
 ```bash
-git -C "/Users/xunkaichen/nascent-calendars-repo" fetch -q origin && git -C "/Users/xunkaichen/nascent-calendars-repo" rev-list --count origin/main..HEAD
+git -C "/Users/xunkaichen/fall-2026-calendars-repo" fetch -q origin && git -C "/Users/xunkaichen/fall-2026-calendars-repo" rev-list --count origin/main..HEAD
 ```
 
 `0` means everything is published. Any other number is how many commits are sitting locally, unpublished — just run `push-calendars.sh` again and it will send them.
@@ -54,7 +54,7 @@ Publishing is deliberately redundant, because each side fails differently.
 
 **Side 2 — an hourly launchd job on this Mac** (`com.nascent.calendars-push`) runs the same script. Your Mac's network has never been the problem. If the task commits but can't push, this picks it up within the hour and publishes it. When there's nothing pending it exits in milliseconds.
 
-That is why the repo lives at `~/nascent-calendars-repo` and **not** under `~/Desktop`. macOS TCC denies background launchd agents access to Desktop, Documents and Downloads. The first version of this job did live on the Desktop and failed *every single run* for three months with `Operation not permitted`, status 126, while appearing to be installed. Moving the repo out is what makes the agent work without granting Full Disk Access to `/bin/bash`.
+That is why the repo lives at `~/fall-2026-calendars-repo` and **not** under `~/Desktop`. macOS TCC denies background launchd agents access to Desktop, Documents and Downloads. The first version of this job did live on the Desktop and failed *every single run* for three months with `Operation not permitted`, status 126, while appearing to be installed. Moving the repo out is what makes the agent work without granting Full Disk Access to `/bin/bash`.
 
 A symlink at the old path (`Fall 2026 Calendars/github-repo`) still resolves for anything that has Desktop access, so existing references keep working.
 
