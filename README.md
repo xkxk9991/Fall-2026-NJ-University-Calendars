@@ -4,16 +4,16 @@ Eight subscribable calendars covering the full Fall 2026 semester at New Jersey 
 
 | School | File | Events |
 |---|---|---|
-| Rutgers–New Brunswick | `rutgers-new-brunswick.ics` | 86 |
-| Rutgers–Newark | `rutgers-newark.ics` | 40 |
-| NJIT | `njit.ics` | 56 |
-| Princeton | `princeton.ics` | 49 |
-| TCNJ | `tcnj.ics` | 43 |
-| Rider | `rider.ics` | 26 |
+| Rutgers–New Brunswick | `rutgers-new-brunswick.ics` | 87 |
+| Rutgers–Newark | `rutgers-newark.ics` | 57 |
+| NJIT | `njit.ics` | 62 |
+| Princeton | `princeton.ics` | 52 |
+| TCNJ | `tcnj.ics` | 59 |
+| Rider | `rider.ics` | 68 |
 | Essex County College | `essex-county-college.ics` | 20 |
-| Middlesex College | `middlesex-college.ics` | 31 |
+| Middlesex College | `middlesex-college.ics` | 33 |
 
-**351 events total** across eight schools, including 5 recurring series.
+**438 events total** across eight schools, including 5 recurring series.
 
 ## What's in them
 
@@ -55,9 +55,9 @@ Google names subscribed calendars after the URL. Click the three dots next to ea
 
 **Subscribed calendars are read-only.** You can't edit an event or add your own notes to one. If you need to annotate something, copy it to your own calendar first.
 
-**Coverage is uneven, by necessity.** Rider and Essex County College publish very little in advance — Rider had no day-by-day welcome week schedule and ECC had no events posted past August. Middlesex College published its first dated campus-life events on 2026-08-16 (New Student Week and HarvestFest); before that its calendar was academic dates and outreach access only. Where a schedule doesn't exist, there's no event here rather than a guess. Several entries are `[ACTION]` reminders to chase a school directly.
+**Coverage is uneven, by necessity.** Essex County College is the outlier — as of 2026-08-24 it still had nothing published past Aug 26, with classes starting Sep 2, so its calendar is academic dates and outreach access only. Rider published its full day-by-day welcome week on 2026-08-24 and is now well covered, though its named traditions (Cranberry Fest, Broncapalooza, Involvement Fair, Alumni & Family Day) and its fall career fair dates are all still unpublished. Involvement/activities fair dates remain unannounced at NJIT, Princeton, TCNJ and Middlesex. Where a schedule doesn't exist, there's no event here rather than a guess. Several entries are `[ACTION]` reminders to chase a school directly.
 
-**These update themselves.** A scheduled task re-checks all seven schools every Sunday morning and republishes here if anything changed. See [PUBLISHING.md](PUBLISHING.md). Subscribe once and you're done.
+**These update themselves.** A scheduled task re-checks all eight schools every Sunday morning and republishes here if anything changed. See [PUBLISHING.md](PUBLISHING.md). Subscribe once and you're done.
 
 ## Regenerating
 
@@ -71,6 +71,6 @@ UIDs are content-hashed from school + title + start date, so they stay stable ac
 
 ## Sources
 
-Every event links to its source in the description field. Primary sources are the seven registrars' academic calendars, university event feeds (Localist at Rutgers–Newark, iCal feeds at Princeton), career services pages, and individual ministry sites.
+Every event links to its source in the description field. Primary sources are the eight registrars' academic calendars, university event feeds (Localist at Rutgers–Newark, iCal feeds at Princeton), and career services pages.
 
-Compiled 2026-08-10.
+Compiled 2026-08-10. Last refreshed 2026-08-24.

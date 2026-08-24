@@ -12,7 +12,7 @@ X-WR-CALDESC:Full Fall 2026 semester: welcome week\, campus life\, academic
  hed weekly.
 BEGIN:VEVENT
 UID:tcnj-dropgoearlybelongingsdro-d2cb925e8b@nascentmaterials.com
-DTSTAMP:20260816T121526Z
+DTSTAMP:20260824T140948Z
 DTSTART;VALUE=DATE:20260814
 DTEND;VALUE=DATE:20260820
 SUMMARY:[minor] TCNJ - Drop & Go (early belongings drop-off)
@@ -26,7 +26,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tcnj-newstudentmoveinfreshmen-cbbadf8d99@nascentmaterials.com
-DTSTAMP:20260816T121526Z
+DTSTAMP:20260824T140948Z
 DTSTART:20260820T123000Z
 DTEND:20260820T173000Z
 SUMMARY:[MAJOR] TCNJ - New Student Move-In (freshmen / transfer / internati
@@ -42,7 +42,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tcnj-welcomeweekkickoffmeetin-a575023684@nascentmaterials.com
-DTSTAMP:20260816T121526Z
+DTSTAMP:20260824T140948Z
 DTSTART:20260820T180000Z
 DTEND:20260820T184500Z
 SUMMARY:[MAJOR] TCNJ - Welcome Week Kick-Off Meeting (All Students)
@@ -58,7 +58,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tcnj-commuterpizzadinner-96e7802463@nascentmaterials.com
-DTSTAMP:20260816T121526Z
+DTSTAMP:20260824T140948Z
 DTSTART:20260820T200000Z
 DTEND:20260820T220000Z
 SUMMARY:[minor] TCNJ - Commuter Pizza Dinner
@@ -73,7 +73,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tcnj-dinnerdayone-88e04b8929@nascentmaterials.com
-DTSTAMP:20260816T121526Z
+DTSTAMP:20260824T140948Z
 DTSTART:20260820T200000Z
 DTEND:20260820T230000Z
 SUMMARY:[minor] TCNJ - Dinner (Day One)
@@ -88,7 +88,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tcnj-mandatorycommunityfloorm-b4225e1c55@nascentmaterials.com
-DTSTAMP:20260816T121526Z
+DTSTAMP:20260824T140948Z
 DTSTART:20260820T210000Z
 DTEND:20260820T230000Z
 SUMMARY:[minor] TCNJ - MANDATORY Community Floor Meetings (Day One)
@@ -103,7 +103,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tcnj-breakfastdaytwo-53a1b599f7@nascentmaterials.com
-DTSTAMP:20260816T121526Z
+DTSTAMP:20260824T140948Z
 DTSTART:20260821T110000Z
 DTEND:20260821T130000Z
 SUMMARY:[minor] TCNJ - Breakfast (Day Two)
@@ -117,7 +117,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tcnj-mandatorysessiononebrave-39cfaa5325@nascentmaterials.com
-DTSTAMP:20260816T121526Z
+DTSTAMP:20260824T140948Z
 DTSTART:20260821T133000Z
 DTEND:20260821T191500Z
 SUMMARY:[MAJOR] TCNJ - MANDATORY Session One - 'Brave Enough to Belong'
@@ -142,7 +142,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tcnj-lunchdaytwo-f937cbdcb0@nascentmaterials.com
-DTSTAMP:20260816T121526Z
+DTSTAMP:20260824T140948Z
 DTSTART:20260821T150000Z
 DTEND:20260821T170000Z
 SUMMARY:[minor] TCNJ - Lunch (Day Two)
@@ -156,7 +156,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tcnj-mandatorysessiontwocanik-4b5ef2eda6@nascentmaterials.com
-DTSTAMP:20260816T121526Z
+DTSTAMP:20260824T140948Z
 DTSTART:20260821T163000Z
 DTEND:20260821T204000Z
 SUMMARY:[MAJOR] TCNJ - MANDATORY Session Two - 'Can I Kiss You?'
@@ -173,7 +173,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tcnj-dinnerdaytwo-aa471ec398@nascentmaterials.com
-DTSTAMP:20260816T121526Z
+DTSTAMP:20260824T140948Z
 DTSTART:20260821T200000Z
 DTEND:20260821T230000Z
 SUMMARY:[minor] TCNJ - Dinner (Day Two)
@@ -187,7 +187,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tcnj-mandatorycommunityfloorm-0da21df7e6@nascentmaterials.com
-DTSTAMP:20260816T121526Z
+DTSTAMP:20260824T140948Z
 DTSTART:20260821T210000Z
 DTEND:20260821T230000Z
 SUMMARY:[minor] TCNJ - MANDATORY Community Floor Meetings (Day Two)
@@ -202,7 +202,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tcnj-playfairpremeeting-88f8686d3b@nascentmaterials.com
-DTSTAMP:20260816T121526Z
+DTSTAMP:20260824T140948Z
 DTSTART:20260821T230000Z
 DTEND:20260821T233000Z
 SUMMARY:[minor] TCNJ - PlayFair Pre-Meeting
@@ -218,7 +218,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tcnj-playfair-684bec813e@nascentmaterials.com
-DTSTAMP:20260816T121526Z
+DTSTAMP:20260824T140948Z
 DTSTART:20260822T000000Z
 DTEND:20260822T020000Z
 SUMMARY:[MAJOR] TCNJ - PlayFair
@@ -233,7 +233,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tcnj-breakfastdaythree-b8a6c45c7e@nascentmaterials.com
-DTSTAMP:20260816T121526Z
+DTSTAMP:20260824T140948Z
 DTSTART:20260822T110000Z
 DTEND:20260822T130000Z
 SUMMARY:[minor] TCNJ - Breakfast (Day Three)
@@ -247,7 +247,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tcnj-roscoechellanewstudentpi-ee94a7602f@nascentmaterials.com
-DTSTAMP:20260816T121526Z
+DTSTAMP:20260824T140948Z
 DTSTART:20260822T200000Z
 DTEND:20260822T230000Z
 SUMMARY:[MAJOR] TCNJ - Roscoe-Chella: New Student Picnic
@@ -265,7 +265,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tcnj-mandatorycommunityfloorm-e859058ce5@nascentmaterials.com
-DTSTAMP:20260816T121526Z
+DTSTAMP:20260824T140948Z
 DTSTART:20260822T210000Z
 DTEND:20260822T230000Z
 SUMMARY:[minor] TCNJ - MANDATORY Community Floor Meetings (Day Three)
@@ -280,7 +280,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tcnj-brunchdayfour-dd0d1c405b@nascentmaterials.com
-DTSTAMP:20260816T121526Z
+DTSTAMP:20260824T140948Z
 DTSTART:20260823T140000Z
 DTEND:20260823T160000Z
 SUMMARY:[minor] TCNJ - Brunch (Day Four)
@@ -295,7 +295,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tcnj-mandatorysessionthreeabe-6798868257@nascentmaterials.com
-DTSTAMP:20260816T121526Z
+DTSTAMP:20260824T140948Z
 DTSTART:20260823T143000Z
 DTEND:20260823T184000Z
 SUMMARY:[MAJOR] TCNJ - MANDATORY Session Three - 'A Better High'
@@ -311,7 +311,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tcnj-returningstudentmovein-4be4ae5fb3@nascentmaterials.com
-DTSTAMP:20260816T121526Z
+DTSTAMP:20260824T140948Z
 DTSTART:20260823T160000Z
 DTEND:20260823T210000Z
 SUMMARY:[MAJOR] TCNJ - Returning Student Move-In
@@ -326,7 +326,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tcnj-dinnerdayfour-dbd9dab785@nascentmaterials.com
-DTSTAMP:20260816T121526Z
+DTSTAMP:20260824T140948Z
 DTSTART:20260823T200000Z
 DTEND:20260824T010000Z
 SUMMARY:[minor] TCNJ - Dinner (Day Four)
@@ -340,7 +340,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tcnj-mandatorycommunityfloorm-6851458d9f@nascentmaterials.com
-DTSTAMP:20260816T121526Z
+DTSTAMP:20260824T140948Z
 DTSTART:20260823T210000Z
 DTEND:20260823T230000Z
 SUMMARY:[minor] TCNJ - MANDATORY Community Floor Meetings (Day Four)
@@ -355,7 +355,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tcnj-academicwelcomeday-bf40abb308@nascentmaterials.com
-DTSTAMP:20260816T121526Z
+DTSTAMP:20260824T140948Z
 DTSTART:20260824T140000Z
 DTEND:20260824T200000Z
 SUMMARY:[MAJOR] TCNJ - Academic Welcome Day
@@ -373,7 +373,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tcnj-firstdayofclassesfall202-2a87ad5a0f@nascentmaterials.com
-DTSTAMP:20260816T121526Z
+DTSTAMP:20260824T140948Z
 DTSTART;VALUE=DATE:20260825
 DTEND;VALUE=DATE:20260826
 SUMMARY:[MAJOR] TCNJ - First Day of Classes - Fall 2026
@@ -387,7 +387,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tcnj-deadlinetcnjcareerfairre-fc8df033c1@nascentmaterials.com
-DTSTAMP:20260816T121526Z
+DTSTAMP:20260824T140948Z
 DTSTART;VALUE=DATE:20260904
 DTEND;VALUE=DATE:20260905
 SUMMARY:[MAJOR] TCNJ - [DEADLINE] TCNJ Career Fair regular registration end
@@ -405,7 +405,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tcnj-tcnjfallcareerandinterns-db86f294ab@nascentmaterials.com
-DTSTAMP:20260816T121526Z
+DTSTAMP:20260824T140948Z
 DTSTART:20260923T160000Z
 DTEND:20260923T190000Z
 SUMMARY:[MAJOR] TCNJ - TCNJ Fall Career and Internship Fair
@@ -425,7 +425,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tcnj-labordaynoclasses-3d918d7446@nascentmaterials.com
-DTSTAMP:20260816T121526Z
+DTSTAMP:20260824T140948Z
 DTSTART;VALUE=DATE:20260907
 DTEND;VALUE=DATE:20260908
 SUMMARY:[MAJOR] TCNJ - Labor Day - No Classes
@@ -440,7 +440,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tcnj-fallbreak-f5aca32418@nascentmaterials.com
-DTSTAMP:20260816T121526Z
+DTSTAMP:20260824T140948Z
 DTSTART;VALUE=DATE:20261005
 DTEND;VALUE=DATE:20261007
 SUMMARY:[MAJOR] TCNJ - Fall Break
@@ -454,7 +454,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tcnj-fall1stquarterends2ndqua-ae363c39ea@nascentmaterials.com
-DTSTAMP:20260816T121526Z
+DTSTAMP:20260824T140948Z
 DTSTART;VALUE=DATE:20261013
 DTEND;VALUE=DATE:20261015
 SUMMARY:[minor] TCNJ - Fall 1st quarter ends / 2nd quarter begins
@@ -469,7 +469,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tcnj-springsummer2027registra-a96f530f1e@nascentmaterials.com
-DTSTAMP:20260816T121526Z
+DTSTAMP:20260824T140948Z
 DTSTART;VALUE=DATE:20261103
 DTEND;VALUE=DATE:20261114
 SUMMARY:[minor] TCNJ - Spring/Summer 2027 registration
@@ -484,7 +484,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tcnj-thanksgivingbreak-0852e5b150@nascentmaterials.com
-DTSTAMP:20260816T121526Z
+DTSTAMP:20260824T140948Z
 DTSTART;VALUE=DATE:20261125
 DTEND;VALUE=DATE:20261128
 SUMMARY:[MAJOR] TCNJ - Thanksgiving Break
@@ -498,7 +498,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tcnj-lastdayofclassesundergra-a737dec8f7@nascentmaterials.com
-DTSTAMP:20260816T121526Z
+DTSTAMP:20260824T140948Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:[MAJOR] TCNJ - Last Day of Classes (undergraduate)
@@ -513,7 +513,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tcnj-readingdaysandfinalexams-c80da271a8@nascentmaterials.com
-DTSTAMP:20260816T121526Z
+DTSTAMP:20260824T140948Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261216
 SUMMARY:[MAJOR] TCNJ - Reading Days and Final Exams
@@ -529,7 +529,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tcnj-falldegreeconferral-a595324f12@nascentmaterials.com
-DTSTAMP:20260816T121526Z
+DTSTAMP:20260824T140948Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:[minor] TCNJ - Fall degree conferral
@@ -545,26 +545,30 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tcnj-homecomingandfamilyday-66ae96cf57@nascentmaterials.com
-DTSTAMP:20260816T121526Z
+DTSTAMP:20260824T140948Z
 DTSTART:20261010T133000Z
 DTEND:20261010T210000Z
 SUMMARY:[MAJOR] TCNJ - Homecoming and Family Day
 LOCATION:Sundial Lawn / Lions Stadium / Brower Student Center
-DESCRIPTION:SCALE: MAJOR\n\nSingle combined day: football\, women's soccer\
- , Concert on the Steps\, Homecoming Fest\, Lion Royalty at halftime. Alumn
- i Homecoming Fest tailgate runs roughly 12-4pm in Lots 3-4 with DJ\, food 
- trucks and a family zone. WARNING: alumnihomecoming.tcnj.edu and homecomin
- g.tcnj.edu still show the 2025 event (Sat Oct 11) - do not use those dates
- .\n\nOUTREACH NOTE: Highest-density day of the fall at TCNJ - students plu
- s families plus alumni.\n\nSOURCE: https://parents.tcnj.edu/parent-family-
- day/\n\n(Compiled 2026-08-10. Verify before acting.)
+DESCRIPTION:SCALE: MAJOR\n\nUmbrella entry for the whole day\; roughly 30 s
+ ub-events are now carried individually in this calendar. UPDATED 2026-08-2
+ 4: homecoming.tcnj.edu now serves genuine 2026 content and the 'Saturday\,
+  October 11' 2025 trap is GONE. Registration $25/adult\, $15/child\; TCNJ 
+ students free via the Roar app. Ticket sales open in September\, not yet l
+ ive. RESIDUAL TRAP: both Homecoming pages still append 2021 COVID-era moda
+ l text at the bottom (a '2021 Virtual Schedule'\, an Alumni Brunch blurb c
+ iting 'April 29-30\, 2022'\, and '1 p.m.: Lions football vs. William Pater
+ son University'). Ignore all of it - the 2026 football opponent is Castlet
+ on at 3:00pm.\n\nOUTREACH NOTE: Highest-density day of the fall at TCNJ - 
+ students plus families plus alumni.\n\nSOURCE: https://homecoming.tcnj.edu
+ /homecoming-family-day/\n\n(Compiled 2026-08-10. Verify before acting.)
 CATEGORIES:TCNJ\,MAJOR
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tcnj-fallleadershipconference-e1d1930fc1@nascentmaterials.com
-DTSTAMP:20260816T121526Z
+DTSTAMP:20260824T140948Z
 DTSTART;VALUE=DATE:20261013
 DTEND;VALUE=DATE:20261017
 SUMMARY:[minor] TCNJ - Fall Leadership Conference
@@ -579,7 +583,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tcnj-deadlinetcnjcareerfairla-2aba3e487d@nascentmaterials.com
-DTSTAMP:20260816T121526Z
+DTSTAMP:20260824T140948Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260912
 SUMMARY:[minor] TCNJ - [DEADLINE] TCNJ Career Fair late registration window
@@ -594,7 +598,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tcnj-prepareforthecareerfairs-4eb9b73862@nascentmaterials.com
-DTSTAMP:20260816T121526Z
+DTSTAMP:20260824T140948Z
 DTSTART:20260916T170000Z
 DTEND:20260916T190000Z
 SUMMARY:[minor] TCNJ - Prepare for the Career Fair (student prep session)
@@ -609,7 +613,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tcnj-externaltablinguseofcamp-6c38ab7411@nascentmaterials.com
-DTSTAMP:20260816T121526Z
+DTSTAMP:20260824T140948Z
 DTSTART;VALUE=DATE:20260901
 DTEND;VALUE=DATE:20260902
 SUMMARY:[minor] TCNJ - External tabling: Use of Campus Property Policy
@@ -631,7 +635,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tcnj-tcnjcommunityfest2026-1136813fa3@nascentmaterials.com
-DTSTAMP:20260816T121526Z
+DTSTAMP:20260824T140948Z
 DTSTART:20260919T140000Z
 DTEND:20260919T200000Z
 SUMMARY:[MAJOR] TCNJ - TCNJ Community Fest 2026
@@ -652,7 +656,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tcnj-fallglobalengagementfair-fa2ffcae59@nascentmaterials.com
-DTSTAMP:20260816T121526Z
+DTSTAMP:20260824T140948Z
 DTSTART:20260911T150000Z
 DTEND:20260911T180000Z
 SUMMARY:[MAJOR] TCNJ - Fall Global Engagement Fair
@@ -671,7 +675,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tcnj-transferstudentbrunchmee-5611affc9d@nascentmaterials.com
-DTSTAMP:20260816T121526Z
+DTSTAMP:20260824T140948Z
 DTSTART;VALUE=DATE:20260823
 DTEND;VALUE=DATE:20260824
 SUMMARY:[minor] TCNJ - Transfer Student Brunch Meet-Up
@@ -685,7 +689,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tcnj-actiontcnjinvolvementfai-2bb881fc95@nascentmaterials.com
-DTSTAMP:20260816T121526Z
+DTSTAMP:20260824T140948Z
 DTSTART;VALUE=DATE:20260824
 DTEND;VALUE=DATE:20260825
 SUMMARY:[MAJOR] TCNJ - [ACTION] TCNJ Involvement Fair and RecFest dates sti
@@ -707,6 +711,251 @@ DESCRIPTION:SCALE: MAJOR\n\nwelcomeweek.tcnj.edu went live on 2026-08-06 (W
  t returns an empty body.\n\nSOURCE: https://welcomeweek.tcnj.edu/\n\n(Comp
  iled 2026-08-10. Verify before acting.)
 CATEGORIES:TCNJ\,MAJOR
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tcnj-homecomingspiritweek-9b42fa4856@nascentmaterials.com
+DTSTAMP:20260824T140948Z
+DTSTART;VALUE=DATE:20261007
+DTEND;VALUE=DATE:20261010
+SUMMARY:[MAJOR] TCNJ - Homecoming Spirit Week
+LOCATION:TCNJ\, Ewing NJ
+DESCRIPTION:SCALE: MAJOR\n\nThree days of Homecoming lead-up programming: T
+ -Shirt Swap Wed Oct 7 1:00-5:00pm on Green Lawn (rain: BSC Atrium)\; Chick
+ en & Bingo Thu Oct 8 12:00-2:00pm in BSC 100\; Banner Competition Voting T
+ hu Oct 8 2:00-4:00pm in the BSC Atrium\; Spirit Week Trivia Thu Oct 8 8:00
+ -10:00pm in BSC 100\; Blue & Gold Lunch Fri Oct 9 11:00am-3:00pm in Eickho
+ ff Hall\; Spirit Friday Fri Oct 9 11:30am-1:30pm on Green Lawn. NOTE the S
+ pirit Week page carries a heading typo reading 'Schedule for Saturday\, Oc
+ tober 19' above a block whose entries are all stamped 10/10 - use Oct 10 f
+ or those.\n\nOUTREACH NOTE: Green Lawn and the BSC Atrium are TCNJ's two o
+ utdoor/indoor high-traffic student spaces.\n\nSOURCE: https://homecoming.t
+ cnj.edu/spirit-week/\n\n(Compiled 2026-08-10. Verify before acting.)
+CATEGORIES:TCNJ\,MAJOR
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tcnj-homecomingfamilystudentc-3305c91e3a@nascentmaterials.com
+DTSTAMP:20260824T140948Z
+DTSTART:20261010T133000Z
+DTEND:20261010T193000Z
+SUMMARY:[minor] TCNJ - Homecoming: Family & Student Check-In
+LOCATION:Sundial Lawn (student check-in also Education Building lobby 10:30
+ am-2:00pm)
+DESCRIPTION:SCALE: minor\n\nRegistration and check-in point for Homecoming 
+ and Family Day.\n\nSOURCE: https://homecoming.tcnj.edu/homecoming-family-d
+ ay/\n\n(Compiled 2026-08-10. Verify before acting.)
+CATEGORIES:TCNJ\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tcnj-homecomingconcertonthest-e2bc52e9f9@nascentmaterials.com
+DTSTAMP:20260824T140948Z
+DTSTART:20261010T150000Z
+DTEND:20261010T160000Z
+SUMMARY:[minor] TCNJ - Homecoming: Concert on the Steps (4th annual)
+LOCATION:Music Building front lawn\, TCNJ
+DESCRIPTION:SCALE: minor\n\nBands and choirs perform on the Music Building 
+ steps.\n\nSOURCE: https://homecoming.tcnj.edu/homecoming-family-day/\n\n(C
+ ompiled 2026-08-10. Verify before acting.)
+CATEGORIES:TCNJ\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tcnj-homecomingmenssoccervsru-e83327d3e3@nascentmaterials.com
+DTSTAMP:20260824T140948Z
+DTSTART:20261010T150000Z
+DTEND:20261010T170000Z
+SUMMARY:[MAJOR] TCNJ - Homecoming: Men's Soccer vs. Rutgers-Newark
+LOCATION:Lions Stadium\, TCNJ
+DESCRIPTION:SCALE: MAJOR\n\nHomecoming morning match. Note this is the same
+  fixture that appears on the Rutgers-Newark calendar.\n\nSOURCE: https://h
+ omecoming.tcnj.edu/homecoming-family-day/\n\n(Compiled 2026-08-10. Verify 
+ before acting.)
+CATEGORIES:TCNJ\,MAJOR
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tcnj-homecomingbluegoldlunch-a90e136d58@nascentmaterials.com
+DTSTAMP:20260824T140948Z
+DTSTART:20261010T150000Z
+DTEND:20261010T190000Z
+SUMMARY:[minor] TCNJ - Homecoming: Blue & Gold Lunch
+LOCATION:Eickhoff Hall\, TCNJ
+DESCRIPTION:SCALE: minor\n\nHomecoming lunch service for students\, familie
+ s and alumni.\n\nSOURCE: https://homecoming.tcnj.edu/homecoming-family-day
+ /\n\n(Compiled 2026-08-10. Verify before acting.)
+CATEGORIES:TCNJ\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tcnj-homecomingschoolofengine-ca0f59a731@nascentmaterials.com
+DTSTAMP:20260824T140948Z
+DTSTART:20261010T150000Z
+DTEND:20261010T180000Z
+SUMMARY:[minor] TCNJ - Homecoming: School of Engineering Makerspace Open Ho
+ use
+LOCATION:Armstrong Hall 120\, TCNJ
+DESCRIPTION:SCALE: minor\n\nOpen house of the engineering makerspace\, plus
+  a Hydroponics Lab tour in Armstrong 103 from 12:00-2:00pm.\n\nOUTREACH NO
+ TE: The closest thing on TCNJ's Homecoming schedule to a materials/enginee
+ ring audience.\n\nSOURCE: https://homecoming.tcnj.edu/homecoming-family-da
+ y/\n\n(Compiled 2026-08-10. Verify before acting.)
+CATEGORIES:TCNJ\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tcnj-homecominggritnwit-384ce37bdd@nascentmaterials.com
+DTSTAMP:20260824T140948Z
+DTSTART:20261010T150000Z
+DTEND:20261010T190000Z
+SUMMARY:[minor] TCNJ - Homecoming: Grit 'N Wit
+LOCATION:Green Lawn\, TCNJ
+DESCRIPTION:SCALE: minor\n\nOutdoor obstacle-and-puzzle team competition.\n
+ \nSOURCE: https://homecoming.tcnj.edu/homecoming-family-day/\n\n(Compiled 
+ 2026-08-10. Verify before acting.)
+CATEGORIES:TCNJ\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tcnj-homecomingdrivingsimulat-1472ea0017@nascentmaterials.com
+DTSTAMP:20260824T140948Z
+DTSTART:20261010T140000Z
+DTEND:20261010T200000Z
+SUMMARY:[minor] TCNJ - Homecoming: Driving Simulator Trailer
+LOCATION:Brower Student Center Circle Drive\, TCNJ
+DESCRIPTION:SCALE: minor\n\nImpaired-driving simulator trailer stationed ou
+ tside the student center all day.\n\nSOURCE: https://homecoming.tcnj.edu/h
+ omecoming-family-day/\n\n(Compiled 2026-08-10. Verify before acting.)
+CATEGORIES:TCNJ\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tcnj-homecomingcampusscavenge-2c5eaac0e6@nascentmaterials.com
+DTSTAMP:20260824T140948Z
+DTSTART:20261010T140000Z
+DTEND:20261010T170000Z
+SUMMARY:[minor] TCNJ - Homecoming: Campus Scavenger Hunt (cityHUNT)
+LOCATION:Brower Student Center main staircase\, TCNJ
+DESCRIPTION:SCALE: minor\n\nTeam scavenger hunt across campus\; Eventbrite 
+ pre-registration required.\n\nSOURCE: https://homecoming.tcnj.edu/homecomi
+ ng-family-day/\n\n(Compiled 2026-08-10. Verify before acting.)
+CATEGORIES:TCNJ\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tcnj-homecominghomecomingfest-823f5c877c@nascentmaterials.com
+DTSTAMP:20260824T140948Z
+DTSTART:20261010T160000Z
+DTEND:20261010T183000Z
+SUMMARY:[minor] TCNJ - Homecoming: Homecoming Fest Mainstage
+LOCATION:Brower Student Center 100\, TCNJ
+DESCRIPTION:SCALE: minor\n\nStudent organization performances on the Homeco
+ ming Fest mainstage.\n\nSOURCE: https://homecoming.tcnj.edu/homecoming-fam
+ ily-day/\n\n(Compiled 2026-08-10. Verify before acting.)
+CATEGORIES:TCNJ\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tcnj-homecomingtcnjalumnihome-f68ad76578@nascentmaterials.com
+DTSTAMP:20260824T140948Z
+DTSTART:20261010T160000Z
+DTEND:20261010T200000Z
+SUMMARY:[MAJOR] TCNJ - Homecoming: TCNJ Alumni Homecoming Fest
+LOCATION:Lots 3-4\, TCNJ
+DESCRIPTION:SCALE: MAJOR\n\nAlumni tailgate festival with DJ\, food trucks 
+ and a family zone. The largest single gathering of the TCNJ Homecoming day
+ .\n\nSOURCE: https://homecoming.tcnj.edu/homecoming-family-day/\n\n(Compil
+ ed 2026-08-10. Verify before acting.)
+CATEGORIES:TCNJ\,MAJOR
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tcnj-homecomingplanetariumsho-889fdab310@nascentmaterials.com
+DTSTAMP:20260824T140948Z
+DTSTART:20261010T160000Z
+DTEND:20261010T183000Z
+SUMMARY:[minor] TCNJ - Homecoming: Planetarium Shows (Physics Department)
+LOCATION:Science Complex P-115\, TCNJ
+DESCRIPTION:SCALE: minor\n\nThree 30-minute planetarium shows at 12:00\, 1:
+ 00 and 2:00pm. Eventbrite pre-registration required\; 40 seats per show.\n
+ \nSOURCE: https://homecoming.tcnj.edu/homecoming-family-day/\n\n(Compiled 
+ 2026-08-10. Verify before acting.)
+CATEGORIES:TCNJ\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tcnj-homecomingfootballvscast-268bfa7aa0@nascentmaterials.com
+DTSTAMP:20260824T140948Z
+DTSTART:20261010T190000Z
+DTEND:20261010T220000Z
+SUMMARY:[MAJOR] TCNJ - Homecoming Football vs. Castleton University
+LOCATION:Lions Stadium\, TCNJ
+DESCRIPTION:SCALE: MAJOR\n\nHomecoming football game with the 38th Annual L
+ ion Royalty Court presented at halftime. CAUTION: stale 2021 modal text on
+  the Homecoming pages names William Paterson at 1:00pm - that is not the 2
+ 026 game.\n\nSOURCE: https://homecoming.tcnj.edu/homecoming-family-day/\n\
+ n(Compiled 2026-08-10. Verify before acting.)
+CATEGORIES:TCNJ\,MAJOR
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tcnj-tcnjartgallerysharingper-acb96c0196@nascentmaterials.com
+DTSTAMP:20260824T140948Z
+DTSTART;VALUE=DATE:20260902
+DTEND;VALUE=DATE:20261019
+SUMMARY:[minor] TCNJ - TCNJ Art Gallery: Sharing Perspectives - TCNJ Bienni
+ al Faculty Exhibition
+LOCATION:AIMM 115\, TCNJ Art Gallery
+DESCRIPTION:SCALE: minor\n\nBiennial faculty exhibition running the length 
+ of the early fall term\; open during the Homecoming day 11:00am-2:00pm.\n\
+ nSOURCE: https://homecoming.tcnj.edu/homecoming-family-day/\n\n(Compiled 2
+ 026-08-10. Verify before acting.)
+CATEGORIES:TCNJ\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tcnj-communityfestcarshow-27d949bb19@nascentmaterials.com
+DTSTAMP:20260824T140948Z
+DTSTART:20260919T140000Z
+DTEND:20260919T180000Z
+SUMMARY:[minor] TCNJ - Community Fest: Car Show
+LOCATION:TCNJ campus\, Ewing NJ
+DESCRIPTION:SCALE: minor\n\nClassic car show inside Community Fest\; free t
+ o spectate and free to register a vehicle. Vehicle setup from 8:30am.\n\nS
+ OURCE: https://communityfest.tcnj.edu/\n\n(Compiled 2026-08-10. Verify bef
+ ore acting.)
+CATEGORIES:TCNJ\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tcnj-deadlinetcnjcareerfairst-972188c545@nascentmaterials.com
+DTSTAMP:20260824T140948Z
+DTSTART;VALUE=DATE:20260916
+DTEND;VALUE=DATE:20260917
+SUMMARY:[minor] TCNJ - [DEADLINE] TCNJ Career Fair student volunteer signup
+LOCATION:Online (Google Form)
+DESCRIPTION:SCALE: minor\n\nDeadline for students to sign up to volunteer a
+ t the Sep 23 Fall Career and Internship Fair.\n\nSOURCE: https://career.tc
+ nj.edu/career-and-internship-fair/\n\n(Compiled 2026-08-10. Verify before 
+ acting.)
+CATEGORIES:TCNJ\,minor
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

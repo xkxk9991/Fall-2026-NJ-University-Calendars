@@ -12,7 +12,7 @@ X-WR-CALDESC:Full Fall 2026 semester: welcome week\, campus life\, academic
  hed weekly.
 BEGIN:VEVENT
 UID:rider-internationalstudentorie-07b01bb996@nascentmaterials.com
-DTSTAMP:20260816T121526Z
+DTSTAMP:20260824T140948Z
 DTSTART:20260902T130000Z
 DTEND:20260902T183000Z
 SUMMARY:[MAJOR] Rider - International Student Orientation - Check-In & Arri
@@ -30,7 +30,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:rider-internationalorientation-342329d55b@nascentmaterials.com
-DTSTAMP:20260816T121526Z
+DTSTAMP:20260824T140948Z
 DTSTART:20260903T123000Z
 DTEND:20260903T140000Z
 SUMMARY:[minor] Rider - International Orientation - Welcome Breakfast
@@ -45,7 +45,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:rider-internationalorientation-ed607bd999@nascentmaterials.com
-DTSTAMP:20260816T121526Z
+DTSTAMP:20260824T140948Z
 DTSTART:20260903T140000Z
 DTEND:20260903T150000Z
 SUMMARY:[MAJOR] Rider - International Orientation - Mandatory Paperwork / I
@@ -63,7 +63,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:rider-internationalorientation-b25499270b@nascentmaterials.com
-DTSTAMP:20260816T121526Z
+DTSTAMP:20260824T140948Z
 DTSTART:20260903T150000Z
 DTEND:20260903T160000Z
 SUMMARY:[minor] Rider - International Orientation - 'Maintaining Status' Se
@@ -79,7 +79,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:rider-internationalorientation-6200b0dc32@nascentmaterials.com
-DTSTAMP:20260816T121526Z
+DTSTAMP:20260824T140948Z
 DTSTART:20260903T173000Z
 DTEND:20260903T191500Z
 SUMMARY:[minor] Rider - International Orientation - Afternoon Sessions
@@ -95,7 +95,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:rider-internationalorientation-1846ea37e7@nascentmaterials.com
-DTSTAMP:20260816T121526Z
+DTSTAMP:20260824T140948Z
 DTSTART:20260904T133000Z
 DTEND:20260904T233000Z
 SUMMARY:[minor] Rider - International Orientation - NYC Cultural Trip
@@ -110,7 +110,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:rider-newstudentmovein-6eff898564@nascentmaterials.com
-DTSTAMP:20260816T121526Z
+DTSTAMP:20260824T140948Z
 DTSTART;VALUE=DATE:20260904
 DTEND;VALUE=DATE:20260905
 SUMMARY:[MAJOR] Rider - New Student Move-In
@@ -126,7 +126,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:rider-orientationprogrammingma-263aba044b@nascentmaterials.com
-DTSTAMP:20260816T121526Z
+DTSTAMP:20260824T140948Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260909
 SUMMARY:[MAJOR] Rider - Orientation Programming (mandatory)
@@ -144,7 +144,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:rider-traditionalwelcomeweekpr-3686082436@nascentmaterials.com
-DTSTAMP:20260816T121526Z
+DTSTAMP:20260824T140948Z
 DTSTART;VALUE=DATE:20260909
 DTEND;VALUE=DATE:20260914
 SUMMARY:[MAJOR] Rider - Traditional Welcome Week Programming
@@ -166,7 +166,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:rider-firstdayofclassesfall202-261488c6bc@nascentmaterials.com
-DTSTAMP:20260816T121526Z
+DTSTAMP:20260824T140948Z
 DTSTART;VALUE=DATE:20260909
 DTEND;VALUE=DATE:20260910
 SUMMARY:[MAJOR] Rider - First Day of Classes - Fall 2026
@@ -180,7 +180,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:rider-actionrecheckriderwelcom-52bfaf6b5b@nascentmaterials.com
-DTSTAMP:20260816T121526Z
+DTSTAMP:20260824T140948Z
 DTSTART;VALUE=DATE:20260824
 DTEND;VALUE=DATE:20260825
 SUMMARY:[MAJOR] Rider - [ACTION] Re-check Rider Welcome Week schedule + con
@@ -205,7 +205,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:rider-lastdaytoaddclasses-746815cc4c@nascentmaterials.com
-DTSTAMP:20260816T121526Z
+DTSTAMP:20260824T140948Z
 DTSTART;VALUE=DATE:20260915
 DTEND;VALUE=DATE:20260916
 SUMMARY:[MAJOR] Rider - Last day to add classes
@@ -219,7 +219,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:rider-lastdaytodropclasses-33f2143ba2@nascentmaterials.com
-DTSTAMP:20260816T121526Z
+DTSTAMP:20260824T140948Z
 DTSTART;VALUE=DATE:20260922
 DTEND;VALUE=DATE:20260923
 SUMMARY:[MAJOR] Rider - Last day to drop classes
@@ -233,7 +233,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:rider-courseselectionopensforj-1352564e7d@nascentmaterials.com
-DTSTAMP:20260816T121526Z
+DTSTAMP:20260824T140948Z
 DTSTART;VALUE=DATE:20261019
 DTEND;VALUE=DATE:20261020
 SUMMARY:[minor] Rider - Course selection opens for JTerm and Spring 2027
@@ -247,7 +247,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:rider-7weekpartaendspartbbegin-5a050c9267@nascentmaterials.com
-DTSTAMP:20260816T121526Z
+DTSTAMP:20260824T140948Z
 DTSTART;VALUE=DATE:20261027
 DTEND;VALUE=DATE:20261029
 SUMMARY:[minor] Rider - 7-Week Part A ends / Part B begins
@@ -261,7 +261,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:rider-thanksgivingrecess-6ec86abd0c@nascentmaterials.com
-DTSTAMP:20260816T121526Z
+DTSTAMP:20260824T140948Z
 DTSTART;VALUE=DATE:20261125
 DTEND;VALUE=DATE:20261130
 SUMMARY:[MAJOR] Rider - Thanksgiving Recess
@@ -275,7 +275,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:rider-lastdayofclasses-d9cd1c3268@nascentmaterials.com
-DTSTAMP:20260816T121526Z
+DTSTAMP:20260824T140948Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:[MAJOR] Rider - Last Day of Classes
@@ -289,7 +289,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:rider-finalexams-b70055590d@nascentmaterials.com
-DTSTAMP:20260816T121526Z
+DTSTAMP:20260824T140948Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261219
 SUMMARY:[MAJOR] Rider - Final Exams
@@ -303,7 +303,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:rider-residencehallsclosenoon-0e39c726bc@nascentmaterials.com
-DTSTAMP:20260816T121526Z
+DTSTAMP:20260824T140948Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:[MAJOR] Rider - Residence halls close (noon)
@@ -317,7 +317,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:rider-westminsterhandbellalumn-9990366cbd@nascentmaterials.com
-DTSTAMP:20260816T121526Z
+DTSTAMP:20260824T140948Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260908
 SUMMARY:[minor] Rider - Westminster Handbell Alumni Ring-in
@@ -333,7 +333,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:rider-hispanicheritagemonth-be92fcc467@nascentmaterials.com
-DTSTAMP:20260816T121526Z
+DTSTAMP:20260824T140948Z
 DTSTART;VALUE=DATE:20260915
 DTEND;VALUE=DATE:20261016
 SUMMARY:[minor] Rider - Hispanic Heritage Month
@@ -348,7 +348,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:rider-actionridertraditiondate-27f1734ce9@nascentmaterials.com
-DTSTAMP:20260816T121526Z
+DTSTAMP:20260824T140948Z
 DTSTART;VALUE=DATE:20260824
 DTEND;VALUE=DATE:20260825
 SUMMARY:[MAJOR] Rider - [ACTION] Rider tradition dates still unpublished
@@ -377,7 +377,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:rider-actionnofall2026ridercar-e38c2c4add@nascentmaterials.com
-DTSTAMP:20260816T121526Z
+DTSTAMP:20260824T140948Z
 DTSTART;VALUE=DATE:20260824
 DTEND;VALUE=DATE:20260825
 SUMMARY:[MAJOR] Rider - [ACTION] No Fall 2026 Rider career fair dates exist
@@ -398,7 +398,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:rider-externalaccessthecospons-2faf02f695@nascentmaterials.com
-DTSTAMP:20260816T121526Z
+DTSTAMP:20260824T140948Z
 DTSTART;VALUE=DATE:20260901
 DTEND;VALUE=DATE:20260902
 SUMMARY:[minor] Rider - External access: the co-sponsorship route is the ch
@@ -424,7 +424,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:rider-coursewithdrawalperiodst-73bbd0f6d9@nascentmaterials.com
-DTSTAMP:20260816T121526Z
+DTSTAMP:20260824T140948Z
 DTSTART;VALUE=DATE:20260923
 DTEND;VALUE=DATE:20261118
 SUMMARY:[minor] Rider - Course withdrawal period (student discretion)
@@ -438,20 +438,653 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:rider-welcomeweek2026fullprogr-3dd11faf49@nascentmaterials.com
-DTSTAMP:20260816T121526Z
+DTSTAMP:20260824T140948Z
 DTSTART;VALUE=DATE:20260904
-DTEND;VALUE=DATE:20260914
+DTEND;VALUE=DATE:20260910
 SUMMARY:[MAJOR] Rider - Welcome Week 2026 (full program span)
 LOCATION:Rider University\, Lawrenceville NJ
 DESCRIPTION:SCALE: MAJOR\n\nUmbrella span for all back-to-campus programmin
- g\, from new student move-in through the first weekend of classes. The day
- -by-day schedule is still unpublished - the page says it 'will be shared i
- n the coming weeks'.\n\nOUTREACH NOTE: CAUTION on Rider metadata: this pag
- e's article:modified_time reads 2021-08-17 but the content is genuinely 20
- 26\, corroborated by the admitted-student calendar. Rider's Drupal modifie
- d-times are frozen sitewide - do not use them to judge staleness in either
-  direction.\n\nSOURCE: https://www.rider.edu/about/events/welcome-week\n\n
- (Compiled 2026-08-10. Verify before acting.)
+ g\, from new student move-in through the first day of classes. RESOLVED 20
+ 26-08-24: the day-by-day schedule is now published and the span narrowed f
+ rom the previously-tracked Sep 4-13 to Sep 4-9 (the page's event widget re
+ ads Sep 4-8\; the last dated item is Tue Sep 8 and classes begin Wed Sep 9
+ ). Roughly 20 dated sub-events are now carried individually.\n\nOUTREACH N
+ OTE: CAUTION on Rider metadata: this page's article:modified_time reads 20
+ 21-08-17 but the content is genuinely 2026\, corroborated by the admitted-
+ student calendar. Rider's Drupal modified-times are frozen sitewide - do n
+ ot use them to judge staleness in either direction.\n\nSOURCE: https://www
+ .rider.edu/about/events/welcome-week\n\n(Compiled 2026-08-10. Verify befor
+ e acting.)
+CATEGORIES:Rider\,MAJOR
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rider-welcomebbq-d07b3e6a2e@nascentmaterials.com
+DTSTAMP:20260824T140948Z
+DTSTART:20260904T153000Z
+DTEND:20260904T173000Z
+SUMMARY:[MAJOR] Rider - Welcome BBQ
+LOCATION:Campus Mall\, Rider University
+DESCRIPTION:SCALE: MAJOR\n\nLunch and music for new students and families o
+ n move-in day.\n\nSOURCE: https://www.rider.edu/about/events/welcome-week\
+ n\n(Compiled 2026-08-10. Verify before acting.)
+CATEGORIES:Rider\,MAJOR
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rider-welcomeceremony-0a18cf08bc@nascentmaterials.com
+DTSTAMP:20260824T140948Z
+DTSTART:20260904T173000Z
+DTEND:20260904T190000Z
+SUMMARY:[MAJOR] Rider - Welcome Ceremony
+LOCATION:Canastra Hammer Arena\, Rider University
+DESCRIPTION:SCALE: MAJOR\n\nFormal opening ceremony with President Loyack a
+ nd university leadership. End time not published.\n\nSOURCE: https://www.r
+ ider.edu/about/events/welcome-week\n\n(Compiled 2026-08-10. Verify before 
+ acting.)
+CATEGORIES:Rider\,MAJOR
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rider-newstudentdinnersgahoste-132953776b@nascentmaterials.com
+DTSTAMP:20260824T140948Z
+DTSTART:20260904T203000Z
+DTEND:20260904T220000Z
+SUMMARY:[minor] Rider - New Student Dinner (SGA-hosted)
+LOCATION:Daly's Dining Hall\, Rider University
+DESCRIPTION:SCALE: minor\n\nWelcome dinner hosted by the Student Government
+  Association executive board. End time not published.\n\nSOURCE: https://w
+ ww.rider.edu/about/events/welcome-week\n\n(Compiled 2026-08-10. Verify bef
+ ore acting.)
+CATEGORIES:Rider\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rider-commuterpopcornsocial-397c3d214f@nascentmaterials.com
+DTSTAMP:20260824T140948Z
+DTSTART:20260904T220000Z
+DTEND:20260904T233000Z
+SUMMARY:[minor] Rider - Commuter Popcorn Social
+LOCATION:Commuter Lounge\, Bart Luedeke Center
+DESCRIPTION:SCALE: minor\n\nAssociation for Commuting Students meet-and-gre
+ et. End time not published.\n\nSOURCE: https://www.rider.edu/about/events/
+ welcome-week\n\n(Compiled 2026-08-10. Verify before acting.)
+CATEGORIES:Rider\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rider-playfair-cd2fd995e4@nascentmaterials.com
+DTSTAMP:20260824T140948Z
+DTSTART:20260904T233000Z
+DTEND:20260905T013000Z
+SUMMARY:[MAJOR] Rider - Playfair
+LOCATION:Student Recreation Center Courts\, Rider University
+DESCRIPTION:SCALE: MAJOR\n\nLarge-scale icebreaker and class bonding event\
+ ; also the signup point for the Labor Day Phillies trip. End time not publ
+ ished.\n\nSOURCE: https://www.rider.edu/about/events/welcome-week\n\n(Comp
+ iled 2026-08-10. Verify before acting.)
+CATEGORIES:Rider\,MAJOR
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rider-radiobingobrunch-b93d4ca1c8@nascentmaterials.com
+DTSTAMP:20260824T140948Z
+DTSTART:20260905T140000Z
+DTEND:20260905T160000Z
+SUMMARY:[MAJOR] Rider - Radio Bingo Brunch
+LOCATION:Daly's Dining Hall\, Rider University
+DESCRIPTION:SCALE: MAJOR\n\nSignature Welcome Week brunch bingo with prizes
+ . End time not published.\n\nSOURCE: https://www.rider.edu/about/events/we
+ lcome-week\n\n(Compiled 2026-08-10. Verify before acting.)
+CATEGORIES:Rider\,MAJOR
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rider-sexsignals-c044eeda25@nascentmaterials.com
+DTSTAMP:20260824T140948Z
+DTSTART:20260905T170000Z
+DTEND:20260905T203000Z
+SUMMARY:[minor] Rider - Sex Signals
+LOCATION:Yvonne Theater\, Fine Arts Building
+DESCRIPTION:SCALE: minor\n\nInteractive consent and healthy-relationships p
+ rogram\; two sessions at 1:00pm and 3:00pm.\n\nSOURCE: https://www.rider.e
+ du/about/events/welcome-week\n\n(Compiled 2026-08-10. Verify before acting
+ .)
+CATEGORIES:Rider\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rider-broncsafety101-decba3c5fe@nascentmaterials.com
+DTSTAMP:20260824T140948Z
+DTSTART:20260905T170000Z
+DTEND:20260905T203000Z
+SUMMARY:[minor] Rider - Bronc Safety 101
+LOCATION:BLC Theater\, Rider University
+DESCRIPTION:SCALE: minor\n\nPublic Safety orientation\; two sessions at 1:0
+ 0pm and 3:00pm.\n\nSOURCE: https://www.rider.edu/about/events/welcome-week
+ \n\n(Compiled 2026-08-10. Verify before acting.)
+CATEGORIES:Rider\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rider-firstnightout-dcb9ea9006@nascentmaterials.com
+DTSTAMP:20260824T140948Z
+DTSTART:20260906T000000Z
+DTEND:20260906T030000Z
+SUMMARY:[MAJOR] Rider - First Night Out
+LOCATION:Bart Luedeke Center\, various locations
+DESCRIPTION:SCALE: MAJOR\n\nSilent disco\, karaoke\, glow golf and Build-a-
+ Bronc across the student center. End time not published.\n\nSOURCE: https:
+ //www.rider.edu/about/events/welcome-week\n\n(Compiled 2026-08-10. Verify 
+ before acting.)
+CATEGORIES:Rider\,MAJOR
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rider-peoplefirsthumanityisnto-7a6f0222b0@nascentmaterials.com
+DTSTAMP:20260824T140948Z
+DTSTART:20260906T150000Z
+DTEND:20260906T160000Z
+SUMMARY:[minor] Rider - People First: Humanity Isn't Optional
+LOCATION:Yvonne Theater\, Rider University
+DESCRIPTION:SCALE: minor\n\nChristina Parle on equity and belonging.\n\nSOU
+ RCE: https://www.rider.edu/about/events/welcome-week\n\n(Compiled 2026-08-
+ 10. Verify before acting.)
+CATEGORIES:Rider\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rider-leadershipworkshopgetrea-1ab17501f5@nascentmaterials.com
+DTSTAMP:20260824T140948Z
+DTSTART:20260906T173000Z
+DTEND:20260906T183000Z
+SUMMARY:[minor] Rider - Leadership Workshop: Get Real About Your Goals
+LOCATION:Yvonne Theater\, Rider University
+DESCRIPTION:SCALE: minor\n\nMichael Miller on ambition and risk-taking.\n\n
+ SOURCE: https://www.rider.edu/about/events/welcome-week\n\n(Compiled 2026-
+ 08-10. Verify before acting.)
+CATEGORIES:Rider\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rider-broncnation101-bed7d0080b@nascentmaterials.com
+DTSTAMP:20260824T140948Z
+DTSTART:20260906T183000Z
+DTEND:20260906T193000Z
+SUMMARY:[minor] Rider - Bronc Nation 101
+LOCATION:Classrooms TBA\, Rider University
+DESCRIPTION:SCALE: minor\n\nOrientation Leaders walk new students through t
+ he BroncNation involvement platform.\n\nSOURCE: https://www.rider.edu/abou
+ t/events/welcome-week\n\n(Compiled 2026-08-10. Verify before acting.)
+CATEGORIES:Rider\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rider-cranberrycraze-3952dc1f76@nascentmaterials.com
+DTSTAMP:20260824T140948Z
+DTSTART:20260906T220000Z
+DTEND:20260907T010000Z
+SUMMARY:[MAJOR] Rider - Cranberry Craze
+LOCATION:Residence Quad\, Rider University
+DESCRIPTION:SCALE: MAJOR\n\nInflatables\, food trucks\, games and prizes ho
+ sted by the Orientation Leaders. IMPORTANT: Cranberry Craze is a DISTINCT 
+ event from Cranberry Fest\, which remains undated for 2026. Do not merge t
+ he two.\n\nOUTREACH NOTE: Largest outdoor student gathering of Rider's Wel
+ come Week.\n\nSOURCE: https://www.rider.edu/about/events/welcome-week\n\n(
+ Compiled 2026-08-10. Verify before acting.)
+CATEGORIES:Rider\,MAJOR
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rider-welcomeweekmovienight-a92a498429@nascentmaterials.com
+DTSTAMP:20260824T140948Z
+DTSTART:20260906T233000Z
+DTEND:20260907T013000Z
+SUMMARY:[minor] Rider - Welcome Week Movie Night
+LOCATION:BLC Theater\, Rider University
+DESCRIPTION:SCALE: minor\n\nFeature film screening. End time not published.
+ \n\nSOURCE: https://www.rider.edu/about/events/welcome-week\n\n(Compiled 2
+ 026-08-10. Verify before acting.)
+CATEGORIES:Rider\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rider-broncsattheballparkphill-a785cfb11b@nascentmaterials.com
+DTSTAMP:20260824T140948Z
+DTSTART:20260907T143000Z
+DTEND:20260907T213000Z
+SUMMARY:[MAJOR] Rider - Broncs at the Ballpark (Phillies trip)
+LOCATION:Citizens Bank Park\, Philadelphia (buses depart BLC)
+DESCRIPTION:SCALE: MAJOR\n\nLabor Day Phillies game\; buses depart the Bart
+  Luedeke Center at 10:30am and return 5:30pm. First 250 students\, sign-up
+  at Playfair.\n\nSOURCE: https://www.rider.edu/about/events/welcome-week\n
+ \n(Compiled 2026-08-10. Verify before acting.)
+CATEGORIES:Rider\,MAJOR
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rider-sixflagsgreatadventuretr-beb28e3e8c@nascentmaterials.com
+DTSTAMP:20260824T140948Z
+DTSTART:20260907T140000Z
+DTEND:20260907T210000Z
+SUMMARY:[minor] Rider - Six Flags Great Adventure Trip
+LOCATION:Six Flags Great Adventure\, Jackson NJ (buses depart BLC)
+DESCRIPTION:SCALE: minor\n\nTheme park trip limited to the first 50 student
+ s\; buses depart 10:00am\, return 5:00pm.\n\nSOURCE: https://www.rider.edu
+ /about/events/welcome-week\n\n(Compiled 2026-08-10. Verify before acting.)
+CATEGORIES:Rider\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rider-athleteorientation-2de1f5932e@nascentmaterials.com
+DTSTAMP:20260824T140948Z
+DTSTART:20260908T123000Z
+DTEND:20260908T140000Z
+SUMMARY:[minor] Rider - Athlete Orientation
+LOCATION:Yvonne Theater\, Rider University
+DESCRIPTION:SCALE: minor\n\nMandatory session for all student-athletes. End
+  time not published.\n\nSOURCE: https://www.rider.edu/about/events/welcome
+ -week\n\n(Compiled 2026-08-10. Verify before acting.)
+CATEGORIES:Rider\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rider-libraryresearchworkshops-c87405a094@nascentmaterials.com
+DTSTAMP:20260824T140948Z
+DTSTART:20260908T130000Z
+DTEND:20260908T150000Z
+SUMMARY:[minor] Rider - Library Research Workshops
+LOCATION:Moore Library\, Rider University
+DESCRIPTION:SCALE: minor\n\nTwo research-and-resources orientation workshop
+ s. End time not published.\n\nSOURCE: https://www.rider.edu/about/events/w
+ elcome-week\n\n(Compiled 2026-08-10. Verify before acting.)
+CATEGORIES:Rider\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rider-mandatoryinternationalst-5fe80196ce@nascentmaterials.com
+DTSTAMP:20260824T140948Z
+DTSTART:20260908T150000Z
+DTEND:20260908T170000Z
+SUMMARY:[minor] Rider - Mandatory International Student Orientation (Welcom
+ e Week)
+LOCATION:NJM Room\, Bart Luedeke Center
+DESCRIPTION:SCALE: minor\n\nRequired session for international students. En
+ d time not published.\n\nSOURCE: https://www.rider.edu/about/events/welcom
+ e-week\n\n(Compiled 2026-08-10. Verify before acting.)
+CATEGORIES:Rider\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rider-academictourswithorienta-7a50b831f7@nascentmaterials.com
+DTSTAMP:20260824T140948Z
+DTSTART:20260908T150000Z
+DTEND:20260908T170000Z
+SUMMARY:[minor] Rider - Academic Tours with Orientation Leaders
+LOCATION:Tent near the lower BLC Patio\, Rider University
+DESCRIPTION:SCALE: minor\n\nDrop-in tours helping new students locate their
+  fall classrooms.\n\nSOURCE: https://www.rider.edu/about/events/welcome-we
+ ek\n\n(Compiled 2026-08-10. Verify before acting.)
+CATEGORIES:Rider\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rider-academicsuccesscentercar-dd0cbfa5d6@nascentmaterials.com
+DTSTAMP:20260824T140948Z
+DTSTART:20260908T150000Z
+DTEND:20260908T180000Z
+SUMMARY:[minor] Rider - Academic Success Center & Career Development Open H
+ ouse
+LOCATION:Top floor\, Bart Luedeke Center
+DESCRIPTION:SCALE: minor\n\nJoint open house for the Academic Success Cente
+ r and Career Development and Success.\n\nOUTREACH NOTE: Career Development
+  and Success is the office that owns Rider's career fairs - Karl Craft\, k
+ craft@rider.edu.\n\nSOURCE: https://www.rider.edu/about/events/welcome-wee
+ k\n\n(Compiled 2026-08-10. Verify before acting.)
+CATEGORIES:Rider\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rider-academiccollegeanddepart-e1776aa5b9@nascentmaterials.com
+DTSTAMP:20260824T140948Z
+DTSTART:20260908T180000Z
+DTEND:20260908T200000Z
+SUMMARY:[MAJOR] Rider - Academic College and Department Meetings
+LOCATION:Rooms by major\, Rider University
+DESCRIPTION:SCALE: MAJOR\n\nMandatory major-specific faculty meetings acros
+ s roughly 39 majors\; attendance is taken. End time not published.\n\nSOUR
+ CE: https://www.rider.edu/about/events/welcome-week\n\n(Compiled 2026-08-1
+ 0. Verify before acting.)
+CATEGORIES:Rider\,MAJOR
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rider-greeklifebbq-85cc413bfa@nascentmaterials.com
+DTSTAMP:20260824T140948Z
+DTSTART:20260908T220000Z
+DTEND:20260909T000000Z
+SUMMARY:[MAJOR] Rider - Greek Life BBQ
+LOCATION:Campus Green\, Rider University
+DESCRIPTION:SCALE: MAJOR\n\nFraternity and sorority recruitment cookout. En
+ d time not published.\n\nSOURCE: https://www.rider.edu/about/events/welcom
+ e-week\n\n(Compiled 2026-08-10. Verify before acting.)
+CATEGORIES:Rider\,MAJOR
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rider-menssoccervsnjithomeopen-bbc8512d2d@nascentmaterials.com
+DTSTAMP:20260824T140948Z
+DTSTART:20260908T230000Z
+DTEND:20260909T010000Z
+SUMMARY:[MAJOR] Rider - Men's Soccer vs. NJIT (home opener)
+LOCATION:Ben Cohen Field\, Rider University
+DESCRIPTION:SCALE: MAJOR\n\nHome opener with a student prize basket giveawa
+ y. Note this is the same fixture that appears on the NJIT calendar.\n\nSOU
+ RCE: https://www.rider.edu/about/events/welcome-week\n\n(Compiled 2026-08-
+ 10. Verify before acting.)
+CATEGORIES:Rider\,MAJOR
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rider-cranchellafallopenhouse-900988a686@nascentmaterials.com
+DTSTAMP:20260824T140948Z
+DTSTART:20260919T130000Z
+DTEND:20260919T193000Z
+SUMMARY:[MAJOR] Rider - Cranchella (fall open house)
+LOCATION:Rider University\, Lawrenceville NJ
+DESCRIPTION:SCALE: MAJOR\n\nChoose-your-own-adventure visit day for prospec
+ tive students and families: dean's breakfast\, academic sessions\, tours a
+ nd student panels. Check-in from 8:00am. The page states 'September 19 and
+  November 14\, 2026' in body copy - year-confirmed\, not inferred.\n\nOUTR
+ EACH NOTE: Prospective-student and family audience rather than enrolled st
+ udents.\n\nSOURCE: https://www.rider.edu/about/events/cranchella\n\n(Compi
+ led 2026-08-10. Verify before acting.)
+CATEGORIES:Rider\,MAJOR
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rider-cranchellanovemberopenho-1438c83737@nascentmaterials.com
+DTSTAMP:20260824T140948Z
+DTSTART:20261114T140000Z
+DTEND:20261114T203000Z
+SUMMARY:[MAJOR] Rider - Cranchella (November open house)
+LOCATION:Rider University\, Lawrenceville NJ
+DESCRIPTION:SCALE: MAJOR\n\nSecond Cranchella open house of the fall. Check
+ -in from 8:00am.\n\nSOURCE: https://www.rider.edu/about/events/cranchella\
+ n\n(Compiled 2026-08-10. Verify before acting.)
+CATEGORIES:Rider\,MAJOR
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rider-admissionsopenhouse-b66d312085@nascentmaterials.com
+DTSTAMP:20260824T140948Z
+DTSTART:20260826T130000Z
+DTEND:20260826T160000Z
+SUMMARY:[minor] Rider - Admissions Open House
+LOCATION:Rider University\, Lawrenceville NJ
+DESCRIPTION:SCALE: minor\n\nAdmissions open house\, check-in 9:00am. End ti
+ me not published.\n\nSOURCE: https://www.rider.edu/about/events\n\n(Compil
+ ed 2026-08-10. Verify before acting.)
+CATEGORIES:Rider\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rider-westminsterconservatorya-0e8bc438bc@nascentmaterials.com
+DTSTAMP:20260824T140948Z
+DTSTART:20260917T161500Z
+DTEND:20260917T171500Z
+SUMMARY:[minor] Rider - Westminster Conservatory at Nassau (recital series)
+LOCATION:Nassau Presbyterian Church\, Princeton NJ
+DESCRIPTION:SCALE: minor\n\nFree noontime faculty recital series run by Wes
+ tminster Conservatory\, a Rider department. Series dates: Sep 17\, Oct 15\
+ , Nov 19.\n\nSOURCE: https://www.rider.edu/about/events\n\n(Compiled 2026-
+ 08-10. Verify before acting.)
+CATEGORIES:Rider\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rider-worldsingingdaycommunity-3931e1726b@nascentmaterials.com
+DTSTAMP:20260824T140948Z
+DTSTART:20261017T150000Z
+DTEND:20261017T163000Z
+SUMMARY:[minor] Rider - World Singing Day: Community Sing
+LOCATION:Rider University\, Lawrenceville NJ
+DESCRIPTION:SCALE: minor\n\nCommunity singing event led by campus a cappell
+ a groups and faculty. End time not published.\n\nSOURCE: https://www.rider
+ .edu/about/events\n\n(Compiled 2026-08-10. Verify before acting.)
+CATEGORIES:Rider\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rider-artistinresidencecarterj-fb422c51da@nascentmaterials.com
+DTSTAMP:20260824T140948Z
+DTSTART:20261019T192000Z
+DTEND:20261020T010000Z
+SUMMARY:[minor] Rider - Artist in Residence: Carter Johnson
+LOCATION:Westminster\, Rider University
+DESCRIPTION:SCALE: minor\n\nPianist residency: open studio workshop at 3:20
+ pm and recital at 7:30pm.\n\nSOURCE: https://www.rider.edu/about/events\n\
+ n(Compiled 2026-08-10. Verify before acting.)
+CATEGORIES:Rider\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rider-jesuschristsuperstarthea-13da439b3f@nascentmaterials.com
+DTSTAMP:20260824T140948Z
+DTSTART;VALUE=DATE:20261023
+DTEND;VALUE=DATE:20261026
+SUMMARY:[minor] Rider - Jesus Christ Superstar (theatre production)
+LOCATION:Rider University\, Lawrenceville NJ
+DESCRIPTION:SCALE: minor\n\nRider theatre production. Performances Fri Oct 
+ 23 7:30pm\, Sat Oct 24 2:00pm and 7:30pm\, Sun Oct 25 2:00pm.\n\nSOURCE: h
+ ttps://www.rider.edu/about/events\n\n(Compiled 2026-08-10. Verify before a
+ cting.)
+CATEGORIES:Rider\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rider-westminsterchoralconcert-c79f42843b@nascentmaterials.com
+DTSTAMP:20260824T140948Z
+DTSTART:20261108T003000Z
+DTEND:20261108T023000Z
+SUMMARY:[minor] Rider - Westminster Choral Concert
+LOCATION:Westminster\, Rider University
+DESCRIPTION:SCALE: minor\n\nChoral concert conducted by Dr. Janet Galvan. E
+ nd time not published.\n\nSOURCE: https://www.rider.edu/about/events\n\n(C
+ ompiled 2026-08-10. Verify before acting.)
+CATEGORIES:Rider\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rider-westminstercommunityorch-dd7fe4c57d@nascentmaterials.com
+DTSTAMP:20260824T140948Z
+DTSTART:20261108T200000Z
+DTEND:20261108T220000Z
+SUMMARY:[minor] Rider - Westminster Community Orchestra in Concert
+LOCATION:Westminster\, Rider University
+DESCRIPTION:SCALE: minor\n\nCommunity orchestra concert. End time not publi
+ shed.\n\nSOURCE: https://www.rider.edu/about/events\n\n(Compiled 2026-08-1
+ 0. Verify before acting.)
+CATEGORIES:Rider\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rider-westminsterjubileesinger-8d66a67782@nascentmaterials.com
+DTSTAMP:20260824T140948Z
+DTSTART:20261116T003000Z
+DTEND:20261116T023000Z
+SUMMARY:[minor] Rider - Westminster Jubilee Singers in Concert
+LOCATION:Westminster\, Rider University
+DESCRIPTION:SCALE: minor\n\nJubilee Singers concert. End time not published
+ .\n\nSOURCE: https://www.rider.edu/about/events\n\n(Compiled 2026-08-10. V
+ erify before acting.)
+CATEGORIES:Rider\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rider-thethreepennyoperatheatr-944d33aa0e@nascentmaterials.com
+DTSTAMP:20260824T140948Z
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261123
+SUMMARY:[minor] Rider - The Threepenny Opera (theatre production)
+LOCATION:Rider University\, Lawrenceville NJ
+DESCRIPTION:SCALE: minor\n\nRider theatre production. Performances Fri Nov 
+ 20 7:30pm\, Sat Nov 21 2:00pm and 7:30pm\, Sun Nov 22 2:00pm.\n\nSOURCE: h
+ ttps://www.rider.edu/about/events\n\n(Compiled 2026-08-10. Verify before a
+ cting.)
+CATEGORIES:Rider\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rider-rideruniversitychoralein-81d9318299@nascentmaterials.com
+DTSTAMP:20260824T140948Z
+DTSTART:20261123T000000Z
+DTEND:20261123T020000Z
+SUMMARY:[minor] Rider - Rider University Chorale in Concert
+LOCATION:Rider University\, Lawrenceville NJ
+DESCRIPTION:SCALE: minor\n\nChorale concert. End time not published.\n\nSOU
+ RCE: https://www.rider.edu/about/events\n\n(Compiled 2026-08-10. Verify be
+ fore acting.)
+CATEGORIES:Rider\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rider-aneveningofreadingscarol-409a5dc359@nascentmaterials.com
+DTSTAMP:20260824T140948Z
+DTSTART:20261205T010000Z
+DTEND:20261205T030000Z
+SUMMARY:[MAJOR] Rider - An Evening of Readings & Carols
+LOCATION:Princeton University Chapel\, Princeton NJ
+DESCRIPTION:SCALE: MAJOR\n\nWestminster Choir College's annual holiday conc
+ ert\, performed Fri Dec 4 and Sat Dec 5 at 8:00pm. A department-produced c
+ oncert\, not a worship service.\n\nSOURCE: https://www.rider.edu/about/eve
+ nts\n\n(Compiled 2026-08-10. Verify before acting.)
+CATEGORIES:Rider\,MAJOR
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rider-falldanceconcert-8b16b7f471@nascentmaterials.com
+DTSTAMP:20260824T140948Z
+DTSTART:20261205T190000Z
+DTEND:20261207T023000Z
+SUMMARY:[minor] Rider - Fall Dance Concert
+LOCATION:Rider University\, Lawrenceville NJ
+DESCRIPTION:SCALE: minor\n\nStudent and alumni choreography. Performances S
+ at Dec 5 2:00pm and Sun Dec 6 7:30pm.\n\nSOURCE: https://www.rider.edu/abo
+ ut/events\n\n(Compiled 2026-08-10. Verify before acting.)
+CATEGORIES:Rider\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rider-westminsterconcertbellch-8ddd9bea45@nascentmaterials.com
+DTSTAMP:20260824T140948Z
+DTSTART:20261212T003000Z
+DTEND:20261212T023000Z
+SUMMARY:[minor] Rider - Westminster Concert Bell Choir Winter Concert
+LOCATION:Westminster\, Rider University
+DESCRIPTION:SCALE: minor\n\nWinter handbell concert. End time not published
+ .\n\nSOURCE: https://www.rider.edu/about/events\n\n(Compiled 2026-08-10. V
+ erify before acting.)
+CATEGORIES:Rider\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rider-stagedoorrevisededition-63585faa0c@nascentmaterials.com
+DTSTAMP:20260824T140948Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261213
+SUMMARY:[minor] Rider - Stage Door (Revised Edition)
+LOCATION:Rider University\, Lawrenceville NJ
+DESCRIPTION:SCALE: minor\n\nRider theatre production. Performances Fri Dec 
+ 11 7:30pm and Sat Dec 12 2:00pm. CMS DATA BUG: the Rider events feed shows
+  this listing with the Jesus Christ Superstar image and blurb attached\; t
+ he title is correct\, the feed's description is not.\n\nSOURCE: https://ww
+ w.rider.edu/about/events\n\n(Compiled 2026-08-10. Verify before acting.)
+CATEGORIES:Rider\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rider-2026westminsterhandbella-efb4143d33@nascentmaterials.com
+DTSTAMP:20260824T140948Z
+DTSTART;VALUE=DATE:20260905
+DTEND;VALUE=DATE:20260908
+SUMMARY:[minor] Rider - 2026 Westminster Handbell Alumni Ring-in
+LOCATION:Yvonne Theater\, Rider University
+DESCRIPTION:SCALE: minor\n\nThree days of handbell alumni rehearsals and pe
+ rformance.\n\nSOURCE: https://www.rider.edu/about/events\n\n(Compiled 2026
+ -08-10. Verify before acting.)
+CATEGORIES:Rider\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rider-actionridercareerfairdat-0f1c752988@nascentmaterials.com
+DTSTAMP:20260824T140948Z
+DTSTART;VALUE=DATE:20260824
+DTEND;VALUE=DATE:20260825
+SUMMARY:[MAJOR] Rider - [ACTION] Rider career fair dates still unpublished 
+ - email Karl Craft
+LOCATION:Online
+DESCRIPTION:SCALE: MAJOR\n\nSTILL UNRESOLVED after two passes. rider.edu/ca
+ reers/.../career-events is byte-for-byte unchanged and still reads 'Spring
+  2025 will include the following events' above a list of fall dates: Sept 
+ 18 NBCB Business & Accounting Fair\, Sept 25 General Internship & Career F
+ air\, Oct 2 STEM/Humanities Networking\, Nov 11 Supply Chain\, Nov 12 Tech
+ nology Panel\, Nov 13 Sport Industry Networking. NONE of these are year-co
+ nfirmed and none are entered in this calendar. Two reasons to distrust the
+ m: the authoritative event page for the General fair says 'No dates or tim
+ es currently scheduled'\, contradicting Sept 25\; and in 2026 the Septembe
+ r and October dates all fall on FRIDAYS\, whereas these ran Wednesdays in 
+ 2024 and Thursdays in 2025. Most likely a stale fall-2024 or fall-2025 blo
+ ck under a mislabelled header.\n\nOUTREACH NOTE: ACTION: email Karl Craft\
+ , kcraft@rider.edu\, 609-896-5000 ext. 7275. This is the only remaining ro
+ ute. Also still undated: Cranberry Fest\, Broncapalooza\, Involvement Fair
+ \, Alumni & Family Day\, Homecoming. WARNING: the Alumni & Family Day page
+  is a full 2025 recap opening 'Thanks for joining us on October 25\, 2025'
+  with ~18 timed sub-events - all 2025\, do not harvest it.\n\nSOURCE: http
+ s://www.rider.edu/about/events/general-internship-and-career-fair\n\n(Comp
+ iled 2026-08-10. Verify before acting.)
 CATEGORIES:Rider\,MAJOR
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

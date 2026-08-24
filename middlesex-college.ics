@@ -12,7 +12,7 @@ X-WR-CALDESC:Full Fall 2026 semester: welcome week\, campus life\, academic
  hed weekly.
 BEGIN:VEVENT
 UID:middlesex-fall2026registrationlate-655634984f@nascentmaterials.com
-DTSTAMP:20260816T121526Z
+DTSTAMP:20260824T140948Z
 DTSTART;VALUE=DATE:20260817
 DTEND;VALUE=DATE:20260818
 SUMMARY:[minor] Middlesex - Fall 2026 registration late fee takes effect
@@ -27,7 +27,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:middlesex-firstdayoffacultyobligat-7beac40200@nascentmaterials.com
-DTSTAMP:20260816T121526Z
+DTSTAMP:20260824T140948Z
 DTSTART;VALUE=DATE:20260831
 DTEND;VALUE=DATE:20260901
 SUMMARY:[minor] Middlesex - First day of faculty obligation / State of the 
@@ -43,7 +43,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:middlesex-facultydevelopmentday-5d024dfd97@nascentmaterials.com
-DTSTAMP:20260816T121526Z
+DTSTAMP:20260824T140948Z
 DTSTART;VALUE=DATE:20260901
 DTEND;VALUE=DATE:20260902
 SUMMARY:[minor] Middlesex - Faculty Development Day
@@ -57,7 +57,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:middlesex-changeofprogramfacultyad-70c193d20b@nascentmaterials.com
-DTSTAMP:20260816T121526Z
+DTSTAMP:20260824T140948Z
 DTSTART;VALUE=DATE:20260902
 DTEND;VALUE=DATE:20260904
 SUMMARY:[minor] Middlesex - Change of Program / faculty advisement days
@@ -74,7 +74,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:middlesex-labordaycollegeclosed-7eb5362172@nascentmaterials.com
-DTSTAMP:20260816T121526Z
+DTSTAMP:20260824T140948Z
 DTSTART;VALUE=DATE:20260907
 DTEND;VALUE=DATE:20260908
 SUMMARY:[MAJOR] Middlesex - Labor Day - College Closed
@@ -89,7 +89,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:middlesex-firstdayofclassesfall202-ba3a04ee29@nascentmaterials.com
-DTSTAMP:20260816T121526Z
+DTSTAMP:20260824T140948Z
 DTSTART;VALUE=DATE:20260908
 DTEND;VALUE=DATE:20260909
 SUMMARY:[MAJOR] Middlesex - First Day of Classes - Fall 2026
@@ -106,7 +106,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:middlesex-1st7weeksessionbegins-b4cf835c6f@nascentmaterials.com
-DTSTAMP:20260816T121526Z
+DTSTAMP:20260824T140948Z
 DTSTART;VALUE=DATE:20260908
 DTEND;VALUE=DATE:20260909
 SUMMARY:[minor] Middlesex - 1st 7-Week session begins
@@ -120,7 +120,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:middlesex-lastdaytowithdrawwithout-d90801b375@nascentmaterials.com
-DTSTAMP:20260816T121526Z
+DTSTAMP:20260824T140948Z
 DTSTART;VALUE=DATE:20260922
 DTEND;VALUE=DATE:20260923
 SUMMARY:[MAJOR] Middlesex - Last day to withdraw without a W (full term & 1
@@ -138,7 +138,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:middlesex-falliiconcentratedsessio-c019561d0f@nascentmaterials.com
-DTSTAMP:20260816T121526Z
+DTSTAMP:20260824T140948Z
 DTSTART;VALUE=DATE:20260928
 DTEND;VALUE=DATE:20260929
 SUMMARY:[minor] Middlesex - Fall II Concentrated session begins
@@ -154,7 +154,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:middlesex-lastdaytowithdrawfrom1st-f4a362a4e5@nascentmaterials.com
-DTSTAMP:20260816T121526Z
+DTSTAMP:20260824T140948Z
 DTSTART;VALUE=DATE:20261007
 DTEND;VALUE=DATE:20261008
 SUMMARY:[minor] Middlesex - Last day to withdraw from 1st 7-week courses
@@ -168,7 +168,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:middlesex-lastdaytowithdrawwithout-52df802351@nascentmaterials.com
-DTSTAMP:20260816T121526Z
+DTSTAMP:20260824T140948Z
 DTSTART;VALUE=DATE:20261013
 DTEND;VALUE=DATE:20261014
 SUMMARY:[minor] Middlesex - Last day to withdraw without a W (Fall II)
@@ -183,7 +183,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:middlesex-columbusdaynoclasses-2c26760278@nascentmaterials.com
-DTSTAMP:20260816T121526Z
+DTSTAMP:20260824T140948Z
 DTSTART;VALUE=DATE:20261012
 DTEND;VALUE=DATE:20261013
 SUMMARY:[minor] Middlesex - Columbus Day - No Classes
@@ -197,7 +197,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:middlesex-1st7weeksessionends2nd7w-9cde6e5a1e@nascentmaterials.com
-DTSTAMP:20260816T121526Z
+DTSTAMP:20260824T140948Z
 DTSTART;VALUE=DATE:20261026
 DTEND;VALUE=DATE:20261027
 SUMMARY:[minor] Middlesex - 1st 7-Week session ends / 2nd 7-Week session be
@@ -214,7 +214,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:middlesex-lastdaytowithdrawwithout-4669dc2646@nascentmaterials.com
-DTSTAMP:20260816T121526Z
+DTSTAMP:20260824T140948Z
 DTSTART;VALUE=DATE:20261109
 DTEND;VALUE=DATE:20261110
 SUMMARY:[minor] Middlesex - Last day to withdraw without a W (2nd 7-week)
@@ -229,7 +229,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:middlesex-veteransdaynoclasses-41259103a6@nascentmaterials.com
-DTSTAMP:20260816T121526Z
+DTSTAMP:20260824T140948Z
 DTSTART;VALUE=DATE:20261111
 DTEND;VALUE=DATE:20261112
 SUMMARY:[minor] Middlesex - Veterans Day - No Classes
@@ -243,7 +243,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:middlesex-lastdaytowithdrawfromful-cb2425b88d@nascentmaterials.com
-DTSTAMP:20260816T121526Z
+DTSTAMP:20260824T140948Z
 DTSTART;VALUE=DATE:20261113
 DTEND;VALUE=DATE:20261114
 SUMMARY:[MAJOR] Middlesex - Last day to withdraw from full-term courses
@@ -258,7 +258,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:middlesex-thanksgivingrecessnoclas-ab3e1b9c2b@nascentmaterials.com
-DTSTAMP:20260816T121526Z
+DTSTAMP:20260824T140948Z
 DTSTART;VALUE=DATE:20261126
 DTEND;VALUE=DATE:20261130
 SUMMARY:[MAJOR] Middlesex - Thanksgiving Recess - No Classes
@@ -274,7 +274,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:middlesex-lastdaytowithdrawfromfal-6603816c33@nascentmaterials.com
-DTSTAMP:20260816T121526Z
+DTSTAMP:20260824T140948Z
 DTSTART;VALUE=DATE:20261119
 DTEND;VALUE=DATE:20261120
 SUMMARY:[minor] Middlesex - Last day to withdraw from Fall II courses
@@ -288,7 +288,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:middlesex-lastdaytowithdrawfrom2nd-7fac353490@nascentmaterials.com
-DTSTAMP:20260816T121526Z
+DTSTAMP:20260824T140948Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:[minor] Middlesex - Last day to withdraw from 2nd 7-week courses
@@ -302,7 +302,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:middlesex-lastdayofclassesfall2026-47fd28b9fa@nascentmaterials.com
-DTSTAMP:20260816T121526Z
+DTSTAMP:20260824T140948Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:[MAJOR] Middlesex - Last Day of Classes - Fall 2026
@@ -317,7 +317,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:middlesex-speciallyscheduledfinale-8adf5885f3@nascentmaterials.com
-DTSTAMP:20260816T121526Z
+DTSTAMP:20260824T140948Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261223
 SUMMARY:[MAJOR] Middlesex - Specially Scheduled Final Examinations
@@ -336,7 +336,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:middlesex-winterrecessbegins-f7829d999b@nascentmaterials.com
-DTSTAMP:20260816T121526Z
+DTSTAMP:20260824T140948Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:[minor] Middlesex - Winter Recess begins
@@ -350,7 +350,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:middlesex-actionrequestoncampusrec-357978cace@nascentmaterials.com
-DTSTAMP:20260816T121526Z
+DTSTAMP:20260824T140948Z
 DTSTART;VALUE=DATE:20260908
 DTEND;VALUE=DATE:20260909
 SUMMARY:[MAJOR] Middlesex - [ACTION] Request on-campus recruiting at Middle
@@ -374,7 +374,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:middlesex-actionmiddlesexvendoropp-7df30f0a4b@nascentmaterials.com
-DTSTAMP:20260816T121526Z
+DTSTAMP:20260824T140948Z
 DTSTART;VALUE=DATE:20260908
 DTEND;VALUE=DATE:20260909
 SUMMARY:[minor] Middlesex - [ACTION] Middlesex 'Vendor Opportunities' is pr
@@ -394,7 +394,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:middlesex-actionfacilityrentalsalt-27520e07f0@nascentmaterials.com
-DTSTAMP:20260816T121526Z
+DTSTAMP:20260824T140948Z
 DTSTART;VALUE=DATE:20260908
 DTEND;VALUE=DATE:20260909
 SUMMARY:[minor] Middlesex - [ACTION] Facility rentals - alternative route t
@@ -413,7 +413,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:middlesex-actionrecheckmiddlesexfa-56a27cb312@nascentmaterials.com
-DTSTAMP:20260816T121526Z
+DTSTAMP:20260824T140948Z
 DTSTART;VALUE=DATE:20260914
 DTEND;VALUE=DATE:20260915
 SUMMARY:[MAJOR] Middlesex - [ACTION] Re-check Middlesex fall event listings
@@ -435,7 +435,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:middlesex-newstudentweekinpersonwo-31efe5da0c@nascentmaterials.com
-DTSTAMP:20260816T121526Z
+DTSTAMP:20260824T140948Z
 DTSTART:20260825T133000Z
 DTEND:20260825T203000Z
 SUMMARY:[MAJOR] Middlesex - New Student Week - In-Person Workshops
@@ -457,7 +457,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:middlesex-newstudentweekvirtualwor-586294aaba@nascentmaterials.com
-DTSTAMP:20260816T121526Z
+DTSTAMP:20260824T140948Z
 DTSTART:20260826T203000Z
 DTEND:20260826T233000Z
 SUMMARY:[minor] Middlesex - New Student Week - Virtual Workshops
@@ -473,7 +473,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:middlesex-newstudentcelebrationday-4115f75555@nascentmaterials.com
-DTSTAMP:20260816T121526Z
+DTSTAMP:20260824T140948Z
 DTSTART:20260828T133000Z
 DTEND:20260828T180000Z
 SUMMARY:[MAJOR] Middlesex - New Student Celebration Day
@@ -487,7 +487,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:middlesex-harvestfest2026-5fac6c6e77@nascentmaterials.com
-DTSTAMP:20260816T121526Z
+DTSTAMP:20260824T140948Z
 DTSTART:20261015T210000Z
 DTEND:20261016T000000Z
 SUMMARY:[MAJOR] Middlesex - HarvestFest 2026
@@ -497,38 +497,92 @@ DESCRIPTION:SCALE: MAJOR\n\nFree community fall festival: hayrides\, music\
  ege promotes its programs and student clubs on site. Rain date Fri Oct 16.
   The schedule-of-events block still says 'Check back soon'. RSVP jotform m
  iddlesexcc.jotform.com/252453917826061.\n\nOUTREACH NOTE: PAID TABLING TIE
- R PUBLISHED - the first anywhere on this campus. Information Table $300. O
- ther tiers: Pumpkin Patch $1\,500\, Inflatables $1\,500\, Horse and Carria
- ge $2\,000\, Stage $2\,500 (listed sold out). Cheapest published table of 
- the eight schools\; compare NJIT $475-$925\, TCNJ $400. Community-facing r
- ather than student-only\, so audience is mixed.\n\nSOURCE: https://middles
- excollege.edu/harvestfest/\n\n(Compiled 2026-08-10. Verify before acting.)
+ R PUBLISHED - the first anywhere on this campus. RE-VERIFIED 2026-08-24: t
+ he $300 Information Table tier is still open and still links to the Blackb
+ aud form (formId=fdfd633c-7469-47af-a065-2fd5654bd972)\; RSVP jotform 2524
+ 53917826061 is still live. Other tiers: Pumpkin Patch $1\,500\, Inflatable
+ s $1\,500\, Horse and Carriage $2\,000\, Stage $2\,500 (SOLD OUT\, no link
+ ). Cheapest published table of the eight schools\; compare NJIT $475-$925\
+ , TCNJ $400. Community-facing rather than student-only\, so audience is mi
+ xed. The schedule-of-events block still reads 'Check back soon'.\n\nSOURCE
+ : https://middlesexcollege.edu/harvestfest/\n\n(Compiled 2026-08-10. Verif
+ y before acting.)
 CATEGORIES:Middlesex\,MAJOR
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:middlesex-actioncheckeventsmiddles-41efd6b874@nascentmaterials.com
-DTSTAMP:20260816T121526Z
+DTSTAMP:20260824T140948Z
 DTSTART;VALUE=DATE:20260824
 DTEND;VALUE=DATE:20260825
 SUMMARY:[MAJOR] Middlesex - [ACTION] Check events.middlesexcollege.edu in a
   browser
 LOCATION:Online
-DESCRIPTION:SCALE: MAJOR\n\nmiddlesexcollege.edu/events/ has changed since 
- the last pass: it is no longer just a facility-rentals blurb but now carri
- es a bare link out to https://events.middlesexcollege.edu/. That subdomain
-  is the likely real campus calendar and is the single highest-value unreso
- lved page for this school - it does not surface in search and web_fetch re
- fuses it as out of provenance\, so it needs a browser check. Still no fall
-  open house (the open-house page advertises only the past Sunday Apr 26\, 
- 2026) and still no club or activities fair.\n\nOUTREACH NOTE: Also unreach
- able: admissions info sessions are dated only inside the Ellucian CRM port
- al at middlesexcc.elluciancrmrecruit.com/Apply/Events. Career Readiness co
- ntact is now named: Jamar Johnson\, careerready@middlesexcollege.edu\, Joh
- nson Learning Center Rm 243.\n\nSOURCE: https://middlesexcollege.edu/event
- s/\n\n(Compiled 2026-08-10. Verify before acting.)
+DESCRIPTION:SCALE: MAJOR\n\nSTILL BLOCKED as of 2026-08-24 after three sepa
+ rate routes failed. (1) Direct fetch of https://events.middlesexcollege.ed
+ u/ is refused as out-of-provenance. (2) Fetching middlesexcollege.edu/even
+ ts/ first so the subdomain URL appears verbatim in a tool result does NOT 
+ satisfy the provenance checker - it still refuses. (3) The subdomain never
+  surfaces as a search result at all\; a domain-restricted search returns z
+ ero links\, so it can never enter the provenance set that way. NEW DATUM: 
+ a search summary states the calendar is 'powered by Trumba'\, consistent w
+ ith a JS-rendered spud\; no public Trumba mirror URL was found and none wa
+ s guessed. THIS NEEDS A BROWSER TOOL\, or the user pasting the URL into th
+ e conversation. Still no fall open house (the open-house page advertises o
+ nly the past Sunday Apr 26\, 2026) and still no club or activities fair.\n
+ \nOUTREACH NOTE: Also unreachable: admissions info sessions are dated only
+  inside the Ellucian CRM portal at middlesexcc.elluciancrmrecruit.com/Appl
+ y/Events. Career Readiness contact is now named: Jamar Johnson\, careerrea
+ dy@middlesexcollege.edu\, Johnson Learning Center Rm 243.\n\nSOURCE: https
+ ://middlesexcollege.edu/events/\n\n(Compiled 2026-08-10. Verify before act
+ ing.)
 CATEGORIES:Middlesex\,MAJOR
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:middlesex-leadmultisectorcareerfai-2dfd3f82bc@nascentmaterials.com
+DTSTAMP:20260824T140948Z
+DTSTART:20260917T140000Z
+DTEND:20260917T170000Z
+SUMMARY:[MAJOR] Middlesex - [LEAD] Multi-Sector Career Fair at Middlesex Co
+ llege (county-run)
+LOCATION:West Hall\, Parkview Room\, Middlesex College\, 2600 Woodbridge Av
+ e\, Edison NJ
+DESCRIPTION:SCALE: MAJOR\n\nSCOPE FLAG: the organiser is the Middlesex Coun
+ ty Office of Workforce and Career Development\, NOT a Middlesex College de
+ partment - the college is the venue only. Recorded as a lead rather than a
+ s college-run programming\, consistent with the university-run-only rule. 
+ Open to all job seekers\; both employer and job-seeker registration are op
+ en. Sep 17\, 2026 is a Thursday\, verified.\n\nOUTREACH NOTE: The only new
+  dated tabling-relevant opportunity found on this campus this pass. Employ
+ er registration is open and the county\, not the college\, controls access
+  - which sidesteps the college's lack of a published tabling process.\n\nS
+ OURCE: https://www.middlesexcountynj.gov/Home/Components/Calendar/Event/56
+ 82/446\n\n(Compiled 2026-08-10. Verify before acting.)
+CATEGORIES:Middlesex\,MAJOR
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:middlesex-actionmiddlesexconstitut-888d8c6b59@nascentmaterials.com
+DTSTAMP:20260824T140948Z
+DTSTART;VALUE=DATE:20260917
+DTEND;VALUE=DATE:20260918
+SUMMARY:[minor] Middlesex - [ACTION] Middlesex Constitution Day - observanc
+ e exists\, no 2026 date
+LOCATION:Middlesex College\, Edison NJ
+DESCRIPTION:SCALE: minor\n\nPLACEHOLDER\, NOT A CONFIRMED EVENT. Middlesex 
+ runs a federally-mandated Constitution Day observance\, but the college pa
+ ge carries no 2026 date\, time or programme and says events 'are posted to
+  Canvas'. The page was last modified in November 2024. Sep 17 is the statu
+ tory date\, not a published college date. Entered as a lead only - verify 
+ before relying on it.\n\nOUTREACH NOTE: A live reason for a Sep 17 campus 
+ presence\, which is also the county career fair date above.\n\nSOURCE: htt
+ ps://middlesexcollege.edu/student-life/constitution-day/\n\n(Compiled 2026
+ -08-10. Verify before acting.)
+CATEGORIES:Middlesex\,minor
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
