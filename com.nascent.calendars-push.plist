@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>Label</key>
+    <string>com.nascent.calendars-push</string>
+
+    <!-- The script path MUST stay outside ~/Desktop, ~/Documents and
+         ~/Downloads. macOS TCC denies background launchd agents access to
+         those folders, and the first version of this job (which lived on the
+         Desktop) failed every single run with "Operation not permitted",
+         status 126, for three months. -->
+    <key>ProgramArguments</key>
+    <array>
+        <string>/bin/bash</string>
+        <string>/Users/xunkaichen/nascent-calendars-repo/push-calendars.sh</string>
+    </array>
+
+    <!-- Every hour. The script exits in milliseconds when there is nothing to
+         publish, so this is effectively free. Its job is to catch commits that
+         Cowork made but could not push - Claude's sandbox loses network access
+         to github.com intermittently, while this Mac does not. -->
+    <key>StartInterval</key>
+    <integer>3600</integer>
+
+    <!-- Also run at login, to catch anything missed while powered off. -->
+    <key>RunAtLoad</key>
+    <true/>
+
+    <key>StandardOutPath</key>
+    <string>/Users/xunkaichen/Library/Logs/campus-calendars-push.log</string>
+    <key>StandardErrorPath</key>
+    <string>/Users/xunkaichen/Library/Logs/campus-calendars-push.log</string>
+
+    <key>ProcessType</key>
+    <string>Background</string>
+
+    <key>AbandonProcessGroup</key>
+    <false/>
+</dict>
+</plist>
