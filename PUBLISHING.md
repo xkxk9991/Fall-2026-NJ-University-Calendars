@@ -2,17 +2,18 @@
 
 ## The short version
 
-You don't do anything. A Cowork scheduled task runs every Sunday morning, re-checks the seven schools' sites, regenerates the `.ics` files, and pushes them here. GitHub Pages serves them; Google picks up the change within a day or so.
+You don't do anything. A Cowork scheduled task runs every Sunday morning, re-checks the eight schools' sites, regenerates the `.ics` files, and pushes them here. GitHub Pages serves them; Google picks up the change within a day or so.
 
 ## The chain
 
 1. **Sunday 08:01** — the scheduled task `nj-campus-calendars-weekly-refresh` fires.
-2. It re-researches the standing gaps, extends the data tables in `Project Resources/semester_events.py`, and regenerates all seven files with `Project Resources/gen_ics.py`.
-3. It runs `push-calendars.sh`, which validates every file and pushes only if something actually changed.
+2. It re-researches the standing gaps, extends the data tables in `Project Resources/semester_events.py`, and regenerates all eight files with `Project Resources/gen_ics.py`.
+3. It validates with `Project Resources/validate_ics.py`, then runs `push-calendars.sh`, which validates again and pushes if anything changed or is still pending.
+3a. It confirms `git rev-list --count origin/main..HEAD` is `0`. If it isn't, the task tells you — that check is never suppressed.
 4. GitHub Pages redeploys within about a minute.
 5. Google refreshes external calendar subscriptions **roughly once every 24 hours**, sometimes less often. A Sunday morning update typically surfaces Monday or Tuesday. That's a Google limitation with no workaround.
 
-The task is silent. It speaks up only if the generator fails, validation fails, an event is cancelled, or a registration deadline falls within 14 days.
+The task is silent on a normal, fully-published run. It speaks up if the publish did not land, the generator or validation failed, an event is cancelled or moved, a registration deadline falls within 14 days, or a long-standing gap finally closed.
 
 ## Publishing by hand
 
@@ -23,6 +24,23 @@ If you've changed something and want it live now:
 ```
 
 It prints what it did and appends the same to `~/Library/Logs/campus-calendars-push.log`.
+
+## Checking it actually published
+
+The failure mode worth knowing about: a commit gets made, the push fails, and nothing looks wrong. The working tree is clean, so the old script reported "No changes. Nothing to push." forever after — while the live calendars quietly stayed weeks out of date. That happened on 16 and 24 August 2026 and went unnoticed until someone checked by hand.
+
+To check at any time:
+
+```bash
+git -C "/Users/xunkaichen/Desktop/Claude CoWork OS/Campus Outreach/Fall 2026 Calendars/github-repo" fetch -q origin && git -C "/Users/xunkaichen/Desktop/Claude CoWork OS/Campus Outreach/Fall 2026 Calendars/github-repo" rev-list --count origin/main..HEAD
+```
+
+`0` means everything is published. Any other number is how many commits are sitting locally, unpublished — just run `push-calendars.sh` again and it will send them.
+
+Both causes are now fixed:
+
+- **The script no longer stops at a clean working tree.** It compares against `origin/main` as well, so pending commits get pushed on the next run instead of being ignored. It also detects divergence (someone pushed from another machine) and refuses rather than making a mess.
+- **The log no longer loses output.** It used to pipe through `tee` inside a process substitution; bash does not wait for that to flush before exiting, which is why the two failed runs left no trace at all. It now writes straight to the log file and replays the run to your terminal at the end.
 
 ## The safety guard
 
@@ -53,11 +71,12 @@ https://xkxk9991.github.io/Fall-2026-NJ-University-Calendars/princeton.ics
 https://xkxk9991.github.io/Fall-2026-NJ-University-Calendars/tcnj.ics
 https://xkxk9991.github.io/Fall-2026-NJ-University-Calendars/rider.ics
 https://xkxk9991.github.io/Fall-2026-NJ-University-Calendars/essex-county-college.ics
+https://xkxk9991.github.io/Fall-2026-NJ-University-Calendars/middlesex-college.ics
 ```
 
 ## If a push fails
 
-Check auth first:
+First check how much is pending (see "Checking it actually published" above). Then check auth:
 
 ```bash
 gh auth status
