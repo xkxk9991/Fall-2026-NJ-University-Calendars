@@ -12,7 +12,11 @@
 
 set -uo pipefail
 
-REPO="/Users/xunkaichen/Desktop/Claude CoWork OS/Campus Outreach/Fall 2026 Calendars/github-repo"
+# Deliberately OUTSIDE ~/Desktop. macOS TCC blocks background launchd agents
+# from Desktop/Documents/Downloads, which is why the original hourly job only
+# ever produced "Operation not permitted". A symlink at the old Desktop path
+# keeps existing references working for anything that does have Desktop access.
+REPO="$HOME/nascent-calendars-repo"
 LOG="$HOME/Library/Logs/campus-calendars-push.log"
 EXPECTED_FILES=8
 
