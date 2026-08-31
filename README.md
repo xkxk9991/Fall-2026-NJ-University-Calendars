@@ -4,16 +4,16 @@ Eight subscribable calendars covering the full Fall 2026 semester at New Jersey 
 
 | School | File | Events |
 |---|---|---|
-| Rutgers–New Brunswick | `rutgers-new-brunswick.ics` | 87 |
-| Rutgers–Newark | `rutgers-newark.ics` | 57 |
-| NJIT | `njit.ics` | 62 |
-| Princeton | `princeton.ics` | 52 |
-| TCNJ | `tcnj.ics` | 59 |
-| Rider | `rider.ics` | 68 |
-| Essex County College | `essex-county-college.ics` | 20 |
-| Middlesex College | `middlesex-college.ics` | 33 |
+| Rutgers–New Brunswick | `rutgers-new-brunswick.ics` | 152 |
+| Rutgers–Newark | `rutgers-newark.ics` | 103 |
+| NJIT | `njit.ics` | 135 |
+| Princeton | `princeton.ics` | 89 |
+| TCNJ | `tcnj.ics` | 128 |
+| Rider | `rider.ics` | 91 |
+| Essex County College | `essex-county-college.ics` | 40 |
+| Middlesex College | `middlesex-college.ics` | 58 |
 
-**438 events total** across eight schools, including 5 recurring series.
+**796 events total** across eight schools, including 6 recurring series.
 
 ## What's in them
 
