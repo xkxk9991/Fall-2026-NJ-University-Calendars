@@ -12,7 +12,7 @@ X-WR-CALDESC:Full Fall 2026 semester: welcome week\, campus life\, academic
  hed weekly.
 BEGIN:VEVENT
 UID:ru-nb-actionfullrutgersnbwelco-85c17239bc@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART;VALUE=DATE:20260816
 DTEND;VALUE=DATE:20260817
 SUMMARY:[MAJOR] RU-NB - [ACTION] Full Rutgers-NB Welcome Week schedule publ
@@ -30,7 +30,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ru-nb-welcomeweekpaddleboardpi-4578c83ca3@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART:20260822T130000Z
 DTEND:20260822T170000Z
 SUMMARY:[minor] RU-NB - Welcome Week: Paddleboard Pilates
@@ -45,7 +45,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ru-nb-newstudentmoveinfirstyea-06dc091f5d@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART;VALUE=DATE:20260825
 DTEND;VALUE=DATE:20260828
 SUMMARY:[MAJOR] RU-NB - New Student Move-In (first-year & transfer)
@@ -62,7 +62,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ru-nb-internationalstudentorie-56f3d4cd94@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART:20260825T130000Z
 DTEND:20260825T210000Z
 SUMMARY:[MAJOR] RU-NB - International Student Orientation (Fall 2026) - Day
@@ -82,7 +82,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ru-nb-scarletnightoutdoormovie-7fb1ee1875@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART:20260826T000000Z
 DTEND:20260826T020000Z
 SUMMARY:[minor] RU-NB - Scarlet Night: Outdoor Movie
@@ -97,7 +97,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ru-nb-scarletnightgamingtakeov-403fd713a1@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART:20260826T000000Z
 DTEND:20260826T030000Z
 SUMMARY:[minor] RU-NB - Scarlet Night: Gaming Takeover
@@ -112,7 +112,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ru-nb-scarletnightglowknight-c626003810@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART:20260827T000000Z
 DTEND:20260827T030000Z
 SUMMARY:[minor] RU-NB - Scarlet Night: Glow Knight
@@ -127,7 +127,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ru-nb-scarletnightrenaissancek-b73b378ba2@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART:20260827T000000Z
 DTEND:20260827T030000Z
 SUMMARY:[minor] RU-NB - Scarlet Night: Renaissance Knight
@@ -142,7 +142,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ru-nb-newstudentconvocation-ffa6a7bc73@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART:20260827T210000Z
 DTEND:20260827T220000Z
 SUMMARY:[MAJOR] RU-NB - New Student Convocation
@@ -161,7 +161,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ru-nb-scarletcarnivale-557ca20a94@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART;VALUE=DATE:20260827
 DTEND;VALUE=DATE:20260828
 SUMMARY:[MAJOR] RU-NB - Scarlet Carnivale
@@ -179,7 +179,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ru-nb-involvementfair2026ftcul-f7df72935c@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART:20260830T190000Z
 DTEND:20260830T230000Z
 SUMMARY:[MAJOR] RU-NB - Involvement Fair 2026 (ft. Culture Fest & Meet the 
@@ -204,7 +204,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ru-nb-firstdayofclassesfall202-31c7e34df0@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART;VALUE=DATE:20260901
 DTEND;VALUE=DATE:20260902
 SUMMARY:[MAJOR] RU-NB - First Day of Classes - Fall 2026
@@ -218,7 +218,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ru-nb-careerexplorationandsucc-bac4b02d47@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART:20260902T160000Z
 DTEND:20260902T190000Z
 SUMMARY:[minor] RU-NB - Career Exploration and Success Open House
@@ -234,7 +234,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ru-nb-welcomeweekpatiopopup-93e1c55b2f@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART:20260903T153000Z
 DTEND:20260903T183000Z
 SUMMARY:[minor] RU-NB - Welcome Week: Patio Pop-Up
@@ -249,7 +249,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ru-nb-rutgersoncampusstudentem-ef5073c166@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART:20260904T133000Z
 DTEND:20260904T163000Z
 SUMMARY:[MAJOR] RU-NB - Rutgers On-campus Student Employment Fair
@@ -267,7 +267,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ru-nb-deadlinemegafairemployer-89f529e6a8@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART;VALUE=DATE:20260904
 DTEND;VALUE=DATE:20260905
 SUMMARY:[MAJOR] RU-NB - [DEADLINE] Mega Fair employer registration closes (
@@ -285,7 +285,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ru-nb-fairprepdropinresumeclin-1dd0da5bf1@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART:20260909T150000Z
 DTEND:20260909T180000Z
 SUMMARY:[minor] RU-NB - Fair Prep: Drop-in Resume Clinic with Employer Volu
@@ -302,7 +302,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ru-nb-fairprephowtopreparefort-d0b57e1e4e@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART:20260909T230000Z
 DTEND:20260910T003000Z
 SUMMARY:[minor] RU-NB - Fair Prep: How to Prepare for the Career Fair
@@ -316,7 +316,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ru-nb-fairprephowtopreparefort-6e0af9f2ac@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART:20260910T160000Z
 DTEND:20260910T170000Z
 SUMMARY:[minor] RU-NB - Fair Prep: How to Prepare for the Career Fair (Mini
@@ -331,7 +331,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ru-nb-fallcareerinternshipmega-f754f69cc8@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART:20260915T153000Z
 DTEND:20260915T193000Z
 SUMMARY:[MAJOR] RU-NB - Fall Career & Internship Mega Fair - Day 1 (Tech\, 
@@ -352,7 +352,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ru-nb-fallcareerinternshipmega-ee77902d26@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART:20260916T153000Z
 DTEND:20260916T193000Z
 SUMMARY:[MAJOR] RU-NB - Fall Career & Internship Mega Fair - Day 2 (Medical
@@ -367,7 +367,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ru-nb-fallcareerinternshipmega-88de014178@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART:20260917T153000Z
 DTEND:20260917T193000Z
 SUMMARY:[MAJOR] RU-NB - Fall Career & Internship Mega Fair - Day 3 (Busines
@@ -382,7 +382,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ru-nb-fallstudyabroadfair-637ee61359@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART:20260916T150000Z
 DTEND:20260916T180000Z
 SUMMARY:[minor] RU-NB - Fall Study Abroad Fair
@@ -398,7 +398,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ru-nb-lastdayforinitialregistr-8dbcac9a7f@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART;VALUE=DATE:20260904
 DTEND;VALUE=DATE:20260905
 SUMMARY:[minor] RU-NB - Last day for initial registrations (5:00pm)
@@ -412,7 +412,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ru-nb-labordayuniversityclosed-cd55521407@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART;VALUE=DATE:20260907
 DTEND;VALUE=DATE:20260908
 SUMMARY:[MAJOR] RU-NB - Labor Day - University Closed
@@ -426,7 +426,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ru-nb-mondayclassesmeetontuesd-06f83301e1@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART;VALUE=DATE:20260908
 DTEND;VALUE=DATE:20260909
 SUMMARY:[minor] RU-NB - Monday classes meet on Tuesday
@@ -440,7 +440,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ru-nb-lastdaytoaddacoursedropw-378360d61f@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART;VALUE=DATE:20260910
 DTEND;VALUE=DATE:20260911
 SUMMARY:[MAJOR] RU-NB - Last day to add a course / drop without a W
@@ -455,7 +455,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ru-nb-wintersessionregistratio-ef25dcb87a@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART;VALUE=DATE:20261005
 DTEND;VALUE=DATE:20261006
 SUMMARY:[minor] RU-NB - Winter Session registration begins
@@ -469,7 +469,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ru-nb-lastdaytowithdrawfromaco-1d32c601e1@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART;VALUE=DATE:20261026
 DTEND;VALUE=DATE:20261027
 SUMMARY:[MAJOR] RU-NB - Last day to withdraw from a course with a W
@@ -483,7 +483,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ru-nb-spring2027registrationbe-2ab9dc7281@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART;VALUE=DATE:20261109
 DTEND;VALUE=DATE:20261110
 SUMMARY:[minor] RU-NB - Spring 2027 registration begins (9:00am)
@@ -497,7 +497,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ru-nb-fridayclassesmeetonwedne-aeb98fe998@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART;VALUE=DATE:20261125
 DTEND;VALUE=DATE:20261126
 SUMMARY:[minor] RU-NB - Friday classes meet on Wednesday
@@ -511,7 +511,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ru-nb-thanksgivingrecessnoclas-bda3333e7e@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART;VALUE=DATE:20261126
 DTEND;VALUE=DATE:20261130
 SUMMARY:[MAJOR] RU-NB - Thanksgiving Recess - No Classes
@@ -526,7 +526,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ru-nb-lastdayofclasses-13a7ac1b97@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:[MAJOR] RU-NB - Last Day of Classes
@@ -541,7 +541,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ru-nb-readingdays-d1cca20767@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:[minor] RU-NB - Reading Days
@@ -557,7 +557,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ru-nb-readingdaydec14lastdayto-9523729686@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:[minor] RU-NB - Reading Day (Dec 14) / Last day to withdraw from th
@@ -575,7 +575,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ru-nb-finalexamperiod-54fb7ad17a@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261223
 SUMMARY:[MAJOR] RU-NB - Final Exam Period
@@ -589,7 +589,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ru-nb-wintersessionbeginswinte-9af63a84e0@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20270101
 SUMMARY:[minor] RU-NB - Winter Session begins / Winter Recess
@@ -605,7 +605,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ru-nb-footballrutgersvsumasspo-4524a7860e@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART:20260903T220000Z
 DTEND:20260904T013000Z
 SUMMARY:[MAJOR] RU-NB - Football: Rutgers vs. UMass (postgame fireworks)
@@ -620,7 +620,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ru-nb-aaccwelcomebacksocial262-a8832b568f@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART:20260904T200000Z
 DTEND:20260904T230000Z
 SUMMARY:[minor] RU-NB - AACC Welcome Back Social 26-27
@@ -634,7 +634,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ru-nb-rutgersglobalexpo-b33abed347@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART:20260909T190000Z
 DTEND:20260909T220000Z
 SUMMARY:[minor] RU-NB - Rutgers Global Expo
@@ -649,7 +649,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ru-nb-rutgersmeetsjapanacelebr-2c80c897d8@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:[MAJOR] RU-NB - Rutgers Meets Japan: A Celebration of Friendship
@@ -664,7 +664,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ru-nb-constitutiondayconversat-694d225347@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART;VALUE=DATE:20260915
 DTEND;VALUE=DATE:20260916
 SUMMARY:[MAJOR] RU-NB - Constitution Day Conversation 2026 - Akhil Reed Ama
@@ -679,7 +679,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ru-nb-footballrutgersvsuscnewj-ae293deb27@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART:20260919T193000Z
 DTEND:20260919T230000Z
 SUMMARY:[MAJOR] RU-NB - Football: Rutgers vs. USC (New Jersey Day / Scarlet
@@ -694,7 +694,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ru-nb-rutgerssymphonyorchestra-36339c9209@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART:20260920T210000Z
 DTEND:20260920T230000Z
 SUMMARY:[minor] RU-NB - Rutgers Symphony Orchestra Opening Night
@@ -708,7 +708,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ru-nb-footballrutgersvshowardr-645a23feed@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART:20260925T230000Z
 DTEND:20260926T023000Z
 SUMMARY:[MAJOR] RU-NB - Football: Rutgers vs. Howard (R Community Day)
@@ -722,7 +722,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ru-nb-ultimodomingohispanicher-9156937ab3@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART:20260927T170000Z
 DTEND:20260927T190000Z
 SUMMARY:[minor] RU-NB - Ultimo Domingo: Hispanic Heritage Month
@@ -736,7 +736,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ru-nb-homecomingfamilyweekend-585e3e8702@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART;VALUE=DATE:20261001
 DTEND;VALUE=DATE:20261005
 SUMMARY:[MAJOR] RU-NB - Homecoming & Family Weekend
@@ -754,7 +754,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ru-nb-therutgersboardwalkhomec-f0cc767f73@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART:20261003T200000Z
 DTEND:20261004T000000Z
 SUMMARY:[MAJOR] RU-NB - The Rutgers Boardwalk (Homecoming)
@@ -770,7 +770,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ru-nb-footballrutgersvsindiana-659f5c4232@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART:20261004T000000Z
 DTEND:20261004T033000Z
 SUMMARY:[MAJOR] RU-NB - Football: Rutgers vs. Indiana (Homecoming)
@@ -784,7 +784,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ru-nb-5thannualrutgersneuroacc-7903849836@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART:20261009T130000Z
 DTEND:20261009T200000Z
 SUMMARY:[MAJOR] RU-NB - 5th Annual Rutgers NeuroAccessibility Summit
@@ -799,7 +799,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ru-nb-njmonumentstomigrationan-ad5cb27def@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART:20261016T143000Z
 DTEND:20261016T213000Z
 SUMMARY:[MAJOR] RU-NB - NJ Monuments to Migration and Labor Conference
@@ -813,7 +813,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ru-nb-ultimodomingodiadelosmue-3ee30cdeea@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART:20261025T170000Z
 DTEND:20261025T190000Z
 SUMMARY:[minor] RU-NB - Ultimo Domingo: Dia de los Muertos
@@ -827,7 +827,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ru-nb-footballrutgersvsmichiga-edb1363469@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
 SUMMARY:[MAJOR] RU-NB - Football: Rutgers vs. Michigan (Halloween On the Ba
@@ -842,7 +842,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ru-nb-footballrutgersvsnebrask-aca4229c07@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART;VALUE=DATE:20261114
 DTEND;VALUE=DATE:20261115
 SUMMARY:[MAJOR] RU-NB - Football: Rutgers vs. Nebraska (Military Appreciati
@@ -857,7 +857,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ru-nb-rutgerscommunityfarmersm-b81199c32b@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART:20261122T140000Z
 DTEND:20261122T200000Z
 SUMMARY:[minor] RU-NB - Rutgers Community Farmers Market - final day
@@ -871,7 +871,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ru-nb-footballrutgersvsmichiga-ae9744afb3@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:[MAJOR] RU-NB - Football: Rutgers vs. Michigan State (Holiday Fest 
@@ -886,7 +886,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ru-nb-zimmerlistudybreak-1dbc3409be@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART:20261211T160000Z
 DTEND:20261212T010000Z
 SUMMARY:[minor] RU-NB - Zimmerli Study Break
@@ -900,7 +900,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ru-nb-actioninvolvementfairspo-bdad34dd51@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART;VALUE=DATE:20260817
 DTEND;VALUE=DATE:20260818
 SUMMARY:[MAJOR] RU-NB - [ACTION] Involvement Fair sponsorship - effectively
@@ -918,7 +918,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ru-nb-dininghalltablingblackou-2da12c5d2a@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART;VALUE=DATE:20260901
 DTEND;VALUE=DATE:20260912
 SUMMARY:[minor] RU-NB - Dining hall tabling BLACKOUT (first two weeks)
@@ -936,7 +936,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ru-nb-finalorientationsession-aebbde1315@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART:20260826T130000Z
 DTEND:20260826T200000Z
 SUMMARY:[minor] RU-NB - Final Orientation session
@@ -950,7 +950,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ru-nb-welcomeweekcommuterwelco-1a1156ca35@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART:20260827T190000Z
 DTEND:20260827T203000Z
 SUMMARY:[minor] RU-NB - Welcome Week: Commuter Welcome Social
@@ -965,7 +965,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ru-nb-welcomeweekclassphoto-917b23ea9c@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART;VALUE=DATE:20260827
 DTEND;VALUE=DATE:20260828
 SUMMARY:[minor] RU-NB - Welcome Week: Class Photo
@@ -979,7 +979,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ru-nb-welcomeweekhelpmefindmyc-78c6e6caf6@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART:20260828T170000Z
 DTEND:20260828T200000Z
 SUMMARY:[minor] RU-NB - Welcome Week: Help Me Find My Classes
@@ -993,7 +993,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ru-nb-welcomeweekrusplashpoolp-a8d28fd35c@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART:20260828T190000Z
 DTEND:20260828T220000Z
 SUMMARY:[minor] RU-NB - Welcome Week: RU SPLASH Pool Party
@@ -1007,7 +1007,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ru-nb-welcomeweekadventurerech-bb9bbcdaef@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART:20260828T200000Z
 DTEND:20260828T230000Z
 SUMMARY:[minor] RU-NB - Welcome Week: Adventure REC Hangout
@@ -1021,7 +1021,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ru-nb-welcomeweeklateknightpre-86066f0b16@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART:20260829T010000Z
 DTEND:20260829T040000Z
 SUMMARY:[minor] RU-NB - Welcome Week: Late Knight Preview
@@ -1035,7 +1035,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ru-nb-welcomeweekfirstgenerati-6a82b5ead7@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART:20260829T170000Z
 DTEND:20260829T190000Z
 SUMMARY:[minor] RU-NB - Welcome Week: First Generation Social
@@ -1049,7 +1049,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ru-nb-welcomeweekshoppershuttl-ef0fe01737@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART:20260829T190000Z
 DTEND:20260829T210000Z
 SUMMARY:[minor] RU-NB - Welcome Week: Shopper Shuttles and Pop-Up Shops
@@ -1064,7 +1064,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ru-nb-scarletnightbigshow-be3448b090@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART:20260829T230000Z
 DTEND:20260830T020000Z
 SUMMARY:[MAJOR] RU-NB - Scarlet Night: BIG SHOW
@@ -1078,7 +1078,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ru-nb-welcomeweekclubdmsilentd-235d3aad3c@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART:20260830T010000Z
 DTEND:20260830T040000Z
 SUMMARY:[minor] RU-NB - Welcome Week: Club DM Silent Disco
@@ -1092,7 +1092,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ru-nb-welcomeweekstanduppaddle-3ac9e77017@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART:20260830T130000Z
 DTEND:20260830T180000Z
 SUMMARY:[minor] RU-NB - Welcome Week: Stand Up Paddleboarding
@@ -1106,7 +1106,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ru-nb-welcomeweekyogainthepark-87ed3ca067@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART:20260830T143000Z
 DTEND:20260830T160000Z
 SUMMARY:[minor] RU-NB - Welcome Week: Yoga in the Park
@@ -1121,7 +1121,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ru-nb-scarletnightthinkfasttri-661ae06d81@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART:20260831T000000Z
 DTEND:20260831T030000Z
 SUMMARY:[minor] RU-NB - Scarlet Night: ThinkFast Trivia
@@ -1135,7 +1135,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ru-nb-scarletnightauxcordwarsm-c065794029@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART:20260831T000000Z
 DTEND:20260831T020000Z
 SUMMARY:[minor] RU-NB - Scarlet Night: Aux Cord Wars Music Trivia
@@ -1149,7 +1149,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ru-nb-involvementfair2026raind-b5a29dc392@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART:20260831T140000Z
 DTEND:20260831T220000Z
 SUMMARY:[minor] RU-NB - Involvement Fair 2026 - RAIN DATE
@@ -1166,7 +1166,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ru-nb-scarletnightcookiesandcr-ce5d7bfe4e@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART:20260901T000000Z
 DTEND:20260901T030000Z
 SUMMARY:[minor] RU-NB - Scarlet Night: Cookies and Crafts
@@ -1180,7 +1180,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ru-nb-rupapresentspostersales-4d4b639893@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART:20260830T140000Z
 DTEND:20260902T220000Z
 SUMMARY:[minor] RU-NB - RUPA Presents: Poster Sales
@@ -1195,7 +1195,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ru-nb-rutgerszonetrivia-4bbe5a7790@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART:20260903T230000Z
 DTEND:20260904T003000Z
 SUMMARY:[minor] RU-NB - Rutgers Zone Trivia
@@ -1209,7 +1209,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ru-nb-deansdogsandhotdogs-86dbac05cc@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART:20260904T150000Z
 DTEND:20260904T190000Z
 SUMMARY:[minor] RU-NB - Deans\, Dogs\, and Hot Dogs
@@ -1223,7 +1223,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ru-nb-lateknightwelcomebackbin-7f9c078ab1@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART:20260905T010000Z
 DTEND:20260905T040000Z
 SUMMARY:[minor] RU-NB - Late Knight: Welcome Back Bingo
@@ -1236,7 +1236,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ru-nb-welcomeweeksixflagstrip-3b460243e4@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART:20260905T133000Z
 DTEND:20260905T210000Z
 SUMMARY:[minor] RU-NB - Welcome Week: Six Flags Trip
@@ -1250,7 +1250,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ru-nb-welcomeweekphilliesgamet-0a18306dda@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART:20260906T143000Z
 DTEND:20260906T210000Z
 SUMMARY:[minor] RU-NB - Welcome Week: Phillies Game Trip
@@ -1264,7 +1264,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ru-nb-rutgerscinemafreemoviela-45ee23658b@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART:20260907T230000Z
 DTEND:20260908T020000Z
 SUMMARY:[minor] RU-NB - Rutgers Cinema Free Movie (Labor Day)
@@ -1278,7 +1278,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ru-nb-rutgersdemocracylabwelco-2bf79696f4@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART:20260908T190000Z
 DTEND:20260908T220000Z
 SUMMARY:[minor] RU-NB - Rutgers Democracy Lab Welcome Bash
@@ -1292,7 +1292,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ru-nb-basicneedsresourcefair-3ca7bcbca1@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART:20260909T140000Z
 DTEND:20260909T210000Z
 SUMMARY:[minor] RU-NB - Basic Needs Resource Fair
@@ -1308,7 +1308,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ru-nb-homecomingfamilyweekendt-a512989405@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART:20261003T210000Z
 DTEND:20261003T230000Z
 SUMMARY:[MAJOR] RU-NB - Homecoming & Family Weekend Tailgate
@@ -1325,7 +1325,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ru-nb-adaptivesportsday-3175842c72@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART:20261009T170000Z
 DTEND:20261010T000000Z
 SUMMARY:[minor] RU-NB - Adaptive Sports Day
@@ -1334,6 +1334,984 @@ DESCRIPTION:SCALE: minor\n\nAdaptive sports programming run by Rutgers Recr
  eation.\n\nSOURCE: https://studentaffairs.rutgers.edu/events\n\n(Compiled 
  2026-08-10. Verify before acting.)
 CATEGORIES:RU-NB\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ru-nb-ruswimschool-1034fd9ac1@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART:20260902T213000Z
+DTEND:20260902T233000Z
+SUMMARY:[minor] RU-NB - RU Swim School
+LOCATION:Werblin Recreation Center\, Busch Campus\, Rutgers-New Brunswick
+DESCRIPTION:SCALE: minor\n\nFree two-hour swim lesson programme for all abi
+ lities\; begins in the patio pool with advanced swimmers moving to the Oly
+ mpic pool.\n\nSOURCE: https://studentaffairs.rutgers.edu/events\n\n(Compil
+ ed 2026-08-10. Verify before acting.)
+CATEGORIES:RU-NB\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ru-nb-farmersmarketwelcomeweek-476777c09d@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART:20260903T150000Z
+DTEND:20260903T200000Z
+SUMMARY:[minor] RU-NB - Farmer's Market (Welcome Week)
+LOCATION:CASC Morrell Street\, Rutgers-New Brunswick
+DESCRIPTION:SCALE: minor\n\nSeasonal produce and local vendors. Distinct fr
+ om the Rutgers Community Farmers Market already in this calendar.\n\nSOURC
+ E: https://studentaffairs.rutgers.edu/events\n\n(Compiled 2026-08-10. Veri
+ fy before acting.)
+CATEGORIES:RU-NB\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ru-nb-cafedemocracymentalhealt-e07d5dbb8d@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART:20260903T203000Z
+DTEND:20260903T220000Z
+SUMMARY:[minor] RU-NB - Cafe Democracy: Mental Health and Democracy
+LOCATION:Rutgers-New Brunswick (venue not published)
+DESCRIPTION:SCALE: minor\n\nLaunch of the Cafe Democracy series for the Eag
+ leton Institute of Politics' 70th anniversary.\n\nSOURCE: https://studenta
+ ffairs.rutgers.edu/events\n\n(Compiled 2026-08-10. Verify before acting.)
+CATEGORIES:RU-NB\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ru-nb-welcomeweekcivicsbootcam-4141097e6a@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART:20260903T170000Z
+DTEND:20260903T190000Z
+SUMMARY:[minor] RU-NB - Welcome Week Civics Boot Camp
+LOCATION:College Avenue Student Center Room 108\, Rutgers-New Brunswick
+DESCRIPTION:SCALE: minor\n\nRutgers Democracy Lab at Eagleton.\n\nSOURCE: h
+ ttps://studentaffairs.rutgers.edu/events\n\n(Compiled 2026-08-10. Verify b
+ efore acting.)
+CATEGORIES:RU-NB\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ru-nb-odspopinacademicaccommod-b4714d150b@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART:20260902T170000Z
+DTEND:20260902T190000Z
+SUMMARY:[minor] RU-NB - ODS Pop In - Academic Accommodation Questions
+LOCATION:Graduate Student Lounge (behind Panera Bread)\, Rutgers-New Brunsw
+ ick
+DESCRIPTION:SCALE: minor\n\nOffice of Disability Services drop-in.\n\nSOURC
+ E: https://studentaffairs.rutgers.edu/events\n\n(Compiled 2026-08-10. Veri
+ fy before acting.)
+CATEGORIES:RU-NB\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ru-nb-diveintosuccessodsopenho-da72436f96@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART:20260903T163000Z
+DTEND:20260903T173000Z
+SUMMARY:[minor] RU-NB - Dive Into Success! ODS Open House
+LOCATION:Lucy Stone Hall A145\, Livingston Campus\, Rutgers-New Brunswick
+DESCRIPTION:SCALE: minor\n\nOffice of Disability Services open house.\n\nSO
+ URCE: https://studentaffairs.rutgers.edu/events\n\n(Compiled 2026-08-10. V
+ erify before acting.)
+CATEGORIES:RU-NB\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ru-nb-sjeopenhouseparty-b92b62481e@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART:20260904T160000Z
+DTEND:20260904T190000Z
+SUMMARY:[minor] RU-NB - SJE Open House Party
+LOCATION:Center for Social Justice Education and LGBT Communities (backyard
+ )\, Rutgers-New Brunswick
+DESCRIPTION:SCALE: minor\n\nAnnual open house with barbecue\, lawn games\, 
+ live music and building tours.\n\nSOURCE: https://studentaffairs.rutgers.e
+ du/events\n\n(Compiled 2026-08-10. Verify before acting.)
+CATEGORIES:RU-NB\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ru-nb-vonthunssunflowermazepic-14e5ba9e0c@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART:20260907T133000Z
+DTEND:20260907T190000Z
+SUMMARY:[minor] RU-NB - Von Thuns Sunflower Maze & Picking Trip
+LOCATION:Von Thuns Farms (bus from Rutgers-New Brunswick)
+DESCRIPTION:SCALE: minor\n\nLabor Day trip. $15 fee. Bus leaves campus at 1
+ 0:00am and departs the farm at 2:00pm.\n\nSOURCE: https://studentaffairs.r
+ utgers.edu/events\n\n(Compiled 2026-08-10. Verify before acting.)
+CATEGORIES:RU-NB\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ru-nb-zimmerlihighlightstourse-9a25fa7b80@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART:20260913T180000Z
+DTEND:20260913T190000Z
+SUMMARY:[minor] RU-NB - Zimmerli Highlights Tour (September)
+LOCATION:Zimmerli Art Museum\, Rutgers-New Brunswick
+DESCRIPTION:SCALE: minor\n\nGuided highlights tour of the collection.\n\nSO
+ URCE: https://newbrunswick.rutgers.edu/events\n\n(Compiled 2026-08-10. Ver
+ ify before acting.)
+CATEGORIES:RU-NB\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ru-nb-democracysummerresearchs-cab2db13dc@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART:20260917T170000Z
+DTEND:20260917T200000Z
+SUMMARY:[minor] RU-NB - Democracy Summer Research Symposium
+LOCATION:Cook Student Center\, 59 Biel Road\, Rutgers-New Brunswick
+DESCRIPTION:SCALE: minor\n\nRutgers Democracy Lab symposium presenting 25 d
+ octoral research projects on U.S. democracy.\n\nSOURCE: https://studentaff
+ airs.rutgers.edu/events\n\n(Compiled 2026-08-10. Verify before acting.)
+CATEGORIES:RU-NB\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ru-nb-lateknightnoveltynight-29be4bedc0@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART:20260919T010000Z
+DTEND:20260919T040000Z
+SUMMARY:[minor] RU-NB - Late Knight: Novelty Night
+LOCATION:Livingston Student Center\, Rutgers-New Brunswick
+DESCRIPTION:SCALE: minor\n\nFree to Rutgers-New Brunswick students.\n\nSOUR
+ CE: https://sca.rutgers.edu/campus-involvement/traditions-and-signature-pr
+ ograms/late-knight\n\n(Compiled 2026-08-10. Verify before acting.)
+CATEGORIES:RU-NB\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ru-nb-fluclinicsep22collegeave-d47c2145fe@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART:20260922T150000Z
+DTEND:20260922T214500Z
+SUMMARY:[minor] RU-NB - Flu Clinic (Sep 22\, College Avenue)
+LOCATION:The Yard\, College Avenue\, Rutgers-New Brunswick
+DESCRIPTION:SCALE: minor\n\nWalk-in flu clinic\, no appointment needed\; th
+ e first 100 receive a t-shirt.\n\nSOURCE: https://studentaffairs.rutgers.e
+ du/events\n\n(Compiled 2026-08-10. Verify before acting.)
+CATEGORIES:RU-NB\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ru-nb-zimmerlihighlightstourin-3bb7a5a3ef@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART:20260926T190000Z
+DTEND:20260926T200000Z
+SUMMARY:[minor] RU-NB - Zimmerli Highlights Tour in Spanish
+LOCATION:Zimmerli Art Museum\, Rutgers-New Brunswick
+DESCRIPTION:SCALE: minor\n\nGuided highlights tour presented in Spanish.\n\
+ nSOURCE: https://newbrunswick.rutgers.edu/events\n\n(Compiled 2026-08-10. 
+ Verify before acting.)
+CATEGORIES:RU-NB\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ru-nb-fluclinicsep29livingston-3ddd8d9c2a@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART:20260929T150000Z
+DTEND:20260929T214500Z
+SUMMARY:[minor] RU-NB - Flu Clinic (Sep 29\, Livingston)
+LOCATION:Livingston Student Center Multipurpose Room\, Rutgers-New Brunswic
+ k
+DESCRIPTION:SCALE: minor\n\nWalk-in flu clinic.\n\nSOURCE: https://studenta
+ ffairs.rutgers.edu/events\n\n(Compiled 2026-08-10. Verify before acting.)
+CATEGORIES:RU-NB\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ru-nb-rutgerszonetriviaoctober-035384698f@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART:20261001T230000Z
+DTEND:20261002T003000Z
+SUMMARY:[minor] RU-NB - Rutgers Zone Trivia (October)
+LOCATION:Rutgers Zone\, Livingston Student Center\, Rutgers-New Brunswick
+DESCRIPTION:SCALE: minor\n\nMonthly trivia night\, first Thursday.\n\nSOURC
+ E: https://studentaffairs.rutgers.edu/events\n\n(Compiled 2026-08-10. Veri
+ fy before acting.)
+CATEGORIES:RU-NB\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ru-nb-odssensorywellnessfair-0a2c3b91d6@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART:20261001T163000Z
+DTEND:20261001T180000Z
+SUMMARY:[minor] RU-NB - ODS Sensory Wellness Fair
+LOCATION:Lucy Stone Hall A145\, Livingston Campus\, Rutgers-New Brunswick
+DESCRIPTION:SCALE: minor\n\nOffice of Disability Services fair for Disabili
+ ty Awareness Month.\n\nSOURCE: https://studentaffairs.rutgers.edu/events\n
+ \n(Compiled 2026-08-10. Verify before acting.)
+CATEGORIES:RU-NB\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ru-nb-sparknightdisabilityawar-72b92cf2f3@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART:20261001T210000Z
+DTEND:20261002T000000Z
+SUMMARY:[minor] RU-NB - SparkNight: Disability Awareness Month
+LOCATION:Zimmerli Art Museum\, 71 Hamilton Street\, Rutgers-New Brunswick
+DESCRIPTION:SCALE: minor\n\nFree monthly art party\, open to the public.\n\
+ nSOURCE: https://newbrunswick.rutgers.edu/events\n\n(Compiled 2026-08-10. 
+ Verify before acting.)
+CATEGORIES:RU-NB\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ru-nb-lateknighthomecomingedit-3b47434931@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART:20261003T010000Z
+DTEND:20261003T040000Z
+SUMMARY:[MAJOR] RU-NB - Late Knight: Homecoming Edition
+LOCATION:Livingston Student Center\, Rutgers-New Brunswick
+DESCRIPTION:SCALE: MAJOR\n\nTHE ONLY event-level Homecoming programming pub
+ lished anywhere as of 2026-08-31. The Oct 1-4 Homecoming schedule is other
+ wise still unpublished.\n\nSOURCE: https://sca.rutgers.edu/campus-involvem
+ ent/traditions-and-signature-programs/late-knight\n\n(Compiled 2026-08-10.
+  Verify before acting.)
+CATEGORIES:RU-NB\,MAJOR
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ru-nb-fluclinicoct7cook-9e8e3ce1ee@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART:20261007T150000Z
+DTEND:20261007T214500Z
+SUMMARY:[minor] RU-NB - Flu Clinic (Oct 7\, Cook)
+LOCATION:Institute for Food\, Nutrition and Health\, Cook Campus\, Rutgers-
+ New Brunswick
+DESCRIPTION:SCALE: minor\n\nWalk-in flu clinic.\n\nSOURCE: https://studenta
+ ffairs.rutgers.edu/events\n\n(Compiled 2026-08-10. Verify before acting.)
+CATEGORIES:RU-NB\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ru-nb-lateknightthinkfasttrivi-23f8ccd515@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART:20261017T010000Z
+DTEND:20261017T040000Z
+SUMMARY:[minor] RU-NB - Late Knight: ThinkFast Trivia
+LOCATION:College Avenue Student Center\, Rutgers-New Brunswick
+DESCRIPTION:SCALE: minor\n\nInteractive trivia game show with a $200 cash p
+ rize.\n\nSOURCE: https://sca.rutgers.edu/campus-involvement/traditions-and
+ -signature-programs/late-knight\n\n(Compiled 2026-08-10. Verify before act
+ ing.)
+CATEGORIES:RU-NB\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ru-nb-fluclinicoct20collegeave-4de4c09233@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART:20261020T150000Z
+DTEND:20261020T214500Z
+SUMMARY:[minor] RU-NB - Flu Clinic (Oct 20\, College Avenue)
+LOCATION:The Yard\, College Avenue\, Rutgers-New Brunswick
+DESCRIPTION:SCALE: minor\n\nWalk-in flu clinic.\n\nSOURCE: https://studenta
+ ffairs.rutgers.edu/events\n\n(Compiled 2026-08-10. Verify before acting.)
+CATEGORIES:RU-NB\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ru-nb-fluclinicoct27busch-7e9f7dc934@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART:20261027T150000Z
+DTEND:20261027T214500Z
+SUMMARY:[minor] RU-NB - Flu Clinic (Oct 27\, Busch)
+LOCATION:Busch Student Center Multipurpose Room\, Rutgers-New Brunswick
+DESCRIPTION:SCALE: minor\n\nWalk-in flu clinic.\n\nSOURCE: https://studenta
+ ffairs.rutgers.edu/events\n\n(Compiled 2026-08-10. Verify before acting.)
+CATEGORIES:RU-NB\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ru-nb-lateknightsilentdisco-630087da1d@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART:20261031T010000Z
+DTEND:20261031T040000Z
+SUMMARY:[minor] RU-NB - Late Knight: Silent Disco
+LOCATION:Busch Student Center\, Rutgers-New Brunswick
+DESCRIPTION:SCALE: minor\n\nSilent disco.\n\nSOURCE: https://sca.rutgers.ed
+ u/campus-involvement/traditions-and-signature-programs/late-knight\n\n(Com
+ piled 2026-08-10. Verify before acting.)
+CATEGORIES:RU-NB\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ru-nb-rutgerszonetrivianovembe-bbf4d3838c@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART:20261106T000000Z
+DTEND:20261106T013000Z
+SUMMARY:[minor] RU-NB - Rutgers Zone Trivia (November)
+LOCATION:Rutgers Zone\, Livingston Student Center\, Rutgers-New Brunswick
+DESCRIPTION:SCALE: minor\n\nMonthly trivia night.\n\nSOURCE: https://studen
+ taffairs.rutgers.edu/events\n\n(Compiled 2026-08-10. Verify before acting.
+ )
+CATEGORIES:RU-NB\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ru-nb-sparknightnativeamerican-04ed089827@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART:20261105T220000Z
+DTEND:20261106T010000Z
+SUMMARY:[minor] RU-NB - SparkNight: Native American Heritage Month
+LOCATION:Zimmerli Art Museum\, Rutgers-New Brunswick
+DESCRIPTION:SCALE: minor\n\nFree monthly art party\, open to the public.\n\
+ nSOURCE: https://newbrunswick.rutgers.edu/events\n\n(Compiled 2026-08-10. 
+ Verify before acting.)
+CATEGORIES:RU-NB\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ru-nb-lateknightfallfest-b93a87d23d@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART:20261114T020000Z
+DTEND:20261114T050000Z
+SUMMARY:[minor] RU-NB - Late Knight: Fall Fest
+LOCATION:Douglass Student Center\, Rutgers-New Brunswick
+DESCRIPTION:SCALE: minor\n\nDATE CONTESTED\, entered as Nov 13. The Student
+  Affairs calendar says Thursday November 12 (and carries a corrupt year va
+ lue of 0026 in the same record)\; the Student Centers Late Knight page say
+ s Friday November 13. Every other Late Knight this term falls on a Friday\
+ , and Nov 13 is the Friday - hence Nov 13. Both are official Rutgers pages
+ \; verify before relying on either.\n\nSOURCE: https://sca.rutgers.edu/cam
+ pus-involvement/traditions-and-signature-programs/late-knight\n\n(Compiled
+  2026-08-10. Verify before acting.)
+CATEGORIES:RU-NB\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ru-nb-rutgerszonetriviadecembe-8dc44c65f7@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART:20261204T000000Z
+DTEND:20261204T013000Z
+SUMMARY:[minor] RU-NB - Rutgers Zone Trivia (December)
+LOCATION:Rutgers Zone\, Livingston Student Center\, Rutgers-New Brunswick
+DESCRIPTION:SCALE: minor\n\nMonthly trivia night.\n\nSOURCE: https://studen
+ taffairs.rutgers.edu/events\n\n(Compiled 2026-08-10. Verify before acting.
+ )
+CATEGORIES:RU-NB\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ru-nb-allyzonetrainingjewishal-107c71d1e5@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART:20260909T140000Z
+DTEND:20260909T160000Z
+SUMMARY:[minor] RU-NB - Ally Zone Training: Jewish Ally Zone
+LOCATION:Graduate Student Lounge\, College Avenue\, Rutgers-New Brunswick
+DESCRIPTION:SCALE: minor\n\nTyler Clementi Center training.\n\nSOURCE: http
+ s://studentaffairs.rutgers.edu/events\n\n(Compiled 2026-08-10. Verify befo
+ re acting.)
+CATEGORIES:RU-NB\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ru-nb-lgbtqiagradstudentwelcom-bd591682ef@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART:20260909T210000Z
+DTEND:20260909T230000Z
+SUMMARY:[minor] RU-NB - LGBTQIA+ Grad Student Welcome
+LOCATION:Center for Social Justice Education and LGBT Communities\, Rutgers
+ -New Brunswick
+DESCRIPTION:SCALE: minor\n\nWelcome event for LGBTQIA+ graduate students.\n
+ \nSOURCE: https://studentaffairs.rutgers.edu/events\n\n(Compiled 2026-08-1
+ 0. Verify before acting.)
+CATEGORIES:RU-NB\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ru-nb-respondingtobiasproactiv-b3cfc2a419@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART:20260910T153000Z
+DTEND:20260910T170000Z
+SUMMARY:[minor] RU-NB - Responding to Bias Proactively
+LOCATION:Online
+DESCRIPTION:SCALE: minor\n\nTyler Clementi Center session. NOTE: this is th
+ e only substantive event anyone has published inside the Sep 10-12 Welcome
+  Week window.\n\nSOURCE: https://studentaffairs.rutgers.edu/events\n\n(Com
+ piled 2026-08-10. Verify before acting.)
+CATEGORIES:RU-NB\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ru-nb-thetadforumseptember10-ac0908def9@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART:20260910T160000Z
+DTEND:20260910T180000Z
+SUMMARY:[minor] RU-NB - The TAD Forum (September 10)
+LOCATION:The Yard\, College Avenue\, Rutgers-New Brunswick
+DESCRIPTION:SCALE: minor\n\nTalking Across Difference forum\, run by the Ea
+ gleton Institute of Politics. Series also runs Sep 24\, Oct 8\, Oct 22 and
+  Nov 6.\n\nSOURCE: https://studentaffairs.rutgers.edu/events\n\n(Compiled 
+ 2026-08-10. Verify before acting.)
+CATEGORIES:RU-NB\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ru-nb-thetadforumseptember24-214ba78e81@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART:20260924T160000Z
+DTEND:20260924T180000Z
+SUMMARY:[minor] RU-NB - The TAD Forum (September 24)
+LOCATION:The Yard\, College Avenue\, Rutgers-New Brunswick
+DESCRIPTION:SCALE: minor\n\nTalking Across Difference forum.\n\nSOURCE: htt
+ ps://studentaffairs.rutgers.edu/events\n\n(Compiled 2026-08-10. Verify bef
+ ore acting.)
+CATEGORIES:RU-NB\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ru-nb-thetadforumoctober8-24c891928f@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART:20261008T160000Z
+DTEND:20261008T180000Z
+SUMMARY:[minor] RU-NB - The TAD Forum (October 8)
+LOCATION:The Yard\, College Avenue\, Rutgers-New Brunswick
+DESCRIPTION:SCALE: minor\n\nTalking Across Difference forum.\n\nSOURCE: htt
+ ps://studentaffairs.rutgers.edu/events\n\n(Compiled 2026-08-10. Verify bef
+ ore acting.)
+CATEGORIES:RU-NB\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ru-nb-thetadforumoctober22-700c3904ca@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART:20261022T160000Z
+DTEND:20261022T180000Z
+SUMMARY:[minor] RU-NB - The TAD Forum (October 22)
+LOCATION:The Yard\, College Avenue\, Rutgers-New Brunswick
+DESCRIPTION:SCALE: minor\n\nTalking Across Difference forum.\n\nSOURCE: htt
+ ps://studentaffairs.rutgers.edu/events\n\n(Compiled 2026-08-10. Verify bef
+ ore acting.)
+CATEGORIES:RU-NB\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ru-nb-thetadforumnovember6-7e71bd4ad0@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART:20261106T170000Z
+DTEND:20261106T190000Z
+SUMMARY:[minor] RU-NB - The TAD Forum (November 6)
+LOCATION:The Yard\, College Avenue\, Rutgers-New Brunswick
+DESCRIPTION:SCALE: minor\n\nTalking Across Difference forum.\n\nSOURCE: htt
+ ps://studentaffairs.rutgers.edu/events\n\n(Compiled 2026-08-10. Verify bef
+ ore acting.)
+CATEGORIES:RU-NB\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ru-nb-allyzonetrainingmuslimal-a4c3f0ac4f@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART:20260915T140000Z
+DTEND:20260915T160000Z
+SUMMARY:[minor] RU-NB - Ally Zone Training: Muslim Ally Zone
+LOCATION:Graduate Student Lounge\, College Avenue\, Rutgers-New Brunswick
+DESCRIPTION:SCALE: minor\n\nTyler Clementi Center training.\n\nSOURCE: http
+ s://studentaffairs.rutgers.edu/events\n\n(Compiled 2026-08-10. Verify befo
+ re acting.)
+CATEGORIES:RU-NB\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ru-nb-createdequalcitizenshipe-92a039bffc@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART:20260915T223000Z
+DTEND:20260915T233000Z
+SUMMARY:[minor] RU-NB - Created Equal? Citizenship\, Equality\, and America
+ 's 250th
+LOCATION:New Brunswick Theological Seminary\, New Brunswick NJ
+DESCRIPTION:SCALE: minor\n\nRutgers Democracy Lab public lecture.\n\nSOURCE
+ : https://studentaffairs.rutgers.edu/events\n\n(Compiled 2026-08-10. Verif
+ y before acting.)
+CATEGORIES:RU-NB\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ru-nb-astudentdiscussionwithpr-09dd47e346@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART:20260916T123000Z
+DTEND:20260916T140000Z
+SUMMARY:[minor] RU-NB - A Student Discussion with Professor Akhil Amar
+LOCATION:Eagleton Institute of Politics\, Rutgers-New Brunswick
+DESCRIPTION:SCALE: minor\n\nDOUBLE-LISTED AT SOURCE: two Eagleton programme
+ s each publish this for Sep 16 - the Rutgers Democracy Lab as 'Continuing 
+ the Conversation: a Student Discussion with Professor Akhil Amar' ending 9
+ :45am\, and Talking Across Difference as 'A Student Discussion with Profes
+ sor Akhil Amar' ending 10:00am. Same start and venue\; almost certainly on
+ e event. Related to the Sep 15 Constitution Day Conversation already in th
+ is calendar.\n\nSOURCE: https://studentaffairs.rutgers.edu/events\n\n(Comp
+ iled 2026-08-10. Verify before acting.)
+CATEGORIES:RU-NB\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ru-nb-tadsocial-173be2f385@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART:20260917T210000Z
+DTEND:20260918T000000Z
+SUMMARY:[minor] RU-NB - TAD Social
+LOCATION:College Avenue Student Center\, Rutgers-New Brunswick
+DESCRIPTION:SCALE: minor\n\nTalking Across Difference social.\n\nSOURCE: ht
+ tps://studentaffairs.rutgers.edu/events\n\n(Compiled 2026-08-10. Verify be
+ fore acting.)
+CATEGORIES:RU-NB\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ru-nb-donutsanddropinodsfriend-15003ece15@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART:20260918T140000Z
+DTEND:20260918T150000Z
+SUMMARY:[minor] RU-NB - Donuts and Drop In! ODS & Friends
+LOCATION:Lucy Stone Hall A145\, Livingston Campus\, Rutgers-New Brunswick
+DESCRIPTION:SCALE: minor\n\nOffice of Disability Services drop-in.\n\nSOURC
+ E: https://studentaffairs.rutgers.edu/events\n\n(Compiled 2026-08-10. Veri
+ fy before acting.)
+CATEGORIES:RU-NB\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ru-nb-humanlibraryinformations-4afb44ea86@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART:20260923T160000Z
+DTEND:20260923T180000Z
+SUMMARY:[minor] RU-NB - Human Library Information Session (in person)
+LOCATION:Gathering Lounge\, Livingston Student Center\, Rutgers-New Brunswi
+ ck
+DESCRIPTION:SCALE: minor\n\nTyler Clementi Center information session.\n\nS
+ OURCE: https://studentaffairs.rutgers.edu/events\n\n(Compiled 2026-08-10. 
+ Verify before acting.)
+CATEGORIES:RU-NB\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ru-nb-humanlibraryinformations-26988e4ee2@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART:20260924T170000Z
+DTEND:20260924T180000Z
+SUMMARY:[minor] RU-NB - Human Library Information Session (online)
+LOCATION:Online
+DESCRIPTION:SCALE: minor\n\nTyler Clementi Center information session.\n\nS
+ OURCE: https://studentaffairs.rutgers.edu/events\n\n(Compiled 2026-08-10. 
+ Verify before acting.)
+CATEGORIES:RU-NB\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ru-nb-claraatoolfornavigatingc-42b085891b@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART:20260928T170000Z
+DTEND:20260928T183000Z
+SUMMARY:[minor] RU-NB - CLARA: A Tool for Navigating Contentious Conversati
+ ons
+LOCATION:Online
+DESCRIPTION:SCALE: minor\n\nTyler Clementi Center workshop.\n\nSOURCE: http
+ s://studentaffairs.rutgers.edu/events\n\n(Compiled 2026-08-10. Verify befo
+ re acting.)
+CATEGORIES:RU-NB\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ru-nb-letstalkwithartmonthlyse-9fcbb8032f@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART:20261001T180000Z
+DTEND:20261001T200000Z
+SUMMARY:[minor] RU-NB - Let's Talk With Art (monthly series)
+LOCATION:The Hatchery\, Alexander Library\, Rutgers-New Brunswick
+DESCRIPTION:SCALE: minor\n\nCAPS programme. Also runs Oct 15\, Nov 5\, Nov 
+ 19 and Dec 3.\n\nSOURCE: https://studentaffairs.rutgers.edu/events\n\n(Com
+ piled 2026-08-10. Verify before acting.)
+CATEGORIES:RU-NB\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ru-nb-facilitatingacrossdiffer-de9f392323@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART:20261009T130000Z
+DTEND:20261009T170000Z
+SUMMARY:[minor] RU-NB - Facilitating Across Differences
+LOCATION:Online
+DESCRIPTION:SCALE: minor\n\nTyler Clementi Center workshop.\n\nSOURCE: http
+ s://studentaffairs.rutgers.edu/events\n\n(Compiled 2026-08-10. Verify befo
+ re acting.)
+CATEGORIES:RU-NB\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ru-nb-communityconversation-e5eae2b6bc@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART:20261015T160000Z
+DTEND:20261015T180000Z
+SUMMARY:[minor] RU-NB - Community Conversation
+LOCATION:Rutgers Club\, Rutgers-New Brunswick
+DESCRIPTION:SCALE: minor\n\nTyler Clementi Center community conversation.\n
+ \nSOURCE: https://studentaffairs.rutgers.edu/events\n\n(Compiled 2026-08-1
+ 0. Verify before acting.)
+CATEGORIES:RU-NB\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ru-nb-clarainpracticeadvanceds-f0c791bc94@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART:20261026T170000Z
+DTEND:20261026T190000Z
+SUMMARY:[minor] RU-NB - CLARA In Practice: Advanced Strategies for Polarize
+ d Dialogue
+LOCATION:Online
+DESCRIPTION:SCALE: minor\n\nTyler Clementi Center workshop.\n\nSOURCE: http
+ s://studentaffairs.rutgers.edu/events\n\n(Compiled 2026-08-10. Verify befo
+ re acting.)
+CATEGORIES:RU-NB\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ru-nb-peoplepowerandcontext-cbdb4ad74f@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART:20261103T180000Z
+DTEND:20261103T200000Z
+SUMMARY:[minor] RU-NB - People\, Power and Context
+LOCATION:Online
+DESCRIPTION:SCALE: minor\n\nTyler Clementi Center workshop.\n\nSOURCE: http
+ s://studentaffairs.rutgers.edu/events\n\n(Compiled 2026-08-10. Verify befo
+ re acting.)
+CATEGORIES:RU-NB\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ru-nb-buildingethicalaccessand-f710c62838@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART:20261112T193000Z
+DTEND:20261112T213000Z
+SUMMARY:[minor] RU-NB - Building Ethical Access and Community Engagement Pr
+ actices
+LOCATION:Online
+DESCRIPTION:SCALE: minor\n\nTyler Clementi Center workshop.\n\nSOURCE: http
+ s://studentaffairs.rutgers.edu/events\n\n(Compiled 2026-08-10. Verify befo
+ re acting.)
+CATEGORIES:RU-NB\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ru-nb-industryconnecttechengin-4cbb87eda2@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART:20260915T200000Z
+DTEND:20260915T213000Z
+SUMMARY:[MAJOR] RU-NB - INDUSTRY CONNECT: Tech\, Engineering & Applied Scie
+ nces
+LOCATION:Jersey Mike's Arena\, 83 Rockafeller Road\, Piscataway NJ
+DESCRIPTION:SCALE: MAJOR\n\nCareer Exploration and Success industry network
+ ing session\; registration at 4:00pm\, programme 4:30-5:30pm. Runs immedia
+ tely after Mega Fair Day 1.\n\nOUTREACH NOTE: THE BEST-TARGETED RUTGERS EV
+ ENT FOR A MATERIALS COMPANY AFTER THE MEGA FAIR ITSELF - same venue\, same
+  day\, and a tech/engineering-only audience. Ask Career Exploration and Su
+ ccess whether employer participation is separate from Mega Fair registrati
+ on.\n\nSOURCE: https://careers.rutgers.edu/events\n\n(Compiled 2026-08-10.
+  Verify before acting.)
+CATEGORIES:RU-NB\,MAJOR
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ru-nb-industryconnecthealthcar-032ca469cd@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART:20260916T200000Z
+DTEND:20260916T220000Z
+SUMMARY:[MAJOR] RU-NB - INDUSTRY CONNECT: Healthcare and Life Sciences
+LOCATION:Jersey Mike's Arena\, 83 Rockafeller Road\, Piscataway NJ
+DESCRIPTION:SCALE: MAJOR\n\nRegistration at 4:00pm\, programme 4:30-6:00pm.
+  Runs after Mega Fair Day 2.\n\nSOURCE: https://careers.rutgers.edu/events
+ \n\n(Compiled 2026-08-10. Verify before acting.)
+CATEGORIES:RU-NB\,MAJOR
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ru-nb-industryconnectbusinessh-ccd56f7313@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART:20261007T200000Z
+DTEND:20261007T213000Z
+SUMMARY:[minor] RU-NB - INDUSTRY CONNECT: Business & HR
+LOCATION:Gathering Lounge\, Livingston Student Center\, Rutgers-New Brunswi
+ ck
+DESCRIPTION:SCALE: minor\n\nRegistration at 4:00pm\, programme 4:30-5:30pm.
+  Attendance is capped.\n\nSOURCE: https://careers.rutgers.edu/events\n\n(C
+ ompiled 2026-08-10. Verify before acting.)
+CATEGORIES:RU-NB\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ru-nb-industryconnectartsmedia-1066216e2f@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART:20261021T173000Z
+DTEND:20261021T193000Z
+SUMMARY:[minor] RU-NB - INDUSTRY CONNECT: Arts\, Media and Communications
+LOCATION:Rutgers-New Brunswick (venue not published)
+DESCRIPTION:SCALE: minor\n\nRuns alongside the #BeCOMM Talk Show.\n\nSOURCE
+ : https://careers.rutgers.edu/events\n\n(Compiled 2026-08-10. Verify befor
+ e acting.)
+CATEGORIES:RU-NB\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ru-nb-regularsaturdayclassesbe-fa04b44cfc@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART;VALUE=DATE:20260905
+DTEND;VALUE=DATE:20260906
+SUMMARY:[minor] RU-NB - Regular Saturday classes begin
+LOCATION:Rutgers-New Brunswick
+DESCRIPTION:SCALE: minor\n\nFirst day of regular Saturday classes.\n\nSOURC
+ E: https://nbregistrar.rutgers.edu/undergrad/f26ugcal.htm\n\n(Compiled 202
+ 6-08-10. Verify before acting.)
+CATEGORIES:RU-NB\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ru-nb-graduateadddropdeadline-657d942acd@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART;VALUE=DATE:20260914
+DTEND;VALUE=DATE:20260915
+SUMMARY:[minor] RU-NB - Graduate add/drop deadline
+LOCATION:Rutgers-New Brunswick
+DESCRIPTION:SCALE: minor\n\nLast day for graduate students to add without a
+  Dean's approval\, and last day to add or drop.\n\nSOURCE: https://nbregis
+ trar.rutgers.edu/undergrad/f26ugcal.htm\n\n(Compiled 2026-08-10. Verify be
+ fore acting.)
+CATEGORIES:RU-NB\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ru-nb-undergraduatedropperiodw-0e1e74d163@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART;VALUE=DATE:20260911
+DTEND;VALUE=DATE:20261027
+SUMMARY:[minor] RU-NB - Undergraduate drop period with a W grade
+LOCATION:Rutgers-New Brunswick
+DESCRIPTION:SCALE: minor\n\nWindow during which an undergraduate course dro
+ p carries a W grade. The Oct 26 endpoint is also captured separately as th
+ e withdrawal deadline.\n\nSOURCE: https://nbregistrar.rutgers.edu/undergra
+ d/f26ugcal.htm\n\n(Compiled 2026-08-10. Verify before acting.)
+CATEGORIES:RU-NB\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ru-nb-deregistrationfornonconf-d7217284e3@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART;VALUE=DATE:20260917
+DTEND;VALUE=DATE:20260918
+SUMMARY:[minor] RU-NB - De-registration for non-confirmation of RU Here
+LOCATION:Rutgers-New Brunswick
+DESCRIPTION:SCALE: minor\n\nStudents who have not confirmed enrolment are d
+ e-registered.\n\nSOURCE: https://nbregistrar.rutgers.edu/undergrad/f26ugca
+ l.htm\n\n(Compiled 2026-08-10. Verify before acting.)
+CATEGORIES:RU-NB\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ru-nb-fallminicoursefirst7week-aedecaeee7@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART;VALUE=DATE:20261020
+DTEND;VALUE=DATE:20261022
+SUMMARY:[minor] RU-NB - Fall Minicourse first 7 weeks end / second 7 weeks 
+ begin
+LOCATION:Rutgers-New Brunswick
+DESCRIPTION:SCALE: minor\n\nFirst minicourse session ends Oct 20\; second b
+ egins Oct 21.\n\nSOURCE: https://nbregistrar.rutgers.edu/undergrad/f26ugca
+ l.htm\n\n(Compiled 2026-08-10. Verify before acting.)
+CATEGORIES:RU-NB\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ru-nb-springonlinescheduleofcl-68b8aa22b3@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART;VALUE=DATE:20261019
+DTEND;VALUE=DATE:20261020
+SUMMARY:[minor] RU-NB - Spring online Schedule of Classes available
+LOCATION:Rutgers-New Brunswick
+DESCRIPTION:SCALE: minor\n\nSpring 2027 schedule of classes published onlin
+ e.\n\nSOURCE: https://nbregistrar.rutgers.edu/undergrad/f26ugcal.htm\n\n(C
+ ompiled 2026-08-10. Verify before acting.)
+CATEGORIES:RU-NB\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ru-nb-graduatewithdrawaldeadli-ca597eb1be@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART;VALUE=DATE:20261019
+DTEND;VALUE=DATE:20261020
+SUMMARY:[minor] RU-NB - Graduate withdrawal deadline (Mason Gross\, Graduat
+ e Studies\, GSAPP\, Pharmacy)
+LOCATION:Rutgers-New Brunswick
+DESCRIPTION:SCALE: minor\n\nSchool-specific graduate withdrawal deadline.\n
+ \nSOURCE: https://nbregistrar.rutgers.edu/undergrad/f26ugcal.htm\n\n(Compi
+ led 2026-08-10. Verify before acting.)
+CATEGORIES:RU-NB\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ru-nb-graduatewithdrawaldeadli-f8e98fc9ed@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART;VALUE=DATE:20261026
+DTEND;VALUE=DATE:20261027
+SUMMARY:[minor] RU-NB - Graduate withdrawal deadline (Social Work\, Blouste
+ in\, SMLR)
+LOCATION:Rutgers-New Brunswick
+DESCRIPTION:SCALE: minor\n\nSchool-specific graduate withdrawal deadline.\n
+ \nSOURCE: https://nbregistrar.rutgers.edu/undergrad/f26ugcal.htm\n\n(Compi
+ led 2026-08-10. Verify before acting.)
+CATEGORIES:RU-NB\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ru-nb-graduatewithdrawaldeadli-247f034b31@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:[minor] RU-NB - Graduate withdrawal deadline (GSE\, SC&I)
+LOCATION:Rutgers-New Brunswick
+DESCRIPTION:SCALE: minor\n\nSchool-specific graduate withdrawal deadline.\n
+ \nSOURCE: https://nbregistrar.rutgers.edu/undergrad/f26ugcal.htm\n\n(Compi
+ led 2026-08-10. Verify before acting.)
+CATEGORIES:RU-NB\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ru-nb-residencyreclassificatio-f36be9a63a@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART;VALUE=DATE:20261030
+DTEND;VALUE=DATE:20261031
+SUMMARY:[minor] RU-NB - Residency reclassification submission deadline
+LOCATION:Rutgers-New Brunswick
+DESCRIPTION:SCALE: minor\n\nDeadline to submit a residency reclassification
+  application.\n\nSOURCE: https://nbregistrar.rutgers.edu/undergrad/f26ugca
+ l.htm\n\n(Compiled 2026-08-10. Verify before acting.)
+CATEGORIES:RU-NB\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ru-nb-studentcenterscontacttab-0a8ea8a01f@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART;VALUE=DATE:20260902
+DTEND;VALUE=DATE:20260903
+SUMMARY:[MAJOR] RU-NB - Student Centers contact tables - the open external 
+ route at RU-NB
+LOCATION:Six Student Centers: Busch\, College Avenue\, Cook\, Douglass\, Li
+ vingston\, Student Activities Center
+DESCRIPTION:SCALE: MAJOR\n\nREFERENCE ENTRY\, not a scheduled event. The St
+ udent Centers facility policy states: 'Contact Tables are available in the
+  Student Centers for information distribution\, fundraising\, ticket sales
+ \, and employee recruitment on a first-come\, first-served basis... Studen
+ t organizations\, university departments\, and non-university organization
+ s are permitted a maximum of 10 dates each semester... Non-university orga
+ nizations may reserve tables for information or sales by paying a fee: Res
+ ervations need to be made with the Meetings and Events team at least 10 bu
+ siness days in advance... Insurance certificate naming Rutgers as an addit
+ ionally insured is required.' Rates are not published. Contact centerres@e
+ cho.rutgers.edu\, 848-932-8821. Competition for space eases after roughly 
+ Sep 21\, when the policy allows additional reservations.\n\nOUTREACH NOTE:
+  THE MOST ACTIONABLE RUTGERS-NB FINDING OF THIS PASS\, and it was not prev
+ iously recorded. Caveat: the same page carries a flatly contradictory soli
+ citation clause - 'There is NO solicitation (e.g. recruitment\, disburseme
+ nt of literature) on the property of Rutgers University\, including the St
+ udent Centers.' In practice the tabling clause is operative\, but expect t
+ he solicitation line to be quoted back. If framing as an employer rather t
+ han a vendor\, the policy routes through Career Services or the Office of 
+ Student Employment and requires a sponsoring department.\n\nSOURCE: https:
+ //sca.rutgers.edu/about-us/policies\n\n(Compiled 2026-08-10. Verify before
+  acting.)
+CATEGORIES:RU-NB\,MAJOR
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ru-nb-knightsoftheroundtablesp-4275222dfa@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART;VALUE=DATE:20260902
+DTEND;VALUE=DATE:20260903
+SUMMARY:[MAJOR] RU-NB - Knights of the Round Table sponsorship - published 
+ tiers
+LOCATION:Rutgers Career Exploration and Success
+DESCRIPTION:SCALE: MAJOR\n\nREFERENCE ENTRY. Published sponsorship tiers: S
+ carlet $20\,000+ (includes an advisory board seat and named interview room
+ s)\, Platinum $15\,000\, Gold $10\,000\, Silver $5\,000 (complimentary fai
+ r sessions in a priority location\, recruitment table in a high-visibility
+  location\, resume books\, e-newsletter logo)\, Bronze $2\,500 (recruitmen
+ t table in a high-visibility location\, e-newsletter logo\, social posts p
+ er semester\, partners recognition wall\, electronic resume books\, strate
+ gy sessions). An Interactive Social Media Package is available as an add-o
+ n.\n\nOUTREACH NOTE: BRONZE AT $2\,500 IS THE CHEAPEST PUBLISHED ROUTE TO 
+ A RECURRING HIGH-VISIBILITY TABLE AT RUTGERS-NB\, and it sidesteps the Inv
+ olvement Fair closure entirely. Compare with Middlesex HarvestFest at $300
+  for a one-day community festival table - different audiences\, very diffe
+ rent price points.\n\nSOURCE: https://careers.rutgers.edu/kort\n\n(Compile
+ d 2026-08-10. Verify before acting.)
+CATEGORIES:RU-NB\,MAJOR
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

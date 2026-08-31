@@ -12,7 +12,7 @@ X-WR-CALDESC:Full Fall 2026 semester: welcome week\, campus life\, academic
  hed weekly.
 BEGIN:VEVENT
 UID:njit-transferstudentorientati-f0050f5c61@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART;VALUE=DATE:20260824
 DTEND;VALUE=DATE:20260825
 SUMMARY:[MAJOR] NJIT - Transfer Student Orientation (TSO) - Fall session
@@ -27,7 +27,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:njit-firstyearinternationalou-17249d9f92@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART:20260824T160000Z
 DTEND:20260824T203000Z
 SUMMARY:[minor] NJIT - First-Year International & Out-of-State Early Reside
@@ -42,7 +42,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:njit-nso10internationalandout-50f5744f11@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART:20260825T131500Z
 DTEND:20260825T183000Z
 SUMMARY:[MAJOR] NJIT - NSO 1.0 - International and Out-of-State Students (A
@@ -58,7 +58,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:njit-firsttimefirstyearmovein-a59dd5ed7a@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART:20260826T130000Z
 DTEND:20260826T200000Z
 SUMMARY:[MAJOR] NJIT - First-Time First-Year Move-In (Day 1)
@@ -73,7 +73,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:njit-familybbqmoveinday1-606d07bd1c@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART:20260826T200000Z
 DTEND:20260826T220000Z
 SUMMARY:[minor] NJIT - Family BBQ (Move-In Day 1)
@@ -87,7 +87,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:njit-acaikaraoke-531da65f11@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART:20260826T223000Z
 DTEND:20260827T010000Z
 SUMMARY:[minor] NJIT - Acai & Karaoke
@@ -101,7 +101,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:njit-rhanrhhoutdoormovienight-9a85289047@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART:20260827T010000Z
 DTEND:20260827T030000Z
 SUMMARY:[minor] NJIT - RHA/NRHH Outdoor Movie Night
@@ -115,7 +115,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:njit-firsttimefirstyearmovein-618985240f@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART:20260827T130000Z
 DTEND:20260827T200000Z
 SUMMARY:[MAJOR] NJIT - First-Time First-Year Move-In (Day 2)
@@ -129,7 +129,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:njit-careerdevelopmentservice-16b93a920f@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART:20260827T180000Z
 DTEND:20260827T200000Z
 SUMMARY:[minor] NJIT - Career Development Services (CDS) Open House
@@ -145,7 +145,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:njit-albertdormanhonorscolleg-d2628a7966@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART;VALUE=DATE:20260827
 DTEND;VALUE=DATE:20260828
 SUMMARY:[minor] NJIT - Albert Dorman Honors College First-Year Scholar Retr
@@ -161,7 +161,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:njit-familybbqmoveinday2-5e394466b4@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART:20260827T200000Z
 DTEND:20260827T220000Z
 SUMMARY:[minor] NJIT - Family BBQ (Move-In Day 2)
@@ -175,7 +175,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:njit-hallmeetings-d804d640e4@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART:20260827T213000Z
 DTEND:20260827T230000Z
 SUMMARY:[minor] NJIT - Hall Meetings
@@ -189,7 +189,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:njit-goalsgrubmenssoccergame-71af34c250@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART:20260827T220000Z
 DTEND:20260828T000000Z
 SUMMARY:[minor] NJIT - Goals & Grub - Men's Soccer Game
@@ -203,7 +203,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:njit-nrhhpindodgeball-66cc4dc7a2@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART:20260828T010000Z
 DTEND:20260828T030000Z
 SUMMARY:[minor] NJIT - NRHH Pin Dodgeball
@@ -217,7 +217,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:njit-upperclasstransfergradua-e307532ebf@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART:20260828T140000Z
 DTEND:20260828T210000Z
 SUMMARY:[MAJOR] NJIT - Upperclass / Transfer / Graduate Move-In begins
@@ -231,7 +231,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:njit-semestersuccesskitmaking-30965a313a@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART:20260828T140000Z
 DTEND:20260828T180000Z
 SUMMARY:[minor] NJIT - Semester Success Kit Making w/ University Advancemen
@@ -248,7 +248,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:njit-nso20mandatoryforallinco-ea1e1adac9@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART;VALUE=DATE:20260828
 DTEND;VALUE=DATE:20260829
 SUMMARY:[MAJOR] NJIT - NSO 2.0 (mandatory for all incoming first-year stude
@@ -264,7 +264,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:njit-oieeventmakesmorefriends-57b5e04a29@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART:20260828T190000Z
 DTEND:20260828T203000Z
 SUMMARY:[minor] NJIT - OIE Event - Make S'more Friends
@@ -278,7 +278,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:njit-nsohighlanderfest-e6e045acd3@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART:20260828T203000Z
 DTEND:20260828T230000Z
 SUMMARY:[MAJOR] NJIT - NSO Highlander Fest
@@ -294,7 +294,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:njit-rollintothesemesterwoier-cfd7e6730f@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART:20260828T233000Z
 DTEND:20260829T023000Z
 SUMMARY:[minor] NJIT - Roll into the Semester w/ OIE - Roller Skating
@@ -308,7 +308,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:njit-deadlinenjitcareerfairfu-de3591f209@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART;VALUE=DATE:20260828
 DTEND;VALUE=DATE:20260829
 SUMMARY:[minor] NJIT - [DEADLINE] NJIT Career Fair - full-refund cancellati
@@ -324,7 +324,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:njit-shpefindyourmatchthesecr-7f49131268@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART:20260829T140000Z
 DTEND:20260829T160000Z
 SUMMARY:[minor] NJIT - SHPE - Find Your Match (The Secret Identity Mixer)
@@ -341,7 +341,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:njit-rhadayofplay-d67d3999b8@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART:20260829T160000Z
 DTEND:20260829T180000Z
 SUMMARY:[minor] NJIT - RHA Day of Play
@@ -355,7 +355,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:njit-nrhhbeadstrivia-70d4f65bf2@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART:20260829T180000Z
 DTEND:20260829T200000Z
 SUMMARY:[minor] NJIT - NRHH Beads & Trivia
@@ -369,7 +369,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:njit-resfest-cc03c7a926@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART:20260829T200000Z
 DTEND:20260829T230000Z
 SUMMARY:[MAJOR] NJIT - Resfest
@@ -384,7 +384,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:njit-pizzapjsboardgameswfsl-c9406a82f5@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART:20260830T000000Z
 DTEND:20260830T030000Z
 SUMMARY:[minor] NJIT - Pizza\, PJs & Board Games w/ FSL
@@ -398,7 +398,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:njit-studentsenaterhahottakes-a248b77bdb@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART:20260830T153000Z
 DTEND:20260830T170000Z
 SUMMARY:[minor] NJIT - Student Senate & RHA - Hot Takes Event
@@ -412,7 +412,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:njit-grubgoalswomenssoccergam-2bc3a1c55d@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART:20260830T170000Z
 DTEND:20260830T200000Z
 SUMMARY:[minor] NJIT - Grub & Goals - Women's Soccer Game
@@ -426,7 +426,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:njit-walkingyourclassschedule-d66a348fdb@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART:20260830T200000Z
 DTEND:20260830T220000Z
 SUMMARY:[minor] NJIT - Walking Your Class Schedule
@@ -440,7 +440,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:njit-nrhhpaintmovienight-75b97bf7b9@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART:20260830T230000Z
 DTEND:20260831T020000Z
 SUMMARY:[minor] NJIT - NRHH Paint & Movie Night
@@ -454,7 +454,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:njit-finalmoveinwindow-4a6f515d29@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART:20260831T160000Z
 DTEND:20260831T200000Z
 SUMMARY:[minor] NJIT - Final Move-In Window
@@ -468,7 +468,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:njit-booktalkwoieprogramofboo-059cac13e2@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART:20260831T180000Z
 DTEND:20260831T193000Z
 SUMMARY:[minor] NJIT - Book Talk w/ OIE - Program of Bookish Activities
@@ -482,7 +482,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:njit-ospnostressjustscoopscam-df9ff9b710@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART:20260831T190000Z
 DTEND:20260831T210000Z
 SUMMARY:[minor] NJIT - OSP: No Stress\, Just Scoops - Campus 101
@@ -496,7 +496,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:njit-reslifehangout-bff89bd68e@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART:20260831T210000Z
 DTEND:20260901T000000Z
 SUMMARY:[minor] NJIT - ResLife Hangout
@@ -510,7 +510,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:njit-bubbleteadragbingo-0febb35cfd@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART:20260901T000000Z
 DTEND:20260901T020000Z
 SUMMARY:[minor] NJIT - Bubble Tea & Drag Bingo
@@ -524,7 +524,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:njit-firstdayofclassesfall202-ecb07dee97@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART;VALUE=DATE:20260901
 DTEND;VALUE=DATE:20260902
 SUMMARY:[MAJOR] NJIT - First Day of Classes - Fall 2026
@@ -538,7 +538,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:njit-deadlinenjitcareerfairem-5fc5cc7c4f@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART;VALUE=DATE:20260909
 DTEND;VALUE=DATE:20260910
 SUMMARY:[minor] NJIT - [DEADLINE] NJIT Career Fair - employer payment deadl
@@ -553,7 +553,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:njit-deadlinenjitcareerfairem-fde6150f12@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART;VALUE=DATE:20260914
 DTEND;VALUE=DATE:20260915
 SUMMARY:[MAJOR] NJIT - [DEADLINE] NJIT Career Fair - employer registration 
@@ -570,7 +570,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:njit-njitfall2026careerfair-3dcd029898@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART:20260923T153000Z
 DTEND:20260923T200000Z
 SUMMARY:[MAJOR] NJIT - NJIT Fall 2026 Career Fair
@@ -597,7 +597,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:njit-labordayuniversityclosed-88c9d86d06@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART;VALUE=DATE:20260907
 DTEND;VALUE=DATE:20260908
 SUMMARY:[MAJOR] NJIT - Labor Day - University Closed
@@ -611,7 +611,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:njit-lastdaytoadddropaclass10-1b5dacb3d2@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART;VALUE=DATE:20260908
 DTEND;VALUE=DATE:20260909
 SUMMARY:[MAJOR] NJIT - Last Day to Add/Drop a Class (100% refund)
@@ -626,7 +626,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:njit-wellnessdaynoclasses-2a2cc9ad53@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART;VALUE=DATE:20261002
 DTEND;VALUE=DATE:20261003
 SUMMARY:[MAJOR] NJIT - Wellness Day - No Classes
@@ -641,7 +641,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:njit-lastdaytowithdrawfromcla-6f91473dc7@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART;VALUE=DATE:20261110
 DTEND;VALUE=DATE:20261111
 SUMMARY:[MAJOR] NJIT - Last Day to Withdraw from Classes
@@ -655,7 +655,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:njit-thanksgivingrecess-08d0baebcb@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART;VALUE=DATE:20261126
 DTEND;VALUE=DATE:20261130
 SUMMARY:[MAJOR] NJIT - Thanksgiving Recess
@@ -669,7 +669,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:njit-lastdayofclasses-ac3b9a29df@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:[MAJOR] NJIT - Last Day of Classes
@@ -684,7 +684,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:njit-readingdays-226d7a7e32@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261216
 SUMMARY:[minor] NJIT - Reading Days
@@ -698,7 +698,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:njit-finalexams-1a22bdd794@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261223
 SUMMARY:[MAJOR] NJIT - Final Exams
@@ -713,7 +713,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:njit-homecomingweekendnjitvsu-c899d9be30@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20261018
 SUMMARY:[MAJOR] NJIT - Homecoming Weekend: NJIT vs. UAlbany (men's soccer)
@@ -729,7 +729,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:njit-homemenssoccerseason8hom-9d56055ce5@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART;VALUE=DATE:20260901
 DTEND;VALUE=DATE:20260902
 SUMMARY:[minor] NJIT - Home men's soccer season (8 home matches)
@@ -746,28 +746,8 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:njit-actionnjitinvolvementfai-5629e5af90@nascentmaterials.com
-DTSTAMP:20260824T140948Z
-DTSTART;VALUE=DATE:20260824
-DTEND;VALUE=DATE:20260825
-SUMMARY:[MAJOR] NJIT - [ACTION] NJIT Involvement Fair date still unannounce
- d
-LOCATION:Contact studentinvolvement@njit.edu
-DESCRIPTION:SCALE: MAJOR\n\nRe-verified 2026-08-10: the First-Year Checklis
- t still reads 'The Fall Involvement Fair date will be announced soon\, so 
- come back soon!' No date exists on the public web. This is NJIT's largest 
- student-org tabling event.\n\nOUTREACH NOTE: ACTION: email studentinvolvem
- ent@njit.edu / 973-596-3693 rather than waiting for the web page. (Contact
-  came from a search summary\, not a verified NJIT page.)\n\nSOURCE: https:
- //www.njit.edu/orientation/NSOchecklist\n\n(Compiled 2026-08-10. Verify be
- fore acting.)
-CATEGORIES:NJIT\,MAJOR
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:njit-cdsrecruitmentpartnerspo-084cc33cfe@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART;VALUE=DATE:20260901
 DTEND;VALUE=DATE:20260902
 SUMMARY:[MAJOR] NJIT - CDS Recruitment Partner Sponsorship - tabling includ
@@ -788,33 +768,42 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:njit-externalorgtablingnjitis-cba8aec0da@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+UID:njit-externalorgtablingnjitex-b0627214a0@nascentmaterials.com
+DTSTAMP:20260831T144219Z
 DTSTART;VALUE=DATE:20260901
 DTEND;VALUE=DATE:20260902
-SUMMARY:[minor] NJIT - External org tabling: NJIT is Category 4\, lowest pr
- iority
+SUMMARY:[minor] NJIT - External org tabling: NJIT external groups are prior
+ ity 7 of 7
 LOCATION:Strategic Events and Conference Services
-DESCRIPTION:SCALE: minor\n\nUnder the Facilities Use Policy (eff. 2024-10-1
- 1) an outside company is Category 4 'Non-University Affiliated/External'\,
-  last in a 7-tier priority order. Requires an executed Facilities Use Lice
- nse Agreement plus a COI approved BEFORE confirmation: CGL $1M/$2M includi
- ng sexual molestation and abuse coverage\, Workers' Comp statutory + $1M E
- L\, $1M auto\, $2M umbrella. Rate categories exist but dollar amounts are 
- unpublished. Checked specifically: there is no blanket ban on commercial s
- olicitation - outside companies are simply deprioritized\, charged rent an
- d gated on insurance.\n\nOUTREACH NOTE: CHEAPER ROUTE: partner with a reco
- gnized student org. Category 2 events pay no space fee but need OSIL staff
-  pre-approval. Note campuscenter.njit.edu now redirects to strategicevents
- .njit.edu.\n\nSOURCE: https://www.njit.edu/policies/facilities-use-policy-
- events-and-conferences\n\n(Compiled 2026-08-10. Verify before acting.)
+DESCRIPTION:SCALE: minor\n\nCORRECTED 2026-08-31: under the Facilities Use 
+ Policy (eff. 2024-10-11) an outside company is priority 7 of 7\, last in a
+  seven-tier order\; category 4 is 'Recognized Student Organizations'. The 
+ former title said Category 4 and was wrong. CONFIRMED LIVE CHANNEL: outsid
+ e commercial organisations do get tables via Strategic Events and Conferen
+ ce Services under a 'Market Place' classification - Citibank@NJIT (Sep 3\,
+  Campus Center Lobby)\, PNC @NJIT (Sep 9)\, Bessie Nails Vendor Tabling (S
+ ep 9)\, Vendor Visit Paintball (Sep 10-11) are all booked this term. Entry
+  point strategicevents.njit.edu. External groups also pay staff costs (man
+ agement\, technical\, custodial\, security) and may need State Ethics Comm
+ ission review if they underwrite a university event. Requires an executed 
+ Facilities Use License Agreement plus a COI approved BEFORE confirmation: 
+ CGL $1M/$2M including sexual molestation and abuse coverage\, Workers' Com
+ p statutory + $1M EL\, $1M auto\, $2M umbrella. Rate categories exist but 
+ dollar amounts are unpublished. Checked specifically: there is no blanket 
+ ban on commercial solicitation - outside companies are simply deprioritize
+ d\, charged rent and gated on insurance.\n\nOUTREACH NOTE: CHEAPER ROUTE: 
+ partner with a recognized student org. Category 2 events pay no space fee 
+ but need OSIL staff pre-approval. Note campuscenter.njit.edu now redirects
+  to strategicevents.njit.edu.\n\nSOURCE: https://www.njit.edu/policies/fac
+ ilities-use-policy-events-and-conferences\n\n(Compiled 2026-08-10. Verify 
+ before acting.)
 CATEGORIES:NJIT\,minor
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:njit-nsbeatnjitsponsorshiptie-84f9fe5d03@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART;VALUE=DATE:20260901
 DTEND;VALUE=DATE:20260902
 SUMMARY:[minor] NJIT - NSBE at NJIT sponsorship tiers
@@ -832,7 +821,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:njit-shpeatnjit100peroncampus-b3491cf676@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART;VALUE=DATE:20260901
 DTEND;VALUE=DATE:20260902
 SUMMARY:[minor] NJIT - SHPE at NJIT - $100 per on-campus prep event
@@ -852,7 +841,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:njit-universityconvocation-50a0af7eb2@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART;VALUE=DATE:20260902
 DTEND;VALUE=DATE:20260903
 SUMMARY:[MAJOR] NJIT - University Convocation
@@ -867,7 +856,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:njit-fridayclassesmeetonwedne-7c7aee3dfc@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART;VALUE=DATE:20261125
 DTEND;VALUE=DATE:20261126
 SUMMARY:[minor] NJIT - Friday classes meet on Wednesday
@@ -881,7 +870,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:njit-pancakeswiththepresident-36d1e9d2aa@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART:20260901T120000Z
 DTEND:20260901T140000Z
 SUMMARY:[MAJOR] NJIT - Pancakes with the President
@@ -898,7 +887,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:njit-newfacultywelcomerecepti-a6cdbef57f@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART:20260902T193000Z
 DTEND:20260902T210000Z
 SUMMARY:[minor] NJIT - New Faculty Welcome Reception
@@ -912,7 +901,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:njit-commuterbbq-9a46d8679d@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART:20260903T150000Z
 DTEND:20260903T180000Z
 SUMMARY:[minor] NJIT - Commuter BBQ
@@ -926,7 +915,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:njit-fraternitysororitylifeor-888e916f72@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART:20260908T160000Z
 DTEND:20260908T170000Z
 SUMMARY:[minor] NJIT - Fraternity & Sorority Life Orientation
@@ -940,7 +929,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:njit-resumeday-0d65a1d2b9@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART:20260915T130000Z
 DTEND:20260915T190000Z
 SUMMARY:[minor] NJIT - Resume Day
@@ -955,27 +944,1117 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:njit-actionnjithomecoming2026-d8cd3a2100@nascentmaterials.com
-DTSTAMP:20260824T140948Z
-DTSTART;VALUE=DATE:20260824
-DTEND;VALUE=DATE:20260825
-SUMMARY:[MAJOR] NJIT - [ACTION] NJIT Homecoming 2026 - only the Saturday is
-  dated
-LOCATION:Online
-DESCRIPTION:SCALE: MAJOR\n\nPARTIAL RESOLUTION 2026-08-24. An NJIT News art
- icle dated 2026-07-28 states the men's soccer team hosts UAlbany 'for Home
- coming Weekend' on October 17 - a Saturday in 2026\, and the only genuinel
- y 2026-dated NJIT source tying Homecoming to a date. The surrounding multi
- -day schedule is still unpublished\; do NOT extrapolate the 2025 Thu-Sat o
- r Fri-Sun span. Three NJIT pages still serve contradictory 2025 content: /
- homecoming/ says Oct 16-18\, /advancement/homecoming_schedule says Fri Oct
-  17 / Sat Oct 18 / Sun Oct 19\, and /advancement/homecoming-faq says 'Satu
- rday\, October 18th'. give.njit.edu/events/homecoming-2026 is still a Give
- Campus login shell exposing no date. NOTE: the /development/* URLs now 301
-  to /advancement/*.\n\nOUTREACH NOTE: Recommend emailing OSIL for the Invo
- lvement Fair and Homecoming schedule rather than waiting on these pages.\n
- \nSOURCE: https://news.njit.edu/njit-mens-soccer-announces-2026-slate\n\n(
+UID:njit-fallinvolvementfair-e041de5a07@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART:20260902T180000Z
+DTEND:20260902T213000Z
+SUMMARY:[MAJOR] NJIT - Fall Involvement Fair
+LOCATION:Campus Center West Plaza\, Campus Green Lower\, Summit Street\, Ku
+ pfrian Hall Green and Upper Green\, NJIT
+DESCRIPTION:SCALE: MAJOR\n\nNJIT's largest student-organisation fair\, run 
+ by the Office for Student Involvement and Leadership. Follows Convocation 
+ at 2:30pm on Lubetkin Field. DATED AT LAST on 2026-08-31 after three conse
+ cutive passes where the First-Year checklist read only 'will be announced 
+ soon'.\n\nOUTREACH NOTE: OSIL-run and intended for recognized student orga
+ nisations. The confirmed route for an outside company is NOT this fair but
+  Strategic Events and Conference Services\, which books external 'Market P
+ lace' tables - see the external-tabling entry.\n\nSOURCE: https://www.njit
+ .edu/convocation\n\n(Compiled 2026-08-10. Verify before acting.)
+CATEGORIES:NJIT\,MAJOR
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:njit-homecoming2026mainday-ff78c16457@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART:20261017T120000Z
+DTEND:20261018T000000Z
+SUMMARY:[MAJOR] NJIT - Homecoming 2026 (main day)
+LOCATION:Campus Center (ballrooms\, bowling alley\, gameroom\, cafeteria\, 
+ plazas)\, NJIT
+DESCRIPTION:SCALE: MAJOR\n\nMain Homecoming day\, run by the Center for Stu
+ dent Involvement with Development and Alumni Relations. The marketing page
+  gives the overall span as October 14-18.\n\nOUTREACH NOTE: USE njit.edu/h
+ omecoming/ ONLY. Both /advancement/homecoming_schedule and /advancement/ho
+ mecoming-faq serve stale 2025 content (Oct 17/18/19 are Fri/Sat/Sun in 202
+ 5 but Sat/Sun/Mon in 2026). Note /development/* now 301-redirects into /ad
+ vancement/*\, so the redirect leads somewhere actively misleading.\n\nSOUR
+ CE: https://www.njit.edu/homecoming/\n\n(Compiled 2026-08-10. Verify befor
+ e acting.)
+CATEGORIES:NJIT\,MAJOR
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:njit-homecomingmovienight-fd9538d71f@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART:20261014T203000Z
+DTEND:20261015T010000Z
+SUMMARY:[minor] NJIT - Homecoming Movie Night
+LOCATION:Campus Center West Plaza\, Campus Green Lower and Upper Green\, NJ
+ IT
+DESCRIPTION:SCALE: minor\n\nOpens the Homecoming span. Office for Student I
+ nvolvement and Leadership.\n\nSOURCE: https://25livepub.collegenet.com/cal
+ endars/NJIT_EVENTS.ics\n\n(Compiled 2026-08-10. Verify before acting.)
+CATEGORIES:NJIT\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:njit-homecomingvolunteertrain-c3aaa33a3e@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART:20261014T183000Z
+DTEND:20261014T200000Z
+SUMMARY:[minor] NJIT - Homecoming Volunteer Training
+LOCATION:Campus Center Conference Room 240\, NJIT
+DESCRIPTION:SCALE: minor\n\nVolunteer briefing ahead of Homecoming.\n\nSOUR
+ CE: https://25livepub.collegenet.com/calendars/NJIT_EVENTS.ics\n\n(Compile
+ d 2026-08-10. Verify before acting.)
+CATEGORIES:NJIT\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:njit-homecomingbreakfastwitht-e03a30aea8@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART:20261017T133000Z
+DTEND:20261017T153000Z
+SUMMARY:[minor] NJIT - Homecoming: Breakfast with the Deans
+LOCATION:CKB Agile Strategy Lab\, NJIT
+DESCRIPTION:SCALE: minor\n\nDevelopment and Alumni Relations breakfast with
+  the deans.\n\nSOURCE: https://25livepub.collegenet.com/calendars/NJIT_EVE
+ NTS.ics\n\n(Compiled 2026-08-10. Verify before acting.)
+CATEGORIES:NJIT\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:njit-homecomingalumnibeergard-d48e305acc@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART:20261017T140000Z
+DTEND:20261017T203000Z
+SUMMARY:[minor] NJIT - Homecoming: Alumni Beer Garden
+LOCATION:Campus Center Terrace\, NJIT
+DESCRIPTION:SCALE: minor\n\nAlumni beer garden running most of Homecoming d
+ ay.\n\nSOURCE: https://25livepub.collegenet.com/calendars/NJIT_EVENTS.ics\
+ n\n(Compiled 2026-08-10. Verify before acting.)
+CATEGORIES:NJIT\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:njit-homecomingleadershipcirc-644df72816@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART:20261017T130000Z
+DTEND:20261017T134500Z
+SUMMARY:[minor] NJIT - Homecoming: Leadership Circle
+LOCATION:CKB 101 Breakout Room\, NJIT
+DESCRIPTION:SCALE: minor\n\nInvitation-only Leadership Circle gathering.\n\
+ nSOURCE: https://25livepub.collegenet.com/calendars/NJIT_EVENTS.ics\n\n(Co
+ mpiled 2026-08-10. Verify before acting.)
+CATEGORIES:NJIT\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:njit-homecomingcelebrationofr-9339d6c303@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART:20261017T170000Z
+DTEND:20261017T210000Z
+SUMMARY:[minor] NJIT - Homecoming: Celebration of Radio Club
+LOCATION:Tiernan Hall Lobby\, NJIT
+DESCRIPTION:SCALE: minor\n\nRadio Club celebration during Homecoming.\n\nSO
+ URCE: https://25livepub.collegenet.com/calendars/NJIT_EVENTS.ics\n\n(Compi
+ led 2026-08-10. Verify before acting.)
+CATEGORIES:NJIT\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:njit-constitutiondaytabling-96f9b9a907@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART:20260917T183000Z
+DTEND:20260917T200000Z
+SUMMARY:[minor] NJIT - Constitution Day Tabling
+LOCATION:Campus Center Lobby\, NJIT
+DESCRIPTION:SCALE: minor\n\nConstitution Day observance run by the Office f
+ or Student Involvement and Leadership. Resolves a previously undated obser
+ vance.\n\nSOURCE: https://25livepub.collegenet.com/calendars/NJIT_EVENTS.i
+ cs\n\n(Compiled 2026-08-10. Verify before acting.)
+CATEGORIES:NJIT\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:njit-hazingpreventionweekcase-4ec0c10b5b@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART:20260921T200000Z
+DTEND:20260921T210000Z
+SUMMARY:[minor] NJIT - Hazing Prevention Week: Case Study Introduction
+LOCATION:Campus Center Conference Room 220\, NJIT
+DESCRIPTION:SCALE: minor\n\nNational Hazing Prevention Week\, run by the Of
+ fice of Fraternity and Sorority Life. Resolves a previously undated observ
+ ance.\n\nSOURCE: https://25livepub.collegenet.com/calendars/NJIT_EVENTS.ic
+ s\n\n(Compiled 2026-08-10. Verify before acting.)
+CATEGORIES:NJIT\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:njit-hazingpreventionweeklunc-78454108bb@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART:20260923T160000Z
+DTEND:20260923T170000Z
+SUMMARY:[minor] NJIT - Hazing Prevention Week: Lunch and Learn
+LOCATION:Campus Center Conference Room 240\, NJIT
+DESCRIPTION:SCALE: minor\n\nNational Hazing Prevention Week session.\n\nSOU
+ RCE: https://25livepub.collegenet.com/calendars/NJIT_EVENTS.ics\n\n(Compil
+ ed 2026-08-10. Verify before acting.)
+CATEGORIES:NJIT\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:njit-hazingpreventionweekmovi-712de0a536@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART:20260924T200000Z
+DTEND:20260924T223000Z
+SUMMARY:[minor] NJIT - Hazing Prevention Week: Movie Night
+LOCATION:CKB Agile Strategy Lab\, NJIT
+DESCRIPTION:SCALE: minor\n\nNational Hazing Prevention Week session.\n\nSOU
+ RCE: https://25livepub.collegenet.com/calendars/NJIT_EVENTS.ics\n\n(Compil
+ ed 2026-08-10. Verify before acting.)
+CATEGORIES:NJIT\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:njit-careerfairvolunteerorien-81ecd509f3@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART:20260908T150000Z
+DTEND:20260908T163000Z
+SUMMARY:[minor] NJIT - Career Fair Volunteer Orientation
+LOCATION:Bloom Wellness and Events Center\, Marjorie A. Perry Theater\, NJI
+ T
+DESCRIPTION:SCALE: minor\n\nVolunteer orientation ahead of the Sep 23 Caree
+ r Fair.\n\nSOURCE: https://www.njit.edu/careerservices/career-fair-fast-pa
+ ss-events\n\n(Compiled 2026-08-10. Verify before acting.)
+CATEGORIES:NJIT\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:njit-careeronestopcanwepullyo-a0a8d06685@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART:20260910T150000Z
+DTEND:20260910T170000Z
+SUMMARY:[minor] NJIT - Career One Stop: 'Can we Pull You for a Chat?'
+LOCATION:Campus Center Atrium\, NJIT
+DESCRIPTION:SCALE: minor\n\nCareer Fair Fast Pass qualifying event. The Fas
+ t Pass page gives 11:00am-2:00pm and the 25Live feed 11:00am-1:00pm.\n\nSO
+ URCE: https://www.njit.edu/careerservices/career-fair-fast-pass-events\n\n
+ (Compiled 2026-08-10. Verify before acting.)
+CATEGORIES:NJIT\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:njit-careerfairdosanddontsses-570cf2c122@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART:20260910T200000Z
+DTEND:20260910T210000Z
+SUMMARY:[minor] NJIT - Career Fair Do's and Don'ts (session 1)
+LOCATION:Eberhardt Hall Room 112\, NJIT
+DESCRIPTION:SCALE: minor\n\nFast Pass qualifying session. NAMING CONFLICT: 
+ the Fast Pass page labels this one 'Young Alumni' and the Sep 16 session '
+ Career Fair Sponsors'\; the 25Live feed labels them the other way round. B
+ oth sources agree on the dates and the 4:00-5:00pm slot - only the labels 
+ are transposed\, so neither name is asserted here.\n\nSOURCE: https://www.
+ njit.edu/careerservices/career-fair-fast-pass-events\n\n(Compiled 2026-08-
+ 10. Verify before acting.)
+CATEGORIES:NJIT\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:njit-careerfairdosanddontsses-d2a6b6c6a6@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART:20260916T200000Z
+DTEND:20260916T210000Z
+SUMMARY:[minor] NJIT - Career Fair Do's and Don'ts (session 2)
+LOCATION:Campus Center Ballroom A\, NJIT
+DESCRIPTION:SCALE: minor\n\nFast Pass qualifying session. See session 1 for
+  the source naming conflict.\n\nSOURCE: https://www.njit.edu/careerservice
+ s/career-fair-fast-pass-events\n\n(Compiled 2026-08-10. Verify before acti
+ ng.)
+CATEGORIES:NJIT\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:njit-careerexperienceexpo-2654b7d2e9@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART:20261002T120000Z
+DTEND:20261002T200000Z
+SUMMARY:[MAJOR] NJIT - Career Experience Expo
+LOCATION:CKB Agile Strategy Lab\, NJIT
+DESCRIPTION:SCALE: MAJOR\n\nCareer Services expo\, separate from the main C
+ areer Fair.\n\nOUTREACH NOTE: A separate Career Services event from the Se
+ p 23 fair and may carry different\, cheaper access terms - not published. 
+ Worth an email to Career Development Services.\n\nSOURCE: https://25livepu
+ b.collegenet.com/calendars/NJIT_EVENTS.ics\n\n(Compiled 2026-08-10. Verify
+  before acting.)
+CATEGORIES:NJIT\,MAJOR
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:njit-njitnonprofitexpo-b149abbeea@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART:20261002T150000Z
+DTEND:20261002T180000Z
+SUMMARY:[MAJOR] NJIT - NJIT Non-Profit Expo
+LOCATION:Upper Green\, NJIT (rain location Kupfrian Hall Green\, 11:30am-1:
+ 00pm)
+DESCRIPTION:SCALE: MAJOR\n\nNon-profit recruiting expo run by Career Servic
+ es.\n\nSOURCE: https://25livepub.collegenet.com/calendars/NJIT_EVENTS.ics\
+ n\n(Compiled 2026-08-10. Verify before acting.)
+CATEGORIES:NJIT\,MAJOR
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:njit-practiceinterviewday-30a8966fee@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART:20261006T130000Z
+DTEND:20261006T210000Z
+SUMMARY:[minor] NJIT - Practice Interview Day
+LOCATION:Campus Center Atrium\, NJIT
+DESCRIPTION:SCALE: minor\n\nCareer Services practice interview day.\n\nSOUR
+ CE: https://25livepub.collegenet.com/calendars/NJIT_EVENTS.ics\n\n(Compile
+ d 2026-08-10. Verify before acting.)
+CATEGORIES:NJIT\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:njit-careerdaypanelwithbigbro-c6430335ef@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART:20261107T170000Z
+DTEND:20261107T220000Z
+SUMMARY:[minor] NJIT - Career Day Panel with Big Brothers Big Sisters
+LOCATION:Campus Center Atrium\, NJIT
+DESCRIPTION:SCALE: minor\n\nCareer panel hosted by Career Services.\n\nSOUR
+ CE: https://25livepub.collegenet.com/calendars/NJIT_EVENTS.ics\n\n(Compile
+ d 2026-08-10. Verify before acting.)
+CATEGORIES:NJIT\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:njit-cdsacademysalarynegotiat-6696328d30@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART:20261118T200000Z
+DTEND:20261118T210000Z
+SUMMARY:[minor] NJIT - CDS Academy: Salary Negotiation and Managing Job Off
+ ers
+LOCATION:Eberhardt Hall Room 112\, NJIT
+DESCRIPTION:SCALE: minor\n\nCareer Development Services workshop.\n\nSOURCE
+ : https://25livepub.collegenet.com/calendars/NJIT_EVENTS.ics\n\n(Compiled 
+ 2026-08-10. Verify before acting.)
+CATEGORIES:NJIT\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:njit-industryconnectcareersin-a2f3dabd86@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART:20261119T210000Z
+DTEND:20261119T230000Z
+SUMMARY:[minor] NJIT - Industry Connect: Careers in AI
+LOCATION:CKB Agile Strategy Lab\, NJIT
+DESCRIPTION:SCALE: minor\n\nIndustry panel on careers in AI.\n\nSOURCE: htt
+ ps://25livepub.collegenet.com/calendars/NJIT_EVENTS.ics\n\n(Compiled 2026-
+ 08-10. Verify before acting.)
+CATEGORIES:NJIT\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:njit-ncecoopconnect-9e9af9658a@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART:20260918T120000Z
+DTEND:20260918T200000Z
+SUMMARY:[minor] NJIT - NCE Co-op Connect
+LOCATION:CKB Agile Strategy Lab\, NJIT
+DESCRIPTION:SCALE: minor\n\nNewark College of Engineering co-op connection 
+ day.\n\nSOURCE: https://25livepub.collegenet.com/calendars/NJIT_EVENTS.ics
+ \n\n(Compiled 2026-08-10. Verify before acting.)
+CATEGORIES:NJIT\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:njit-ncecareerday-b6d95e9a0b@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART:20261211T130000Z
+DTEND:20261211T210000Z
+SUMMARY:[MAJOR] NJIT - NCE Career Day
+LOCATION:Campus Center Ballrooms A and B plus Gallery\, NJIT
+DESCRIPTION:SCALE: MAJOR\n\nNewark College of Engineering career day\, run 
+ by the Office of the Dean.\n\nOUTREACH NOTE: An engineering-specific audie
+ nce at the end of term\, separate from the September all-campus fair. Acce
+ ss terms not published.\n\nSOURCE: https://25livepub.collegenet.com/calend
+ ars/NJIT_EVENTS.ics\n\n(Compiled 2026-08-10. Verify before acting.)
+CATEGORIES:NJIT\,MAJOR
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:njit-fall2026newdomesticgradu-548e7a5332@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART:20260902T210000Z
+DTEND:20260902T233000Z
+SUMMARY:[MAJOR] NJIT - Fall 2026 New Domestic Graduate Student Orientation
+LOCATION:Campus Center Ballrooms A and B\, NJIT
+DESCRIPTION:SCALE: MAJOR\n\nGraduate Studies orientation for new domestic g
+ raduate students.\n\nSOURCE: https://25livepub.collegenet.com/calendars/NJ
+ IT_EVENTS.ics\n\n(Compiled 2026-08-10. Verify before acting.)
+CATEGORIES:NJIT\,MAJOR
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:njit-cookoutfortheculture-c12895be97@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART:20260904T200000Z
+DTEND:20260904T220000Z
+SUMMARY:[minor] NJIT - Cookout for the Culture
+LOCATION:Campus Green Lower and Upper Green\, NJIT
+DESCRIPTION:SCALE: minor\n\nOffice of Inclusive Excellence cookout.\n\nSOUR
+ CE: https://25livepub.collegenet.com/calendars/NJIT_EVENTS.ics\n\n(Compile
+ d 2026-08-10. Verify before acting.)
+CATEGORIES:NJIT\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:njit-murraycenterwelcomebacke-bcc74737f6@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART:20260904T143000Z
+DTEND:20260904T180000Z
+SUMMARY:[minor] NJIT - Murray Center Welcome Back Event
+LOCATION:Campus Center Gallery\, 2nd floor\, NJIT
+DESCRIPTION:SCALE: minor\n\nMurray Women's Center welcome back event.\n\nSO
+ URCE: https://25livepub.collegenet.com/calendars/NJIT_EVENTS.ics\n\n(Compi
+ led 2026-08-10. Verify before acting.)
+CATEGORIES:NJIT\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:njit-militaryconnectedstudent-535c1615f1@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART:20260904T183000Z
+DTEND:20260904T200000Z
+SUMMARY:[minor] NJIT - Military-Connected Student Welcome
+LOCATION:Campus Center Conference Room 240\, NJIT
+DESCRIPTION:SCALE: minor\n\nDean of Students welcome for military-connected
+  students.\n\nSOURCE: https://25livepub.collegenet.com/calendars/NJIT_EVEN
+ TS.ics\n\n(Compiled 2026-08-10. Verify before acting.)
+CATEGORIES:NJIT\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:njit-september11commemoration-68c3d18224@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART:20260911T123000Z
+DTEND:20260911T170000Z
+SUMMARY:[minor] NJIT - September 11 Commemoration
+LOCATION:Campus Center plazas\, Campus Green\, Kupfrian Green and CKB\, NJI
+ T
+DESCRIPTION:SCALE: minor\n\nCampus commemoration run by the Office for Stud
+ ent Involvement and Leadership\; tagged 'Special University Events'.\n\nSO
+ URCE: https://25livepub.collegenet.com/calendars/NJIT_EVENTS.ics\n\n(Compi
+ led 2026-08-10. Verify before acting.)
+CATEGORIES:NJIT\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:njit-ogifallmeetgreet-fd864c5a13@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART:20260911T140000Z
+DTEND:20260911T193000Z
+SUMMARY:[minor] NJIT - OGI Fall Meet & Greet
+LOCATION:Campus Center Ballrooms A and B plus Gallery\, NJIT
+DESCRIPTION:SCALE: minor\n\nOffice of Global Initiatives meet and greet.\n\
+ nSOURCE: https://25livepub.collegenet.com/calendars/NJIT_EVENTS.ics\n\n(Co
+ mpiled 2026-08-10. Verify before acting.)
+CATEGORIES:NJIT\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:njit-grandreopeningofthepub-d2766f2cd1@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART:20260910T200000Z
+DTEND:20260910T220000Z
+SUMMARY:[minor] NJIT - Grand Re-Opening of the Pub
+LOCATION:Campus Center Highlander Club\, NJIT
+DESCRIPTION:SCALE: minor\n\nRe-opening of the campus pub.\n\nSOURCE: https:
+ //25livepub.collegenet.com/calendars/NJIT_EVENTS.ics\n\n(Compiled 2026-08-
+ 10. Verify before acting.)
+CATEGORIES:NJIT\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:njit-sustainabilityfair-ca1c300b6c@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART:20260916T183000Z
+DTEND:20260916T200000Z
+SUMMARY:[minor] NJIT - Sustainability Fair
+LOCATION:Campus Center Atrium\, Upper Green and Outdoor Fire Pit\, NJIT
+DESCRIPTION:SCALE: minor\n\nOffice of Sustainability fair.\n\nOUTREACH NOTE
+ : A fair format in the main tabling space\, run by a university office rat
+ her than by student organisations - worth asking Sustainability about part
+ ner tables.\n\nSOURCE: https://25livepub.collegenet.com/calendars/NJIT_EVE
+ NTS.ics\n\n(Compiled 2026-08-10. Verify before acting.)
+CATEGORIES:NJIT\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:njit-hispanicandlatinheritage-dc9dd11e81@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART:20260918T143000Z
+DTEND:20260918T170000Z
+SUMMARY:[MAJOR] NJIT - Hispanic and Latin Heritage Month Kickoff
+LOCATION:Campus Center Ballrooms A and B\, Gallery\, Campus Green and Upper
+  Green\, NJIT
+DESCRIPTION:SCALE: MAJOR\n\nOffice of Inclusive Excellence kickoff\, with r
+ elated outdoor programming on Sep 16 and Sep 18.\n\nSOURCE: https://25live
+ pub.collegenet.com/calendars/NJIT_EVENTS.ics\n\n(Compiled 2026-08-10. Veri
+ fy before acting.)
+CATEGORIES:NJIT\,MAJOR
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:njit-girlhacks2026-75d1d638aa@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART:20261003T113000Z
+DTEND:20261004T233000Z
+SUMMARY:[MAJOR] NJIT - GirlHacks 2026
+LOCATION:Campus Center Atrium and ballrooms\, NJIT
+DESCRIPTION:SCALE: MAJOR\n\nTwo-day hackathon run by the Ying Wu College of
+  Computing with the Women in Computing Society.\n\nOUTREACH NOTE: Hackatho
+ ns routinely take corporate sponsors for prizes\, swag and mentor slots - 
+ a low-cost technical-audience route worth one email to Ying Wu College of 
+ Computing.\n\nSOURCE: https://25livepub.collegenet.com/calendars/NJIT_EVEN
+ TS.ics\n\n(Compiled 2026-08-10. Verify before acting.)
+CATEGORIES:NJIT\,MAJOR
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:njit-falltownhall-a31f3844c0@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART:20261007T183000Z
+DTEND:20261007T200000Z
+SUMMARY:[minor] NJIT - Fall Town Hall
+LOCATION:Campus Center Atrium\, NJIT
+DESCRIPTION:SCALE: minor\n\nProvost Office town hall.\n\nSOURCE: https://25
+ livepub.collegenet.com/calendars/NJIT_EVENTS.ics\n\n(Compiled 2026-08-10. 
+ Verify before acting.)
+CATEGORIES:NJIT\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:njit-pridefest-cc8398e275@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART:20261009T153000Z
+DTEND:20261009T170000Z
+SUMMARY:[minor] NJIT - PrideFest
+LOCATION:Campus Center West Plaza\, Campus Green Lower and Upper Green\, NJ
+ IT
+DESCRIPTION:SCALE: minor\n\nOffice of Inclusive Excellence PrideFest. Rain 
+ location Campus Center Atrium.\n\nSOURCE: https://25livepub.collegenet.com
+ /calendars/NJIT_EVENTS.ics\n\n(Compiled 2026-08-10. Verify before acting.)
+CATEGORIES:NJIT\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:njit-fallopenhousei2026-22bdd3c956@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART:20261011T110000Z
+DTEND:20261011T190000Z
+SUMMARY:[MAJOR] NJIT - Fall Open House I 2026
+LOCATION:Campus Center\, NJIT
+DESCRIPTION:SCALE: MAJOR\n\nAdmissions open house for prospective students 
+ and families.\n\nSOURCE: https://25livepub.collegenet.com/calendars/NJIT_E
+ VENTS.ics\n\n(Compiled 2026-08-10. Verify before acting.)
+CATEGORIES:NJIT\,MAJOR
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:njit-marinoxanthosmemoriallec-0e0288d3dd@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART:20261014T130000Z
+DTEND:20261014T210000Z
+SUMMARY:[MAJOR] NJIT - Marino Xanthos Memorial Lecture 2026
+LOCATION:CKB Agile Strategy Lab\, NJIT
+DESCRIPTION:SCALE: MAJOR\n\nAnnual memorial lecture hosted by the Otto H. Y
+ ork Department of Chemical and Materials Engineering.\n\nOUTREACH NOTE: TH
+ E CLOSEST SUBJECT-MATTER MATCH FOR NASCENT MATERIALS AT NJIT. A full-day d
+ epartmental lecture in chemical and materials engineering - the right facu
+ lty and the right students in one room.\n\nSOURCE: https://25livepub.colle
+ genet.com/calendars/NJIT_EVENTS.ics\n\n(Compiled 2026-08-10. Verify before
+  acting.)
+CATEGORIES:NJIT\,MAJOR
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:njit-nexusofexcellenceawardsc-958bd8f08c@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART:20261014T190000Z
+DTEND:20261014T223000Z
+SUMMARY:[minor] NJIT - Nexus of Excellence Awards Ceremony and Reception
+LOCATION:Campus Center Atrium\, NJIT
+DESCRIPTION:SCALE: minor\n\nProvost Office awards ceremony.\n\nSOURCE: http
+ s://25livepub.collegenet.com/calendars/NJIT_EVENTS.ics\n\n(Compiled 2026-0
+ 8-10. Verify before acting.)
+CATEGORIES:NJIT\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:njit-disabilityawareness-ebd4825bfd@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART:20261014T183000Z
+DTEND:20261014T200000Z
+SUMMARY:[minor] NJIT - Disability Awareness
+LOCATION:Campus Center Ballrooms A and B\, NJIT
+DESCRIPTION:SCALE: minor\n\nOffice of Inclusive Excellence programming.\n\n
+ SOURCE: https://25livepub.collegenet.com/calendars/NJIT_EVENTS.ics\n\n(Com
+ piled 2026-08-10. Verify before acting.)
+CATEGORIES:NJIT\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:njit-verizonsmartcampuskickof-baf51c3979@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART:20261013T193000Z
+DTEND:20261013T233000Z
+SUMMARY:[minor] NJIT - Verizon Smart Campus Kickoff
+LOCATION:CKB Agile Strategy Lab\, NJIT
+DESCRIPTION:SCALE: minor\n\nYing Wu College of Computing kickoff\, with dro
+ p-in sessions on Oct 29 and Nov 3 at the same time and venue.\n\nOUTREACH 
+ NOTE: A live example of a corporate partner running a named programme on c
+ ampus - useful precedent when framing an approach.\n\nSOURCE: https://25li
+ vepub.collegenet.com/calendars/NJIT_EVENTS.ics\n\n(Compiled 2026-08-10. Ve
+ rify before acting.)
+CATEGORIES:NJIT\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:njit-graduateopenhousefall202-bac31cd247@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART:20261020T200000Z
+DTEND:20261021T013000Z
+SUMMARY:[MAJOR] NJIT - Graduate Open House Fall 2026
+LOCATION:Campus Center Atrium\, NJIT
+DESCRIPTION:SCALE: MAJOR\n\nAdmissions graduate open house.\n\nSOURCE: http
+ s://25livepub.collegenet.com/calendars/NJIT_EVENTS.ics\n\n(Compiled 2026-0
+ 8-10. Verify before acting.)
+CATEGORIES:NJIT\,MAJOR
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:njit-ceieaieducationguestlect-052b10e8f8@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART:20261021T133000Z
+DTEND:20261021T213000Z
+SUMMARY:[minor] NJIT - CEIE AI Education Guest Lecture
+LOCATION:Campus Center Ballroom A\, NJIT
+DESCRIPTION:SCALE: minor\n\nCenter for Educational Innovation and Excellenc
+ e guest lecture.\n\nSOURCE: https://25livepub.collegenet.com/calendars/NJI
+ T_EVENTS.ics\n\n(Compiled 2026-08-10. Verify before acting.)
+CATEGORIES:NJIT\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:njit-youthaibusinessconferenc-cca0f280ab@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART:20261024T120000Z
+DTEND:20261024T200000Z
+SUMMARY:[minor] NJIT - Youth AI Business Conference
+LOCATION:Campus Center Atrium\, NJIT
+DESCRIPTION:SCALE: minor\n\nMartin Tuchman School of Management conference.
+ \n\nSOURCE: https://25livepub.collegenet.com/calendars/NJIT_EVENTS.ics\n\n
+ (Compiled 2026-08-10. Verify before acting.)
+CATEGORIES:NJIT\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:njit-sachalloweenfest-5448c66e82@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART:20261026T210000Z
+DTEND:20261027T010000Z
+SUMMARY:[minor] NJIT - SAC Halloweenfest
+LOCATION:Campus Center Ballrooms A and B plus Gallery\, NJIT
+DESCRIPTION:SCALE: minor\n\nStudent Activities Council Halloween event.\n\n
+ SOURCE: https://25livepub.collegenet.com/calendars/NJIT_EVENTS.ics\n\n(Com
+ piled 2026-08-10. Verify before acting.)
+CATEGORIES:NJIT\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:njit-nativeamericacelebration-b5cd98820a@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART:20261104T193000Z
+DTEND:20261104T210000Z
+SUMMARY:[minor] NJIT - Native America Celebration
+LOCATION:Campus Center Atrium\, NJIT
+DESCRIPTION:SCALE: minor\n\nOffice of Inclusive Excellence programming.\n\n
+ SOURCE: https://25livepub.collegenet.com/calendars/NJIT_EVENTS.ics\n\n(Com
+ piled 2026-08-10. Verify before acting.)
+CATEGORIES:NJIT\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:njit-uriworkshopinnovationday-4eae3e7e38@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART:20261109T140000Z
+DTEND:20261109T213000Z
+SUMMARY:[minor] NJIT - URI Workshop & Innovation Day
+LOCATION:Campus Center Atrium\, NJIT
+DESCRIPTION:SCALE: minor\n\nSponsored Research Administration undergraduate
+  research workshop and innovation day.\n\nSOURCE: https://25livepub.colleg
+ enet.com/calendars/NJIT_EVENTS.ics\n\n(Compiled 2026-08-10. Verify before 
+ acting.)
+CATEGORIES:NJIT\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:njit-veteransdayobservance-45fedf32d0@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART:20261111T150000Z
+DTEND:20261111T183000Z
+SUMMARY:[minor] NJIT - Veterans Day Observance
+LOCATION:CKB Agile Strategy Lab\, NJIT
+DESCRIPTION:SCALE: minor\n\nOffice for Student Involvement and Leadership o
+ bservance.\n\nSOURCE: https://25livepub.collegenet.com/calendars/NJIT_EVEN
+ TS.ics\n\n(Compiled 2026-08-10. Verify before acting.)
+CATEGORIES:NJIT\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:njit-newfacultyresearchshowca-5ce9264ad8@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART:20261111T150000Z
+DTEND:20261111T190000Z
+SUMMARY:[minor] NJIT - New Faculty Research Showcase
+LOCATION:Campus Center Ballroom A\, NJIT
+DESCRIPTION:SCALE: minor\n\nProvost Office showcase of new faculty research
+ .\n\nSOURCE: https://25livepub.collegenet.com/calendars/NJIT_EVENTS.ics\n\
+ n(Compiled 2026-08-10. Verify before acting.)
+CATEGORIES:NJIT\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:njit-ctrworkshoponpersonalize-48a4389b67@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART:20261112T133000Z
+DTEND:20261112T220000Z
+SUMMARY:[minor] NJIT - CTR Workshop on Personalized and Preventive Healthca
+ re Innovations
+LOCATION:Campus Center Atrium\, NJIT
+DESCRIPTION:SCALE: minor\n\nCenter for Translational Research workshop.\n\n
+ SOURCE: https://25livepub.collegenet.com/calendars/NJIT_EVENTS.ics\n\n(Com
+ piled 2026-08-10. Verify before acting.)
+CATEGORIES:NJIT\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:njit-internationaleducationwe-8e00bd1a7a@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART:20261116T150000Z
+DTEND:20261116T200000Z
+SUMMARY:[minor] NJIT - International Education Week Bazaar
+LOCATION:Campus Center Ballrooms A and B\, NJIT
+DESCRIPTION:SCALE: minor\n\nOffice of Global Initiatives bazaar.\n\nSOURCE:
+  https://25livepub.collegenet.com/calendars/NJIT_EVENTS.ics\n\n(Compiled 2
+ 026-08-10. Verify before acting.)
+CATEGORIES:NJIT\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:njit-micdupthemenstalk-b0d162efdc@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART:20261118T163000Z
+DTEND:20261118T213000Z
+SUMMARY:[minor] NJIT - Mic'd Up: The Men's Talk
+LOCATION:Campus Center Atrium\, NJIT
+DESCRIPTION:SCALE: minor\n\nCampus Wellness and Office of Inclusive Excelle
+ nce discussion event.\n\nSOURCE: https://25livepub.collegenet.com/calendar
+ s/NJIT_EVENTS.ics\n\n(Compiled 2026-08-10. Verify before acting.)
+CATEGORIES:NJIT\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:njit-fallopenhouseii2026-84c0b62a1d@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART:20261122T120000Z
+DTEND:20261122T200000Z
+SUMMARY:[MAJOR] NJIT - Fall Open House II 2026
+LOCATION:Campus Center\, NJIT
+DESCRIPTION:SCALE: MAJOR\n\nSecond Admissions open house of the fall.\n\nSO
+ URCE: https://25livepub.collegenet.com/calendars/NJIT_EVENTS.ics\n\n(Compi
+ led 2026-08-10. Verify before acting.)
+CATEGORIES:NJIT\,MAJOR
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:njit-capstoneshowcase-bbd5eaa0de@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART:20261205T130000Z
+DTEND:20261206T000000Z
+SUMMARY:[MAJOR] NJIT - Capstone Showcase
+LOCATION:Campus Center Ballrooms A and B\, NJIT
+DESCRIPTION:SCALE: MAJOR\n\nYing Wu College of Computing capstone project s
+ howcase.\n\nSOURCE: https://25livepub.collegenet.com/calendars/NJIT_EVENTS
+ .ics\n\n(Compiled 2026-08-10. Verify before acting.)
+CATEGORIES:NJIT\,MAJOR
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:njit-eceseniordesignshowcase-868bb84ac7@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART:20261207T130000Z
+DTEND:20261207T200000Z
+SUMMARY:[MAJOR] NJIT - ECE Senior Design Showcase
+LOCATION:Campus Center Ballrooms A and B\, NJIT
+DESCRIPTION:SCALE: MAJOR\n\nElectrical and Computer Engineering senior desi
+ gn showcase with Newark College of Engineering.\n\nOUTREACH NOTE: Graduati
+ ng engineers presenting finished project work - a strong recruiting audien
+ ce and a plausible sponsor or judge slot.\n\nSOURCE: https://25livepub.col
+ legenet.com/calendars/NJIT_EVENTS.ics\n\n(Compiled 2026-08-10. Verify befo
+ re acting.)
+CATEGORIES:NJIT\,MAJOR
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:njit-newjerseyfutureenergysys-634dbfec84@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART:20261209T120000Z
+DTEND:20261210T010000Z
+SUMMARY:[MAJOR] NJIT - New Jersey Future Energy Systems Conference
+LOCATION:Campus Center Ballrooms A and B plus Gallery\, NJIT
+DESCRIPTION:SCALE: MAJOR\n\nFull-day conference hosted by Electrical and Co
+ mputer Engineering.\n\nOUTREACH NOTE: Energy-systems subject matter with a
+  materials adjacency\; conference formats usually carry published sponsor 
+ tiers - worth asking ECE.\n\nSOURCE: https://25livepub.collegenet.com/cale
+ ndars/NJIT_EVENTS.ics\n\n(Compiled 2026-08-10. Verify before acting.)
+CATEGORIES:NJIT\,MAJOR
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:njit-sacwinterwonderland-8cfb995a56@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART:20261209T170000Z
+DTEND:20261209T220000Z
+SUMMARY:[minor] NJIT - SAC Winter Wonderland
+LOCATION:Campus Center Atrium\, NJIT
+DESCRIPTION:SCALE: minor\n\nStudent Activities Council winter event.\n\nSOU
+ RCE: https://25livepub.collegenet.com/calendars/NJIT_EVENTS.ics\n\n(Compil
+ ed 2026-08-10. Verify before acting.)
+CATEGORIES:NJIT\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:njit-universityholidayparty-f1163c615d@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART:20261216T180000Z
+DTEND:20261216T230000Z
+SUMMARY:[minor] NJIT - University Holiday Party
+LOCATION:Campus Center Ballrooms A and B plus Gallery\, NJIT
+DESCRIPTION:SCALE: minor\n\nPresident's Office holiday party.\n\nSOURCE: ht
+ tps://25livepub.collegenet.com/calendars/NJIT_EVENTS.ics\n\n(Compiled 2026
+ -08-10. Verify before acting.)
+CATEGORIES:NJIT\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:njit-campusvaccinationclinics-e0b0e96628@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART:20260916T120000Z
+DTEND:20260916T190000Z
+SUMMARY:[minor] NJIT - Campus Vaccination Clinic (September)
+LOCATION:Campus Center Ballroom B\, NJIT
+DESCRIPTION:SCALE: minor\n\nCampus Wellness Service vaccination clinic\; al
+ so runs Oct 13 and Nov 10.\n\nSOURCE: https://25livepub.collegenet.com/cal
+ endars/NJIT_EVENTS.ics\n\n(Compiled 2026-08-10. Verify before acting.)
+CATEGORIES:NJIT\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:njit-campusvaccinationclinico-a3d4deb1fa@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART:20261013T120000Z
+DTEND:20261013T190000Z
+SUMMARY:[minor] NJIT - Campus Vaccination Clinic (October)
+LOCATION:Campus Center Ballroom B\, NJIT
+DESCRIPTION:SCALE: minor\n\nCampus Wellness Service vaccination clinic.\n\n
+ SOURCE: https://25livepub.collegenet.com/calendars/NJIT_EVENTS.ics\n\n(Com
+ piled 2026-08-10. Verify before acting.)
+CATEGORIES:NJIT\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:njit-campusvaccinationclinicn-15e7d8ee75@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART:20261110T130000Z
+DTEND:20261110T200000Z
+SUMMARY:[minor] NJIT - Campus Vaccination Clinic (November)
+LOCATION:Campus Center Ballroom B\, NJIT
+DESCRIPTION:SCALE: minor\n\nCampus Wellness Service vaccination clinic.\n\n
+ SOURCE: https://25livepub.collegenet.com/calendars/NJIT_EVENTS.ics\n\n(Com
+ piled 2026-08-10. Verify before acting.)
+CATEGORIES:NJIT\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:njit-saturdayclassesbegin-3c9c33f659@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART;VALUE=DATE:20260905
+DTEND;VALUE=DATE:20260906
+SUMMARY:[minor] NJIT - Saturday Classes Begin
+LOCATION:NJIT\, Newark NJ
+DESCRIPTION:SCALE: minor\n\nFirst day of Saturday classes.\n\nSOURCE: https
+ ://www.njit.edu/registrar/fall-2026-academic-calendar\n\n(Compiled 2026-08
+ -10. Verify before acting.)
+CATEGORIES:NJIT\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:njit-conversiondaymondayclass-780f5159d0@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART;VALUE=DATE:20260908
+DTEND;VALUE=DATE:20260909
+SUMMARY:[minor] NJIT - Conversion Day - Monday Classes Meet
+LOCATION:NJIT\, Newark NJ
+DESCRIPTION:SCALE: minor\n\nClass-day designation change making up the Labo
+ r Day Monday.\n\nSOURCE: https://www.njit.edu/registrar/fall-2026-academic
+ -calendar\n\n(Compiled 2026-08-10. Verify before acting.)
+CATEGORIES:NJIT\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:njit-wgradespostedforcoursewi-b4709f6bbf@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART;VALUE=DATE:20260909
+DTEND;VALUE=DATE:20260910
+SUMMARY:[minor] NJIT - W Grades Posted for Course Withdrawals
+LOCATION:NJIT\, Newark NJ
+DESCRIPTION:SCALE: minor\n\nW grades posted for course withdrawals.\n\nSOUR
+ CE: https://www.njit.edu/registrar/fall-2026-academic-calendar\n\n(Compile
+ d 2026-08-10. Verify before acting.)
+CATEGORIES:NJIT\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:njit-lastdayfor90refundfullor-0cae80e6ab@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART;VALUE=DATE:20260915
+DTEND;VALUE=DATE:20260916
+SUMMARY:[MAJOR] NJIT - Last Day for 90% Refund (full or partial withdrawal)
+LOCATION:NJIT\, Newark NJ
+DESCRIPTION:SCALE: MAJOR\n\nFinal day for a 90% refund. No refund at all is
+  given for a partial withdrawal after this date.\n\nSOURCE: https://www.nj
+ it.edu/registrar/fall-2026-academic-calendar\n\n(Compiled 2026-08-10. Veri
+ fy before acting.)
+CATEGORIES:NJIT\,MAJOR
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:njit-lastdayfor50refundfullwi-e58a39d028@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART;VALUE=DATE:20260929
+DTEND;VALUE=DATE:20260930
+SUMMARY:[minor] NJIT - Last Day for 50% Refund (full withdrawal)
+LOCATION:NJIT\, Newark NJ
+DESCRIPTION:SCALE: minor\n\nFinal day for a 50% refund on full withdrawal.\
+ n\nSOURCE: https://www.njit.edu/registrar/fall-2026-academic-calendar\n\n(
  Compiled 2026-08-10. Verify before acting.)
+CATEGORIES:NJIT\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:njit-lastdayfor25refundfullwi-a567240bb8@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART;VALUE=DATE:20261020
+DTEND;VALUE=DATE:20261021
+SUMMARY:[minor] NJIT - Last Day for 25% Refund (full withdrawal)
+LOCATION:NJIT\, Newark NJ
+DESCRIPTION:SCALE: minor\n\nFinal day for a 25% refund on full withdrawal.\
+ n\nSOURCE: https://www.njit.edu/registrar/fall-2026-academic-calendar\n\n(
+ Compiled 2026-08-10. Verify before acting.)
+CATEGORIES:NJIT\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:njit-thanksgivingrecessends-0d2cc50b2a@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+SUMMARY:[minor] NJIT - Thanksgiving Recess Ends
+LOCATION:NJIT\, Newark NJ
+DESCRIPTION:SCALE: minor\n\nFinal day of the Thanksgiving recess.\n\nSOURCE
+ : https://www.njit.edu/registrar/fall-2026-academic-calendar\n\n(Compiled 
+ 2026-08-10. Verify before acting.)
+CATEGORIES:NJIT\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:njit-fridayclassesmeetmakeupf-79dc90dbee@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:[minor] NJIT - Friday Classes Meet (make up for Wellness Day)
+LOCATION:NJIT\, Newark NJ
+DESCRIPTION:SCALE: minor\n\nClass-day designation change making up the Well
+ ness Day.\n\nSOURCE: https://www.njit.edu/registrar/fall-2026-academic-cal
+ endar\n\n(Compiled 2026-08-10. Verify before acting.)
+CATEGORIES:NJIT\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:njit-saturdayclassesmeetdecem-cd868ee275@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:[minor] NJIT - Saturday Classes Meet (December)
+LOCATION:NJIT\, Newark NJ
+DESCRIPTION:SCALE: minor\n\nSaturday class session.\n\nSOURCE: https://www.
+ njit.edu/registrar/fall-2026-academic-calendar\n\n(Compiled 2026-08-10. Ve
+ rify before acting.)
+CATEGORIES:NJIT\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:njit-readingday2-9cecd9b822@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:[minor] NJIT - Reading Day 2
+LOCATION:NJIT\, Newark NJ
+DESCRIPTION:SCALE: minor\n\nSecond reading day.\n\nSOURCE: https://www.njit
+ .edu/registrar/fall-2026-academic-calendar\n\n(Compiled 2026-08-10. Verify
+  before acting.)
+CATEGORIES:NJIT\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:njit-finalexamsend-e7970badc5@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:[MAJOR] NJIT - Final Exams End
+LOCATION:NJIT\, Newark NJ
+DESCRIPTION:SCALE: MAJOR\n\nFinal examinations conclude. NJIT holds no Dece
+ mber commencement - there is one ceremony each May.\n\nSOURCE: https://www
+ .njit.edu/registrar/fall-2026-academic-calendar\n\n(Compiled 2026-08-10. V
+ erify before acting.)
+CATEGORIES:NJIT\,MAJOR
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:njit-finalgradesdue-f509622dae@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:[minor] NJIT - Final Grades Due
+LOCATION:NJIT\, Newark NJ
+DESCRIPTION:SCALE: minor\n\nFaculty grade submission deadline.\n\nSOURCE: h
+ ttps://www.njit.edu/registrar/fall-2026-academic-calendar\n\n(Compiled 202
+ 6-08-10. Verify before acting.)
+CATEGORIES:NJIT\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:njit-deadlinenjithomecomingea-effa9e2d75@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART;VALUE=DATE:20260908
+DTEND;VALUE=DATE:20260909
+SUMMARY:[MAJOR] NJIT - [DEADLINE] NJIT Homecoming early registration - 20% 
+ off code expires
+LOCATION:Online
+DESCRIPTION:SCALE: MAJOR\n\n'Use Code EARLYHOCO26 for 20% off your registra
+ tion until September 8th.' Applies to Homecoming 2026 registration.\n\nOUT
+ REACH NOTE: ACTION: only relevant if attending Homecoming\; the discount l
+ apses after today.\n\nSOURCE: https://www.njit.edu/homecoming/\n\n(Compile
+ d 2026-08-10. Verify before acting.)
+CATEGORIES:NJIT\,MAJOR
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:njit-deadlinenjitcareerfairpr-4a51fb0fcd@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART;VALUE=DATE:20260917
+DTEND;VALUE=DATE:20260918
+SUMMARY:[MAJOR] NJIT - [DEADLINE] NJIT Career Fair - pre-shipped materials 
+ must arrive
+LOCATION:NJIT Career Development Services\, 323 Dr Martin Luther King Jr Bl
+ vd\, Newark NJ 07102-1824
+DESCRIPTION:SCALE: MAJOR\n\nMaterials shipped ahead of the Sep 23 Career Fa
+ ir must be RECEIVED by this date\, addressed to Attn: Career Fair. Display
+ s must fit a 3ft x 6ft tabletop\; audio presentations are prohibited. Tabl
+ e locations are posted online one week before the fair.\n\nOUTREACH NOTE: 
+ NEWLY CAPTURED 2026-08-31. Contact Patrick Young\, pyoung@njit.edu\, 973-5
+ 96-3246.\n\nSOURCE: https://www.njit.edu/careerservices/career-fair-agenda
+ -display-information\n\n(Compiled 2026-08-10. Verify before acting.)
 CATEGORIES:NJIT\,MAJOR
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

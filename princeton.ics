@@ -12,7 +12,7 @@ X-WR-CALDESC:Full Fall 2026 semester: welcome week\, campus life\, academic
  hed weekly.
 BEGIN:VEVENT
 UID:princeton-internationalorientation-d4200fbc96@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART;VALUE=DATE:20260818
 DTEND;VALUE=DATE:20260821
 SUMMARY:[MAJOR] Princeton - International Orientation (undergraduate)
@@ -26,7 +26,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:princeton-undergraduateacademicyea-5cdd19c7db@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART:20260821T110000Z
 DTEND:20260821T120000Z
 SUMMARY:[minor] Princeton - Undergraduate Academic Year Sign-In Begins
@@ -41,7 +41,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:princeton-firstyearmoveincheckincl-08c33c7866@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART:20260821T120000Z
 DTEND:20260821T170000Z
 SUMMARY:[MAJOR] Princeton - First-Year Move In / Check-In (Class of 2030)
@@ -57,7 +57,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:princeton-firstyearstudentbrunchfa-74b7534088@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART;VALUE=DATE:20260821
 DTEND;VALUE=DATE:20260822
 SUMMARY:[minor] Princeton - First-Year Student Brunch (Families Welcome)
@@ -72,7 +72,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:princeton-lcainfosessionlewiscente-22ba705be8@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART:20260824T141500Z
 DTEND:20260824T150000Z
 SUMMARY:[minor] Princeton - LCA Info Session (Lewis Center for the Arts)
@@ -87,7 +87,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:princeton-academicexpofortheclasso-abcdd2a908@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART:20260824T170000Z
 DTEND:20260824T200000Z
 SUMMARY:[MAJOR] Princeton - Academic Expo for the Class of 2030
@@ -104,7 +104,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:princeton-newundergraduatestudents-85fca9c177@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART:20260825T123000Z
 DTEND:20260825T133000Z
 SUMMARY:[minor] Princeton - New Undergraduate Students: Fall 2026 Course Se
@@ -119,7 +119,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:princeton-smallgroupexperiencescom-13056a3a0d@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART;VALUE=DATE:20260826
 DTEND;VALUE=DATE:20260830
 SUMMARY:[MAJOR] Princeton - Small-Group Experiences (Community Action / DDA
@@ -139,7 +139,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:princeton-graduateschoolopeningadd-1e7c47d15d@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART;VALUE=DATE:20260826
 DTEND;VALUE=DATE:20260828
 SUMMARY:[minor] Princeton - Graduate School Opening Address / Orientation
@@ -153,7 +153,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:princeton-internationalgraduatestu-7938072ef4@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART;VALUE=DATE:20260828
 DTEND;VALUE=DATE:20260829
 SUMMARY:[minor] Princeton - International Graduate Student Orientation
@@ -167,7 +167,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:princeton-returningstudentmovein-a140299e06@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART;VALUE=DATE:20260829
 DTEND;VALUE=DATE:20260830
 SUMMARY:[minor] Princeton - Returning Student Move-In
@@ -181,7 +181,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:princeton-openingexercises-49f5b3cc1f@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART:20260830T190000Z
 DTEND:20260830T200000Z
 SUMMARY:[MAJOR] Princeton - Opening Exercises
@@ -199,7 +199,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:princeton-prerade-f3ea3156de@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART:20260830T200000Z
 DTEND:20260830T210000Z
 SUMMARY:[MAJOR] Princeton - Pre-rade
@@ -214,7 +214,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:princeton-clashofthecolleges-07b84d1b91@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART:20260901T000000Z
 DTEND:20260901T010000Z
 SUMMARY:[MAJOR] Princeton - Clash of the Colleges
@@ -229,7 +229,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:princeton-undergraduateacademicyea-2c83b1770b@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART;VALUE=DATE:20260901
 DTEND;VALUE=DATE:20260902
 SUMMARY:[minor] Princeton - Undergraduate Academic Year Sign-In Ends (11:59
@@ -244,7 +244,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:princeton-falltermclassesbegin-a02dbf8626@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART:20260902T123000Z
 DTEND:20260902T133000Z
 SUMMARY:[MAJOR] Princeton - Fall Term Classes Begin
@@ -261,7 +261,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:princeton-recruiting101-daa9e0328f@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART:20260902T160000Z
 DTEND:20260902T170000Z
 SUMMARY:[minor] Princeton - Recruiting 101
@@ -275,7 +275,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:princeton-centerforcareerdevelopme-38eda1ebc9@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART:20260902T203000Z
 DTEND:20260902T213000Z
 SUMMARY:[minor] Princeton - Center for Career Development Open House
@@ -290,7 +290,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:princeton-2026campusrecexpo-58eb2e3425@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART:20260902T233000Z
 DTEND:20260904T010000Z
 SUMMARY:[MAJOR] Princeton - 2026 Campus Rec Expo
@@ -309,7 +309,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:princeton-networking101-0717ad28b3@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART:20260908T210000Z
 DTEND:20260908T220000Z
 SUMMARY:[minor] Princeton - Networking 101
@@ -323,7 +323,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:princeton-careerfairprep-7e05659c72@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART:20260909T203000Z
 DTEND:20260909T213000Z
 SUMMARY:[minor] Princeton - Career Fair Prep
@@ -337,7 +337,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:princeton-fall2026hiretigerscareer-3115ada013@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART:20260911T150000Z
 DTEND:20260911T183000Z
 SUMMARY:[MAJOR] Princeton - Fall 2026 HireTigers Career Fair
@@ -357,7 +357,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:princeton-internshipsearchjumpstar-e32127073f@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART:20260915T203000Z
 DTEND:20260916T213000Z
 SUMMARY:[minor] Princeton - Internship Search Jumpstart
@@ -371,7 +371,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:princeton-undergraduateadddropperi-9ef84f5ddf@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART;VALUE=DATE:20260916
 DTEND;VALUE=DATE:20260917
 SUMMARY:[MAJOR] Princeton - Undergraduate Add/Drop period ends (11:59pm)
@@ -385,7 +385,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:princeton-midtermexaminationweek-2a9d4cb901@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART;VALUE=DATE:20261012
 DTEND;VALUE=DATE:20261017
 SUMMARY:[MAJOR] Princeton - Midterm Examination Week
@@ -399,7 +399,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:princeton-fallrecess-6bdfe0e1c8@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20261026
 SUMMARY:[MAJOR] Princeton - Fall Recess
@@ -415,7 +415,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:princeton-deadlinetodropcoursessel-44417fcf8d@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART;VALUE=DATE:20261113
 DTEND;VALUE=DATE:20261114
 SUMMARY:[MAJOR] Princeton - Deadline to drop courses / select P/D/F (11:59p
@@ -431,7 +431,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:princeton-thanksgivingrecess-dcec6d347f@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261130
 SUMMARY:[MAJOR] Princeton - Thanksgiving Recess
@@ -445,7 +445,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:princeton-lastdayofscheduledclasse-5bdde791b8@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:[MAJOR] Princeton - Last day of scheduled classes
@@ -459,7 +459,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:princeton-readingperiod-286727f033@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261216
 SUMMARY:[minor] Princeton - Reading Period
@@ -473,7 +473,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:princeton-deansdate-8f043cbdd4@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:[MAJOR] Princeton - Dean's Date
@@ -488,7 +488,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:princeton-falltermfinalassessments-9ac06afd1a@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261223
 SUMMARY:[MAJOR] Princeton - Fall Term Final Assessments
@@ -502,7 +502,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:princeton-footballprincetonvsalban-ad4ee2c400@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART:20260926T190000Z
 DTEND:20260926T220000Z
 SUMMARY:[minor] Princeton - Football: Princeton vs. Albany (Kids Day)
@@ -518,7 +518,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:princeton-footballprincetonvsbrown-53dea6bb52@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART:20261017T160000Z
 DTEND:20261017T190000Z
 SUMMARY:[MAJOR] Princeton - Football: Princeton vs. Brown (Community Day)
@@ -536,7 +536,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:princeton-footballprincetonvscorne-859dadb7bc@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART:20261031T160000Z
 DTEND:20261031T190000Z
 SUMMARY:[MAJOR] Princeton - Football: Princeton vs. Cornell (Halloween Home
@@ -555,7 +555,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:princeton-footballprincetonvsdartm-928790c581@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART:20261107T170000Z
 DTEND:20261107T200000Z
 SUMMARY:[minor] Princeton - Football: Princeton vs. Dartmouth (Salute to Se
@@ -571,7 +571,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:princeton-firstyearfamiliesweekend-512f5a2b6e@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART;VALUE=DATE:20261106
 DTEND;VALUE=DATE:20261108
 SUMMARY:[MAJOR] Princeton - First-Year Families Weekend
@@ -593,7 +593,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:princeton-footballprincetonvspenns-b7a03195a2@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART:20261121T170000Z
 DTEND:20261121T200000Z
 SUMMARY:[minor] Princeton - Football: Princeton vs. Penn (Senior Day / Fan 
@@ -608,7 +608,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:princeton-afternoonconcertserieswe-d5e02ae7a5@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART:20260903T163000Z
 DTEND:20260903T173000Z
 SUMMARY:[minor] Princeton - After Noon Concert Series (weekly\, Thursdays)
@@ -626,7 +626,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:princeton-officeofreligiouslifesun-fb3140bdb2@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART:20260830T150000Z
 DTEND:20260830T160000Z
 RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20261221T045959Z
@@ -649,7 +649,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:princeton-officeofreligiouslifehou-4fa75ea4c1@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART:20260909T160000Z
 DTEND:20260909T170000Z
 RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20261203T045959Z
@@ -679,10 +679,10 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:princeton-scienceandtechnologyfair-765216f7bf@nascentmaterials.com
-DTSTAMP:20260824T140948Z
-DTSTART;VALUE=DATE:20261030
-DTEND;VALUE=DATE:20261031
+UID:princeton-scienceandtechnologyfair-0e434ad8d8@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART:20261030T140000Z
+DTEND:20261030T190000Z
 SUMMARY:[MAJOR] Princeton - Science and Technology Fair
 LOCATION:Dillon Gym\, Princeton University
 DESCRIPTION:SCALE: MAJOR\n\nPrinceton's science and technology recruiting f
@@ -699,7 +699,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:princeton-employertablinginfristca-f8eb04295b@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART;VALUE=DATE:20260901
 DTEND;VALUE=DATE:20260902
 SUMMARY:[minor] Princeton - Employer tabling in Frist Campus Center
@@ -718,7 +718,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:princeton-solicitationpolicyforrel-05f45045af@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART;VALUE=DATE:20260901
 DTEND;VALUE=DATE:20260902
 SUMMARY:[minor] Princeton - Solicitation policy for religious and non-comme
@@ -742,7 +742,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:princeton-preparingforthesciencean-089448e14c@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART:20261027T203000Z
 DTEND:20261027T213000Z
 SUMMARY:[minor] Princeton - Preparing for the Science and Technology Job Fa
@@ -758,7 +758,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:princeton-officeofreligiouslifevis-e07b272270@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART:20260915T160000Z
 DTEND:20260915T170000Z
 SUMMARY:[minor] Princeton - Office of Religious Life: Visio Divina
@@ -773,7 +773,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:princeton-officeofreligiouslifemed-454d5ec2a6@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART:20260914T203000Z
 DTEND:20260914T213000Z
 RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20261207T235959Z
@@ -790,7 +790,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:princeton-officeofreligiouslifesum-8b140be718@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART:20260816T170000Z
 DTEND:20260816T180000Z
 RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20260907T235959Z
@@ -807,33 +807,38 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:princeton-actionprincetonactivitie-84f311832e@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART;VALUE=DATE:20260824
 DTEND;VALUE=DATE:20260825
 SUMMARY:[MAJOR] Princeton - [ACTION] Princeton Activities Fair / Involvemen
  t Fest date still unpublished
 LOCATION:Online
-DESCRIPTION:SCALE: MAJOR\n\nRe-checked 2026-08-16\, still no 2026 date on a
- ny accessible source. The event is now also branded 'Involvement Fest' (OD
- US + ORL + Campus Rec + Pace Center\, Dillon Gym and courtyard). Every rou
- te is gated or stale: pace.princeton.edu/events/activities-fair redirects 
- to CAS login\; my.princeton.edu Pace RSVP is NetID-gated\; newstudent.prin
- ceton.edu calendar is CAS-gated\; odus.princeton.edu/news/student-activiti
- es-fair is a 2017 archive\; usg.princeton.edu/events-calendar is stale to 
- May 2025. Prior year was Fri Sep 5 - NOT carried forward. CORRECTION to a 
- standing assumption: www.princeton.edu/events is NOT NetID-gated and loads
-  publicly\; its ?page=N pagination is what fails. Try that page again.\n\n
- OUTREACH NOTE: Involvement fairs are closed to outside vendors at Princeto
- n anyway (Rights\, Rules\, Responsibilities section 3.2) - this date matte
- rs for timing\, not for access.\n\nSOURCE: https://pace.princeton.edu/even
- ts/activities-fair\n\n(Compiled 2026-08-10. Verify before acting.)
+DESCRIPTION:SCALE: MAJOR\n\nFOURTH consecutive pass with no published date\
+ , but the window is now BOUNDED. ODUS re-registration states completion 'i
+ s a prerequisite for hosting any group activity during the fall semester\,
+  including participating in the fall student activities fair'\, with a dea
+ dline of Friday\, September 4\, 2026 at 11:59PM - so the fair CANNOT prece
+ de Sep 4 and the old Aug 24 guess is provably wrong. A keyword sweep of al
+ l 537 published semester events returns ZERO hits for 'involvement'\, 'law
+ nparties'\, 'expo' or 'tabling'\, so this is a genuine absence rather than
+  a pagination failure. Routes confirmed closed: pace.princeton.edu/events/
+ activities-fair and newstudent.princeton.edu/overview/calendar-events are 
+ both CAS-gated\; odus.princeton.edu/events reads 'There are no timeline ev
+ ents in the given category'\; Campus Rec lists five fall events and the fa
+ ir is not among them. Best estimate Sep 5-18\, NOT entered. NEW LEAD: stud
+ entorg.princeton.edu launched 2026-08-24 and carries the only live 2026 re
+ ference to the fair - watch that page. Chair Ian Deas\, deas@princeton.edu
+ .\n\nOUTREACH NOTE: Involvement fairs are closed to outside vendors at Pri
+ nceton anyway (Rights\, Rules\, Responsibilities section 3.2) - this date 
+ matters for timing\, not for access.\n\nSOURCE: https://pace.princeton.edu
+ /events/activities-fair\n\n(Compiled 2026-08-10. Verify before acting.)
 CATEGORIES:Princeton\,MAJOR
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:princeton-officeofreligiouslifewel-167c60293b@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART:20260902T160000Z
 DTEND:20260902T173000Z
 SUMMARY:[minor] Princeton - Office of Religious Life: Welcome BBQ
@@ -850,7 +855,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:princeton-officeofreligiouslifecre-8ddb1ce0ce@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART:20260917T230000Z
 DTEND:20260918T010000Z
 SUMMARY:[minor] Princeton - Office of Religious Life: Create Cafe
@@ -865,7 +870,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:princeton-tigertrotforhunger5krunw-62dd1f48de@nascentmaterials.com
-DTSTAMP:20260824T140948Z
+DTSTAMP:20260831T144219Z
 DTSTART:20261120T200000Z
 DTEND:20261120T220000Z
 SUMMARY:[minor] Princeton - Tiger Trot for Hunger 5K Run/Walk
@@ -873,6 +878,572 @@ LOCATION:Dillon Gym\, Princeton University
 DESCRIPTION:SCALE: minor\n\nCampus Recreation charity 5K benefiting Arm In 
  Arm.\n\nSOURCE: https://campusrec.princeton.edu/events/2026-tiger-trot-hun
  ger-5k-runwalk\n\n(Compiled 2026-08-10. Verify before acting.)
+CATEGORIES:Princeton\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:princeton-moveininformationfair-f76fbd261b@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART:20260821T130000Z
+DTEND:20260821T180000Z
+SUMMARY:[minor] Princeton - Move-In Information Fair
+LOCATION:Frist Campus Center\, 100 Level\, Princeton University
+DESCRIPTION:SCALE: minor\n\nInformation fair for arriving students and fami
+ lies on move-in day.\n\nSOURCE: https://www.princeton.edu/events\n\n(Compi
+ led 2026-08-10. Verify before acting.)
+CATEGORIES:Princeton\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:princeton-familieswelcome-77fd17e65f@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART:20260821T180000Z
+DTEND:20260821T184500Z
+SUMMARY:[minor] Princeton - Families Welcome
+LOCATION:Matthews Theatre\, McCarter Theater\, Princeton University
+DESCRIPTION:SCALE: minor\n\nWelcome session for families. Space is limited\
+ ; a livestream is offered.\n\nSOURCE: https://newstudent.princeton.edu/fam
+ ilies\n\n(Compiled 2026-08-10. Verify before acting.)
+CATEGORIES:Princeton\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:princeton-familieswelcomewithheads-7b96a44599@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART:20260821T193000Z
+DTEND:20260821T203000Z
+SUMMARY:[minor] Princeton - Families Welcome with Heads of College
+LOCATION:Residential colleges\, Princeton University
+DESCRIPTION:SCALE: minor\n\nCollege-level welcome sessions with Heads of Co
+ llege.\n\nSOURCE: https://newstudent.princeton.edu/families\n\n(Compiled 2
+ 026-08-10. Verify before acting.)
+CATEGORIES:Princeton\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:princeton-spiacentersprogramsfair-795ff67855@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART:20260909T203000Z
+DTEND:20260909T213000Z
+SUMMARY:[minor] Princeton - SPIA Centers & Programs Fair
+LOCATION:Robertson Hall\, 138 Shultz Dining Room\, Princeton University
+DESCRIPTION:SCALE: minor\n\nSchool of Public and International Affairs cent
+ ers and programs fair.\n\nSOURCE: https://www.princeton.edu/events\n\n(Com
+ piled 2026-08-10. Verify before acting.)
+CATEGORIES:Princeton\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:princeton-newjerseynight-1bf597c987@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART:20260910T210000Z
+DTEND:20260910T220000Z
+SUMMARY:[minor] Princeton - New Jersey Night
+LOCATION:Commons Library Curiosity Studio\, Princeton University
+DESCRIPTION:SCALE: minor\n\nNew Jersey-themed campus event.\n\nSOURCE: http
+ s://www.princeton.edu/events\n\n(Compiled 2026-08-10. Verify before acting
+ .)
+CATEGORIES:Princeton\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:princeton-studyabroadfair2026-1394052735@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART:20260911T163000Z
+DTEND:20260911T183000Z
+SUMMARY:[MAJOR] Princeton - Study Abroad Fair 2026
+LOCATION:Frist Campus Center\, Multipurpose Rooms A/B/C\, Princeton Univers
+ ity
+DESCRIPTION:SCALE: MAJOR\n\nAnnual study abroad fair. End time not publishe
+ d\; a two-hour block is shown.\n\nSOURCE: https://www.princeton.edu/events
+ \n\n(Compiled 2026-08-10. Verify before acting.)
+CATEGORIES:Princeton\,MAJOR
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:princeton-imalivementalhealthfair-cccac358d8@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART:20260925T120000Z
+DTEND:20260925T160000Z
+SUMMARY:[minor] Princeton - I'm Alive Mental Health Fair
+LOCATION:Frist South Lawn\, Princeton University
+DESCRIPTION:SCALE: minor\n\nMental health fair. End time not published.\n\n
+ SOURCE: https://www.princeton.edu/events\n\n(Compiled 2026-08-10. Verify b
+ efore acting.)
+CATEGORIES:Princeton\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:princeton-fallfacultystaffredcross-432bb0686c@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART:20261013T120000Z
+DTEND:20261013T180000Z
+SUMMARY:[minor] Princeton - Fall Faculty/Staff Red Cross Blood Drive
+LOCATION:Frist Campus Center\, Multipurpose Rooms B and C\, Princeton Unive
+ rsity
+DESCRIPTION:SCALE: minor\n\nFaculty and staff blood drive. End time not pub
+ lished.\n\nSOURCE: https://www.princeton.edu/events\n\n(Compiled 2026-08-1
+ 0. Verify before acting.)
+CATEGORIES:Princeton\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:princeton-celebrateprincetoninnova-0178e76279@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART:20261021T160000Z
+DTEND:20261021T210000Z
+SUMMARY:[MAJOR] Princeton - Celebrate Princeton Innovation 2026
+LOCATION:Frick Chemistry Laboratory\, A40 North / A70 South Atrium\, Prince
+ ton University
+DESCRIPTION:SCALE: MAJOR\n\nAnnual showcase of Princeton research and innov
+ ation. End time not published.\n\nOUTREACH NOTE: Research-commercialisatio
+ n audience in a chemistry building - one of the better subject-matter matc
+ hes at Princeton for a materials company.\n\nSOURCE: https://www.princeton
+ .edu/events\n\n(Compiled 2026-08-10. Verify before acting.)
+CATEGORIES:Princeton\,MAJOR
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:princeton-2026specialcollectionsfa-5631f262c0@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART:20261105T230000Z
+DTEND:20261106T010000Z
+SUMMARY:[minor] Princeton - 2026 Special Collections Fall Open House
+LOCATION:Firestone Library\, Special Collections C-Floor\, Princeton Univer
+ sity
+DESCRIPTION:SCALE: minor\n\nLibrary special collections open house. End tim
+ e not published.\n\nSOURCE: https://www.princeton.edu/events\n\n(Compiled 
+ 2026-08-10. Verify before acting.)
+CATEGORIES:Princeton\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:princeton-worldofmaterialsscienced-a7ee2cb764@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART:20261107T180000Z
+DTEND:20261107T210000Z
+SUMMARY:[MAJOR] Princeton - World of Materials Science Day
+LOCATION:Princeton Public Library\, Princeton NJ (OFF CAMPUS)
+DESCRIPTION:SCALE: MAJOR\n\nRun by PCCM\, the Princeton Center for Complex 
+ Materials. Free\, multilingual and open to the public\, in a table-top for
+ mat where researchers staff activity stations. End time not published.\n\n
+ OUTREACH NOTE: THE SINGLE BEST MATCH IN THE WHOLE PROJECT FOR NASCENT MATE
+ RIALS. Materials science is the explicit subject\, the format is exactly t
+ abling\, and because it is held OFF CAMPUS at the public library it sidest
+ eps Princeton's Rights\, Rules\, Responsibilities ban on outside organisat
+ ions soliciting on campus. Contact PCCM about a station.\n\nSOURCE: https:
+ //www.princeton.edu/events\n\n(Compiled 2026-08-10. Verify before acting.)
+CATEGORIES:Princeton\,MAJOR
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:princeton-2026princetondancefestiv-16ca0acefb@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART:20261121T010000Z
+DTEND:20261123T030000Z
+SUMMARY:[minor] Princeton - 2026 Princeton Dance Festival
+LOCATION:Berlind Theatre\, McCarter Theater\, Princeton University
+DESCRIPTION:SCALE: minor\n\nThree days of performances\, evenings at 8:00pm
+  with 2:00pm matinees.\n\nSOURCE: https://www.princeton.edu/events\n\n(Com
+ piled 2026-08-10. Verify before acting.)
+CATEGORIES:Princeton\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:princeton-holidaylecturewithprofes-ecc3245f25@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART:20261205T150000Z
+DTEND:20261205T190000Z
+SUMMARY:[MAJOR] Princeton - Holiday Lecture with Professor Howard Stone
+LOCATION:McDonnell Hall A02\, Princeton University
+DESCRIPTION:SCALE: MAJOR\n\nAnnual public holiday lecture\, given twice on 
+ the day at 10:00am and 1:00pm. This entry spans both sittings.\n\nSOURCE: 
+ https://www.princeton.edu/events\n\n(Compiled 2026-08-10. Verify before ac
+ ting.)
+CATEGORIES:Princeton\,MAJOR
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:princeton-seulsenscenefrenchtheate-0d015dc6f1@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART;VALUE=DATE:20260918
+DTEND;VALUE=DATE:20260927
+SUMMARY:[MAJOR] Princeton - Seuls en Scene French Theater Festival
+LOCATION:Lewis Arts Complex (multiple venues)\, Princeton University
+DESCRIPTION:SCALE: MAJOR\n\nAnnual French theatre festival with roughly ten
+  dated performances across the Lewis Arts Complex.\n\nSOURCE: https://www.
+ princeton.edu/events\n\n(Compiled 2026-08-10. Verify before acting.)
+CATEGORIES:Princeton\,MAJOR
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:princeton-summercarillonconcertser-a093522cb1@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART:20260906T170000Z
+DTEND:20260906T180000Z
+SUMMARY:[minor] Princeton - Summer Carillon Concert Series (September)
+LOCATION:Old Graduate College\, Princeton University
+DESCRIPTION:SCALE: minor\n\nOffice of Religious Life carillon concert serie
+ s\, running later into the term than the August entry already in this cale
+ ndar.\n\nSOURCE: https://religiouslife.princeton.edu/worship-events\n\n(Co
+ mpiled 2026-08-10. Verify before acting.)
+CATEGORIES:Princeton\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:princeton-jazzvespersseptember-605f12452c@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART:20260924T000000Z
+DTEND:20260924T010000Z
+SUMMARY:[minor] Princeton - Jazz Vespers (September)
+LOCATION:University Chapel\, Princeton University
+DESCRIPTION:SCALE: minor\n\nOffice of Religious Life departmental programmi
+ ng. Also runs Oct 28 and Nov 11.\n\nSOURCE: https://religiouslife.princeto
+ n.edu/worship-events\n\n(Compiled 2026-08-10. Verify before acting.)
+CATEGORIES:Princeton\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:princeton-jazzvespersoctober-aed0f88696@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART:20261029T000000Z
+DTEND:20261029T010000Z
+SUMMARY:[minor] Princeton - Jazz Vespers (October)
+LOCATION:University Chapel\, Princeton University
+DESCRIPTION:SCALE: minor\n\nOffice of Religious Life departmental programmi
+ ng.\n\nSOURCE: https://religiouslife.princeton.edu/worship-events\n\n(Comp
+ iled 2026-08-10. Verify before acting.)
+CATEGORIES:Princeton\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:princeton-jazzvespersnovember-bbbc683407@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART:20261112T010000Z
+DTEND:20261112T020000Z
+SUMMARY:[minor] Princeton - Jazz Vespers (November)
+LOCATION:University Chapel\, Princeton University
+DESCRIPTION:SCALE: minor\n\nOffice of Religious Life departmental programmi
+ ng.\n\nSOURCE: https://religiouslife.princeton.edu/worship-events\n\n(Comp
+ iled 2026-08-10. Verify before acting.)
+CATEGORIES:Princeton\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:princeton-thechristchurchcathedral-88d012b5d7@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART:20261001T233000Z
+DTEND:20261002T010000Z
+SUMMARY:[minor] Princeton - The Christ Church Cathedral Choir in Concert
+LOCATION:University Chapel\, Princeton University
+DESCRIPTION:SCALE: minor\n\nVisiting choir concert presented by the Office 
+ of Religious Life.\n\nSOURCE: https://religiouslife.princeton.edu/worship-
+ events\n\n(Compiled 2026-08-10. Verify before acting.)
+CATEGORIES:Princeton\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:princeton-soundjourneywithruthcunn-529b816e18@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART:20261007T213000Z
+DTEND:20261007T223000Z
+SUMMARY:[minor] Princeton - Sound Journey with Ruth Cunningham (October)
+LOCATION:University Chapel\, Princeton University
+DESCRIPTION:SCALE: minor\n\nOffice of Religious Life contemplative programm
+ ing. Also runs Nov 4.\n\nSOURCE: https://religiouslife.princeton.edu/worsh
+ ip-events\n\n(Compiled 2026-08-10. Verify before acting.)
+CATEGORIES:Princeton\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:princeton-soundjourneywithruthcunn-9fdfda4060@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART:20261104T223000Z
+DTEND:20261104T233000Z
+SUMMARY:[minor] Princeton - Sound Journey with Ruth Cunningham (November)
+LOCATION:University Chapel\, Princeton University
+DESCRIPTION:SCALE: minor\n\nOffice of Religious Life contemplative programm
+ ing.\n\nSOURCE: https://religiouslife.princeton.edu/worship-events\n\n(Com
+ piled 2026-08-10. Verify before acting.)
+CATEGORIES:Princeton\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:princeton-universitychapelaninside-032718b3e5@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART:20261025T161500Z
+DTEND:20261025T171500Z
+SUMMARY:[minor] Princeton - University Chapel: An Inside Look (October)
+LOCATION:University Chapel\, Princeton University
+DESCRIPTION:SCALE: minor\n\nOffice of Religious Life chapel tour and talk. 
+ Also runs Nov 15 and Dec 20.\n\nSOURCE: https://religiouslife.princeton.ed
+ u/worship-events\n\n(Compiled 2026-08-10. Verify before acting.)
+CATEGORIES:Princeton\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:princeton-universitychapelaninside-ff0ae55ff4@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART:20261115T171500Z
+DTEND:20261115T181500Z
+SUMMARY:[minor] Princeton - University Chapel: An Inside Look (November)
+LOCATION:University Chapel\, Princeton University
+DESCRIPTION:SCALE: minor\n\nOffice of Religious Life chapel tour and talk.\
+ n\nSOURCE: https://religiouslife.princeton.edu/worship-events\n\n(Compiled
+  2026-08-10. Verify before acting.)
+CATEGORIES:Princeton\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:princeton-universitychapelaninside-614be27fb0@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART:20261220T171500Z
+DTEND:20261220T181500Z
+SUMMARY:[minor] Princeton - University Chapel: An Inside Look (December)
+LOCATION:University Chapel\, Princeton University
+DESCRIPTION:SCALE: minor\n\nOffice of Religious Life chapel tour and talk.\
+ n\nSOURCE: https://religiouslife.princeton.edu/worship-events\n\n(Compiled
+  2026-08-10. Verify before acting.)
+CATEGORIES:Princeton\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:princeton-womensmeditationmonthlys-ba083812ce@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART:20260921T160000Z
+DTEND:20260921T170000Z
+SUMMARY:[minor] Princeton - Women's Meditation (monthly series)
+LOCATION:Dodge Hall 104\, Princeton University
+DESCRIPTION:SCALE: minor\n\nOffice of Religious Life monthly meditation. Al
+ so runs Oct 26\, Nov 16 and Dec 14.\n\nSOURCE: https://religiouslife.princ
+ eton.edu/worship-events\n\n(Compiled 2026-08-10. Verify before acting.)
+CATEGORIES:Princeton\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:princeton-gullahgeecheestoriesafil-150010bef7@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART:20260923T220000Z
+DTEND:20260924T000000Z
+SUMMARY:[minor] Princeton - Gullah Geechee Stories: A Film Screening
+LOCATION:Frist Theatre (301)\, Princeton University
+DESCRIPTION:SCALE: minor\n\nOffice of Religious Life film screening.\n\nSOU
+ RCE: https://religiouslife.princeton.edu/worship-events\n\n(Compiled 2026-
+ 08-10. Verify before acting.)
+CATEGORIES:Princeton\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:princeton-undergraduateadddropbegi-4b6d0f621f@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART;VALUE=DATE:20260902
+DTEND;VALUE=DATE:20260903
+SUMMARY:[minor] Princeton - Undergraduate Add/Drop Begins
+LOCATION:Princeton University
+DESCRIPTION:SCALE: minor\n\nUndergraduate add/drop opens at 6:30am.\n\nSOUR
+ CE: https://registrar.princeton.edu/academic-calendar-and-deadlines\n\n(Co
+ mpiled 2026-08-10. Verify before acting.)
+CATEGORIES:Princeton\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:princeton-fallrecessends-c539d10ed9@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART;VALUE=DATE:20261025
+DTEND;VALUE=DATE:20261026
+SUMMARY:[minor] Princeton - Fall Recess Ends
+LOCATION:Princeton University
+DESCRIPTION:SCALE: minor\n\nFinal day of fall recess. NOTE: the Center for 
+ Career Development's recruiting calendar gives 'Oct 19-23: Fall recess' - 
+ that is the weekday recruiting-blackout subset\, not a competing date.\n\n
+ SOURCE: https://registrar.princeton.edu/academic-calendar-and-deadlines\n\
+ n(Compiled 2026-08-10. Verify before acting.)
+CATEGORIES:Princeton\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:princeton-classesresumeafterfallre-6f4719d47c@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART;VALUE=DATE:20261026
+DTEND;VALUE=DATE:20261027
+SUMMARY:[minor] Princeton - Classes Resume after Fall Recess
+LOCATION:Princeton University
+DESCRIPTION:SCALE: minor\n\nInstruction resumes. Undergraduate P/D/F select
+ ion also opens at 6:30am and faculty midterm grades are due at 11:59pm.\n\
+ nSOURCE: https://registrar.princeton.edu/academic-calendar-and-deadlines\n
+ \n(Compiled 2026-08-10. Verify before acting.)
+CATEGORIES:Princeton\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:princeton-graduatestudentdeadlinef-c8bb5a23d2@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART;VALUE=DATE:20261113
+DTEND;VALUE=DATE:20261114
+SUMMARY:[minor] Princeton - Graduate Student Deadline for Fall Term Course 
+ Changes
+LOCATION:Princeton University
+DESCRIPTION:SCALE: minor\n\nGraduate course change deadline\, 11:59pm.\n\nS
+ OURCE: https://registrar.princeton.edu/academic-calendar-and-deadlines\n\n
+ (Compiled 2026-08-10. Verify before acting.)
+CATEGORIES:Princeton\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:princeton-thanksgivingrecessendscl-77a61a24e2@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261201
+SUMMARY:[minor] Princeton - Thanksgiving Recess Ends / Classes Resume
+LOCATION:Princeton University
+DESCRIPTION:SCALE: minor\n\nThanksgiving recess ends Nov 29\; classes resum
+ e Nov 30.\n\nSOURCE: https://registrar.princeton.edu/academic-calendar-and
+ -deadlines\n\n(Compiled 2026-08-10. Verify before acting.)
+CATEGORIES:Princeton\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:princeton-springtermcourseselectio-9b25485f0c@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261205
+SUMMARY:[minor] Princeton - Spring Term Course Selection by class year
+LOCATION:Princeton University
+DESCRIPTION:SCALE: minor\n\nSeniors Dec 1\, juniors Dec 2\, sophomores Dec 
+ 3\, first-years Dec 4\, each 7:30am-11:59pm. Graduate students begin Dec 8
+  at 7:30am\; the graduate grading-option change deadline is Dec 7.\n\nSOUR
+ CE: https://registrar.princeton.edu/academic-calendar-and-deadlines\n\n(Co
+ mpiled 2026-08-10. Verify before acting.)
+CATEGORIES:Princeton\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:princeton-readingperiodendsindepen-fe868073fb@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:[MAJOR] Princeton - Reading Period Ends / Independent Work Deadline
+ s
+LOCATION:Princeton University
+DESCRIPTION:SCALE: MAJOR\n\nReading period ends. Also the university deadli
+ ne for submitting junior independent work and the fall senior thesis.\n\nS
+ OURCE: https://registrar.princeton.edu/academic-calendar-and-deadlines\n\n
+ (Compiled 2026-08-10. Verify before acting.)
+CATEGORIES:Princeton\,MAJOR
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:princeton-missedprincetonhiretiger-f0050fd7f0@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART;VALUE=DATE:20260818
+DTEND;VALUE=DATE:20260819
+SUMMARY:[MAJOR] Princeton - [MISSED] Princeton HireTigers registration dead
+ line has passed
+LOCATION:Online - Handshake
+DESCRIPTION:SCALE: MAJOR\n\nSTATUS NOTE. The Center for Career Development 
+ recruiting calendar states verbatim: '8/18: Priority deadline for Fall emp
+ loyer event requests and 2026 Fall HireTigers Career Fair registration dea
+ dline.' That date passed on 2026-08-18\, thirteen days before this was dis
+ covered. HireTigers itself runs Fri Sep 11\, 11:00am-2:30pm at Dillon Gym 
+ and there is NO fee to register - tables are limited. Fall employer event 
+ requests were due the same day.\n\nOUTREACH NOTE: The fee question is sett
+ led - HireTigers is free - but the door closed on Aug 18. Princeton also s
+ tates outright that it offers no sponsorship: 'We don't offer sponsorship 
+ opportunities\, but there are multiple opportunities to partner for recrui
+ ting and career education events. Email recruit@princeton.edu.' The live r
+ emaining routes this term are the Science and Technology Job Fair (Oct 30\
+ , registration via Handshake\, no published cutoff) and Networking Coffee 
+ Chat Week (Nov 9-13\, register via Handshake\, no deadline published).\n\n
+ SOURCE: https://careerdevelopment.princeton.edu/internships-jobs/campus-re
+ cruiting/recruiting-calendar\n\n(Compiled 2026-08-10. Verify before acting
+ .)
+CATEGORIES:Princeton\,MAJOR
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:princeton-networkingcoffeechatweek-b2cff5d65b@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART;VALUE=DATE:20261109
+DTEND;VALUE=DATE:20261114
+SUMMARY:[MAJOR] Princeton - Networking Coffee Chat Week
+LOCATION:Princeton University
+DESCRIPTION:SCALE: MAJOR\n\nWeek of employer-student networking coffee chat
+ s. Employers register through Handshake.\n\nOUTREACH NOTE: THE LOWEST BARR
+ IER TO ENTRY AT PRINCETON THIS TERM - explicitly open\, registration via H
+ andshake\, no published deadline and no fee identified. The Center's own a
+ dvice to first-time employers is to 'start with career fairs and coffee ch
+ ats'.\n\nSOURCE: https://careerdevelopment.princeton.edu/internships-jobs/
+ campus-recruiting/recruiting-calendar\n\n(Compiled 2026-08-10. Verify befo
+ re acting.)
+CATEGORIES:Princeton\,MAJOR
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:princeton-coffeechatsday-a4ff4033c3@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART;VALUE=DATE:20261029
+DTEND;VALUE=DATE:20261030
+SUMMARY:[minor] Princeton - Coffee Chats Day
+LOCATION:Princeton University
+DESCRIPTION:SCALE: minor\n\nEmployer-student coffee chats\, the day before 
+ the Science and Technology Job Fair.\n\nSOURCE: https://careerdevelopment.
+ princeton.edu/internships-jobs/campus-recruiting/recruiting-calendar\n\n(C
+ ompiled 2026-08-10. Verify before acting.)
+CATEGORIES:Princeton\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:princeton-princetonrecruitingblack-ef4ff4787f@nascentmaterials.com
+DTSTAMP:20260831T144219Z
+DTSTART;VALUE=DATE:20261012
+DTEND;VALUE=DATE:20261017
+SUMMARY:[minor] Princeton - Princeton recruiting blackout windows
+LOCATION:Princeton University
+DESCRIPTION:SCALE: minor\n\nREFERENCE ENTRY. No campus or virtual recruitin
+ g activity is permitted during: Oct 12-16 midterms\, Oct 19-23 fall recess
+ \, Nov 24-28 Thanksgiving\, Dec 8-15 reading period\, Dec 16-22 finals. Fa
+ ll recruiting ends Dec 7 and resumes Jan 26\, 2027.\n\nOUTREACH NOTE: Plan
+  any Princeton approach around these. The usable fall windows are essentia
+ lly Sep 1 - Oct 9 and Oct 26 - Dec 7.\n\nSOURCE: https://careerdevelopment
+ .princeton.edu/internships-jobs/campus-recruiting/recruiting-calendar\n\n(
+ Compiled 2026-08-10. Verify before acting.)
 CATEGORIES:Princeton\,minor
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
