@@ -2,12 +2,12 @@
 
 ## The short version
 
-You don't do anything. A Cowork scheduled task runs every Sunday morning, re-checks the eight schools' sites, regenerates the `.ics` files, and pushes them here. GitHub Pages serves them; Google picks up the change within a day or so.
+You don't do anything. A Cowork scheduled task runs every Sunday morning, re-checks the three schools' sites (Rutgers–New Brunswick, Princeton, TCNJ — Spring 2027 scope, set 2026-12-17), regenerates the `.ics` files, and pushes them here. GitHub Pages serves them; Google picks up the change within a day or so.
 
 ## The chain
 
 1. **Sunday 08:01** — the scheduled task `nj-campus-calendars-weekly-refresh` fires.
-2. It re-researches the standing gaps, extends the data tables in `Project Resources/semester_events.py`, and regenerates all eight files with `Project Resources/gen_ics.py`.
+2. It re-researches the standing gaps, extends the data tables in `Project Resources/semester_events.py`, and regenerates all three files with `Project Resources/gen_ics.py`.
 3. It validates with `Project Resources/validate_ics.py`, then runs `push-calendars.sh`, which validates again and pushes if anything changed or is still pending.
 3a. It confirms `git rev-list --count origin/main..HEAD` is `0`. If it isn't, the task tells you — that check is never suppressed. The hourly launchd job below is the backstop if it still can't push.
 4. GitHub Pages redeploys within about a minute.
@@ -81,13 +81,8 @@ Live URLs:
 ```
 https://xkxk9991.github.io/Fall-2026-NJ-University-Calendars/
 https://xkxk9991.github.io/Fall-2026-NJ-University-Calendars/rutgers-new-brunswick.ics
-https://xkxk9991.github.io/Fall-2026-NJ-University-Calendars/rutgers-newark.ics
-https://xkxk9991.github.io/Fall-2026-NJ-University-Calendars/njit.ics
 https://xkxk9991.github.io/Fall-2026-NJ-University-Calendars/princeton.ics
 https://xkxk9991.github.io/Fall-2026-NJ-University-Calendars/tcnj.ics
-https://xkxk9991.github.io/Fall-2026-NJ-University-Calendars/rider.ics
-https://xkxk9991.github.io/Fall-2026-NJ-University-Calendars/essex-county-college.ics
-https://xkxk9991.github.io/Fall-2026-NJ-University-Calendars/middlesex-college.ics
 ```
 
 ## If a push fails

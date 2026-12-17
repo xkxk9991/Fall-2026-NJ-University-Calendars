@@ -1,76 +1,51 @@
-# NJ Campus Calendars — Fall 2026
+# NJ Campus Calendars — Spring 2027
 
-Eight subscribable calendars covering the full Fall 2026 semester at New Jersey colleges and universities. Compiled from official university sources only.
+Three subscribable calendars covering the Spring 2027 semester (January 1 – May 31, 2027) at New Jersey universities. Compiled from official university sources only.
+
+These feeds **replaced the Fall 2026 calendars at the same URLs** on 2026-12-17. If you were already subscribed to one of these three, you don't need to do anything. The Rutgers–Newark, NJIT, Essex County College, Rider and Middlesex College feeds were retired on the same date.
 
 | School | File | Events |
 |---|---|---|
-| Rutgers–New Brunswick | `rutgers-new-brunswick.ics` | 152 |
-| Rutgers–Newark | `rutgers-newark.ics` | 103 |
-| NJIT | `njit.ics` | 135 |
-| Princeton | `princeton.ics` | 89 |
-| TCNJ | `tcnj.ics` | 128 |
-| Rider | `rider.ics` | 91 |
-| Essex County College | `essex-county-college.ics` | 40 |
-| Middlesex College | `middlesex-college.ics` | 58 |
+| Rutgers–New Brunswick | `rutgers-new-brunswick.ics` | 50 |
+| Princeton | `princeton.ics` | 67 |
+| TCNJ | `tcnj.ics` | 47 |
 
-**796 events total** across eight schools, including 6 recurring series.
+**164 events total**, including 6 recurring weekly series at Princeton.
 
 ## What's in them
 
 Three categories per school:
 
-- **Campus life** — fairs, festivals, homecoming, family weekends, guest lectures, home football, departmental programming
-- **Academic dates** — add/drop, withdrawal deadlines, breaks, reading days, finals
-- **Outreach access** — career fairs with fees and deadlines, tabling policies, sponsorship routes
+- **Campus life**: spring welcome events, research showcases, departmental programming (materials science especially), large lectures and concerts
+- **Academic dates**: first day of classes, add/drop, withdrawal, spring break, reading days, finals, commencement and convocations
+- **Outreach access**: spring career fairs with fees and deadlines, tabling policies, sponsorship routes
 
-University-run events only. Events hosted by student religious organisations, chaplaincies, campus ministries or outside churches are deliberately excluded. Programming run by a university department stays in — including Offices of Religious Life, which is why Princeton's ORL concert series and open gatherings appear.
+University-run events only. Events hosted by student religious organisations, independent chaplaincies, campus ministries or outside churches are deliberately excluded. Programming run by a university department stays in, including Offices of Religious Life. That's why Princeton's ORL services and Jazz Vespers appear.
 
 Every event title is prefixed `[MAJOR]` or `[minor]` by scale, then the school abbreviation. Each description holds the scale, a summary, an outreach note where relevant, and the source URL.
 
-Times are stored in UTC and display correctly as US Eastern. The generator is DST-aware — events before Nov 1 use EDT, events after use EST.
+Times are stored in UTC and display correctly as US Eastern. The generator is DST-aware: events before March 14, 2027 use EST, and events from then on use EDT. Weekly series are split at that date so they don't drift by an hour.
 
-## Setup
+## Subscribe in Google Calendar
 
-### 1. Enable GitHub Pages
-
-Settings → Pages → Source: **Deploy from a branch** → Branch: `main`, folder `/ (root)` → Save.
-
-Your files will be live at `https://USERNAME.github.io/REPO/rutgers-new-brunswick.ics` within a minute or two.
-
-### 2. Subscribe in Google Calendar
-
-Open `index.html` in a browser for one-click subscribe links, or do it manually:
-
-Google Calendar → **Other calendars** → **+** → **From URL** → paste the `.ics` URL → **Add calendar**.
-
-Repeat for each school you want. Each becomes its own calendar with its own colour, and you can toggle them independently.
-
-### 3. Rename them
-
-Google names subscribed calendars after the URL. Click the three dots next to each → Settings → rename to something readable.
+Open `index.html` for one-click subscribe links, or: Google Calendar → **Other calendars** → **+** → **From URL** → paste the `.ics` URL → **Add calendar**. Then rename it (three dots → Settings), because Google names subscribed calendars after the URL.
 
 ## Things to know
 
-**Google polls external feeds slowly** — typically once every 24 hours, sometimes less often. Updates pushed here on Sunday morning may not appear in your calendar until Monday or Tuesday. This is a Google limitation with no workaround. Apple Calendar lets you set a refresh interval; Google doesn't.
+**Google polls external feeds slowly**: typically once every 24 hours, sometimes less. Updates pushed on Sunday morning may not appear until Monday or Tuesday.
 
-**Subscribed calendars are read-only.** You can't edit an event or add your own notes to one. If you need to annotate something, copy it to your own calendar first.
+**Subscribed calendars are read-only.** Copy an event to your own calendar to annotate it.
 
-**Coverage is uneven, by necessity.** Essex County College is the outlier — as of 2026-08-24 it still had nothing published past Aug 26, with classes starting Sep 2, so its calendar is academic dates and outreach access only. Rider published its full day-by-day welcome week on 2026-08-24 and is now well covered, though its named traditions (Cranberry Fest, Broncapalooza, Involvement Fair, Alumni & Family Day) and its fall career fair dates are all still unpublished. Involvement/activities fair dates remain unannounced at NJIT, Princeton, TCNJ and Middlesex. Where a schedule doesn't exist, there's no event here rather than a guess. Several entries are `[ACTION]` reminders to chase a school directly.
+**Spring coverage is thin in December, by necessity.** Spring involvement fairs at all three schools, Princeton's HireTigers employer deadline and fee, Rutgers Day hours, and TCNJ's COSA schedule were all unpublished as of 2026-12-17. Where a schedule doesn't exist, there's no event rather than a guess.
 
-**These update themselves.** A scheduled task re-checks all eight schools every Sunday morning and republishes here if anything changed. See [PUBLISHING.md](PUBLISHING.md). Subscribe once and you're done.
+**These update themselves.** A scheduled task re-checks all three schools every Sunday morning and republishes here if anything changed. See [PUBLISHING.md](PUBLISHING.md).
 
 ## Regenerating
 
-```
-python3 gen_ics.py
-```
-
-Event data lives in two files: `gen_ics.py` holds welcome week, `semester_events.py` holds everything else. Extend the data tables; don't hand-edit the `.ics` files.
-
-UIDs are content-hashed from school + title + start date, so they stay stable across regenerations. Reordering the event lists won't cause subscribers to see duplicates.
+Event data lives in `Project Resources/semester_events.py`; `gen_ics.py` builds the files. Extend the data tables; don't hand-edit the `.ics` files. UIDs are content-hashed from school + title + start date, so they stay stable across regenerations.
 
 ## Sources
 
-Every event links to its source in the description field. Primary sources are the eight registrars' academic calendars, university event feeds (Localist at Rutgers–Newark, iCal feeds at Princeton), and career services pages.
+Every event links to its source in the description field. Primary sources: the Rutgers registrar and department event calendars, the Princeton Registrar and Office of Religious Life iCal feeds, TCNJ's Trumba academic and campus feeds, and each school's career services pages.
 
-Compiled 2026-08-10. Last refreshed 2026-08-24.
+Converted to Spring 2027 on 2026-12-17.

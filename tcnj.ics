@@ -1,1980 +1,725 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//Nascent Materials//NJ Fall 2026 Welcome Week//EN
+PRODID:-//Nascent Materials//NJ Spring 2027 Campus Calendars//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:TCNJ - Fall 2026
+X-WR-CALNAME:TCNJ - Spring 2027
 X-WR-TIMEZONE:America/New_York
-X-WR-CALDESC:Full Fall 2026 semester: welcome week\, campus life\, academic
-  dates\, and outreach access. University-run events only. Titles prefixed 
- [MAJOR] or [minor] by scale. Compiled from official sources only - see eac
- h event description for its source URL and any unconfirmed details. Refres
- hed weekly.
+X-WR-CALDESC:Spring 2027 semester (Jan 1 - May 31): campus life\, academic 
+ dates\, and outreach access. University-run events only. Titles prefixed [
+ MAJOR] or [minor] by scale. Compiled from official sources only - see each
+  event description for its source URL and any unconfirmed details. Refresh
+ ed weekly.
 BEGIN:VEVENT
-UID:tcnj-dropgoearlybelongingsdro-d2cb925e8b@nascentmaterials.com
-DTSTAMP:20260831T144219Z
-DTSTART;VALUE=DATE:20260814
-DTEND;VALUE=DATE:20260820
-SUMMARY:[minor] TCNJ - Drop & Go (early belongings drop-off)
-LOCATION:Residence halls\, TCNJ
-DESCRIPTION:SCALE: minor\n\nEarly belongings drop-off window ahead of Welco
- me Week.\n\nSOURCE: https://housing.tcnj.edu/fall-move-in/\n\n(Compiled 20
- 26-08-10. Verify before acting.)
-CATEGORIES:TCNJ\,minor
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tcnj-newstudentmoveinfreshmen-cbbadf8d99@nascentmaterials.com
-DTSTAMP:20260831T144219Z
-DTSTART:20260820T123000Z
-DTEND:20260820T173000Z
-SUMMARY:[MAJOR] TCNJ - New Student Move-In (freshmen / transfer / internati
- onal)
-LOCATION:Various residence halls\, TCNJ
-DESCRIPTION:SCALE: MAJOR\n\nNew student move-in with assigned timeslots 8:3
- 0am-1:30pm\; general move-in from 9:00am ongoing.\n\nOUTREACH NOTE: Peak f
- amily traffic day.\n\nSOURCE: https://housing.tcnj.edu/fall-move-in/\n\n(C
- ompiled 2026-08-10. Verify before acting.)
+UID:tcnj-deadlinespringcareerinte-fa46a56818@nascentmaterials.com
+DTSTAMP:20261217T152127Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:[MAJOR] TCNJ - [DEADLINE] Spring Career & Internship Fair - regular
+  employer registration closes ($400 for-profit / $250 nonprofit-government
+ )
+LOCATION:Online via Handshake
+DESCRIPTION:SCALE: MAJOR\n\nLast day of the regular registration window (De
+ c 2 - Feb 4): $400 for-profit\, $250 non-profit/government. Early tier ($3
+ 50/$200\, Oct 29 - Dec 1) has already closed. Tables are first come\, firs
+ t served\, limited to organizations with active degree-relevant full-time 
+ and internship postings.\n\nOUTREACH NOTE: Register in Handshake. Contact 
+ Joseph Pietromonico (Career Center employer relations) via the form on car
+ eer.tcnj.edu/employers/. A posted job or internship in Handshake is a prer
+ equisite.\n\nSOURCE: https://career.tcnj.edu/career-and-internship-fair/\n
+ \n(Compiled 2026-12-17. Verify before acting.)
 CATEGORIES:TCNJ\,MAJOR
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tcnj-welcomeweekkickoffmeetin-a575023684@nascentmaterials.com
-DTSTAMP:20260831T144219Z
-DTSTART:20260820T180000Z
-DTEND:20260820T184500Z
-SUMMARY:[MAJOR] TCNJ - Welcome Week Kick-Off Meeting (All Students)
-LOCATION:Various residence halls\, or Brower Student Center for Campus Town
-  / commuter / transfer students
-DESCRIPTION:SCALE: MAJOR\n\nMeet Transition Leaders and review the Welcome 
- Week schedule.\n\nSOURCE: https://studenttransitions.tcnj.edu/wp-content/u
- ploads/sites/98/2026/08/2026-Welcome-Week-Schedule-What-to-Expect.pdf\n\n(
- Compiled 2026-08-10. Verify before acting.)
+UID:tcnj-deadlinespringcareerinte-2e28506ebc@nascentmaterials.com
+DTSTAMP:20261217T152127Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:[minor] TCNJ - [DEADLINE] Spring Career & Internship Fair - registr
+ ations become non-refundable
+LOCATION:Online via Handshake
+DESCRIPTION:SCALE: minor\n\nCareer Center states all registrations are non-
+ refundable after February 5th\, 2027.\n\nOUTREACH NOTE: Commit before this
+  date only if attendance is certain.\n\nSOURCE: https://career.tcnj.edu/ca
+ reer-and-internship-fair/\n\n(Compiled 2026-12-17. Verify before acting.)
+CATEGORIES:TCNJ\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tcnj-deadlinespringcareerinte-5a107d75e5@nascentmaterials.com
+DTSTAMP:20261217T152127Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:[MAJOR] TCNJ - [DEADLINE] Spring Career & Internship Fair - late em
+ ployer registration closes ($500 for-profit / $350 nonprofit-government\, 
+ if available)
+LOCATION:Online via Handshake
+DESCRIPTION:SCALE: MAJOR\n\nLate window Feb 5 - Feb 12: $500 for-profit\, $
+ 350 non-profit/government\, only if tables remain.\n\nOUTREACH NOTE: Late 
+ tier is conditional on availability\; do not rely on it.\n\nSOURCE: https:
+ //career.tcnj.edu/career-and-internship-fair/\n\n(Compiled 2026-12-17. Ver
+ ify before acting.)
 CATEGORIES:TCNJ\,MAJOR
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tcnj-commuterpizzadinner-96e7802463@nascentmaterials.com
-DTSTAMP:20260831T144219Z
-DTSTART:20260820T200000Z
-DTEND:20260820T220000Z
-SUMMARY:[minor] TCNJ - Commuter Pizza Dinner
-LOCATION:Sundial Lawn
-DESCRIPTION:SCALE: minor\n\nPizza dinner for commuting students only. (Sour
- ce: Welcome Week webpage\, not the schedule PDF.)\n\nOUTREACH NOTE: Small\
- , self-selecting commuter audience.\n\nSOURCE: https://studenttransitions.
- tcnj.edu/welcome-week/\n\n(Compiled 2026-08-10. Verify before acting.)
-CATEGORIES:TCNJ\,minor
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tcnj-dinnerdayone-88e04b8929@nascentmaterials.com
-DTSTAMP:20260831T144219Z
-DTSTART:20260820T200000Z
-DTEND:20260820T230000Z
-SUMMARY:[minor] TCNJ - Dinner (Day One)
-LOCATION:Eickhoff Hall Atrium
-DESCRIPTION:SCALE: minor\n\nFirst meals on campus\; TCNJ ID required.\n\nSO
- URCE: https://studenttransitions.tcnj.edu/wp-content/uploads/sites/98/2026
- /08/2026-Welcome-Week-Schedule-What-to-Expect.pdf\n\n(Compiled 2026-08-10.
-  Verify before acting.)
-CATEGORIES:TCNJ\,minor
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tcnj-mandatorycommunityfloorm-b4225e1c55@nascentmaterials.com
-DTSTAMP:20260831T144219Z
-DTSTART:20260820T210000Z
-DTEND:20260820T230000Z
-SUMMARY:[minor] TCNJ - MANDATORY Community Floor Meetings (Day One)
-LOCATION:Various residence halls
-DESCRIPTION:SCALE: minor\n\nMeet your Community Advisor and floor community
- \; specific times vary by CA.\n\nSOURCE: https://studenttransitions.tcnj.e
- du/wp-content/uploads/sites/98/2026/08/2026-Welcome-Week-Schedule-What-to-
- Expect.pdf\n\n(Compiled 2026-08-10. Verify before acting.)
-CATEGORIES:TCNJ\,minor
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tcnj-breakfastdaytwo-53a1b599f7@nascentmaterials.com
-DTSTAMP:20260831T144219Z
-DTSTART:20260821T110000Z
-DTEND:20260821T130000Z
-SUMMARY:[minor] TCNJ - Breakfast (Day Two)
-LOCATION:Eickhoff Hall Atrium
-DESCRIPTION:SCALE: minor\n\nBreakfast service.\n\nSOURCE: https://studenttr
- ansitions.tcnj.edu/wp-content/uploads/sites/98/2026/08/2026-Welcome-Week-S
- chedule-What-to-Expect.pdf\n\n(Compiled 2026-08-10. Verify before acting.)
-CATEGORIES:TCNJ\,minor
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tcnj-mandatorysessiononebrave-39cfaa5325@nascentmaterials.com
-DTSTAMP:20260831T144219Z
-DTSTART:20260821T133000Z
-DTEND:20260821T191500Z
-SUMMARY:[MAJOR] TCNJ - MANDATORY Session One - 'Brave Enough to Belong'
-LOCATION:Brower Student Center\, Room 100
-DESCRIPTION:SCALE: MAJOR\n\nInteractive session on identity\, storytelling 
- and building inclusive community. Students are assigned ONE slot: 9:30-10:
- 45am\, 11:00am-12:15pm\, 12:30-1:45pm or 2:00-3:15pm - this entry spans th
- e full window. TITLE CONFLICT\, still unresolved as of 2026-08-16: the 'Wh
- at to Expect' PDF calls it 'Brave Enough to Belong\; Conversations that Cr
- eate Community'\; welcomeweek.tcnj.edu and Student Transitions call it 'Bu
- ilding Community Through Restorative Practices: Creating a Culture of Shar
- ed Responsibility' with Mrs. Maryann Diaz. The webpage was modified 2026-0
- 8-14 against the PDF's ~2026-08-06\, so the Restorative Practices title is
-  the likelier current one. The entry keeps the PDF title so subscribers do
-  not receive a duplicate\; the date\, time and room are identical either w
- ay.\n\nSOURCE: https://studenttransitions.tcnj.edu/wp-content/uploads/site
- s/98/2026/08/2026-Welcome-Week-Schedule-What-to-Expect.pdf\n\n(Compiled 20
- 26-08-10. Verify before acting.)
+UID:tcnj-spring2027careerinternsh-c15ad24f8c@nascentmaterials.com
+DTSTAMP:20261217T152127Z
+DTSTART:20270224T170000Z
+DTEND:20270224T200000Z
+SUMMARY:[MAJOR] TCNJ - Spring 2027 Career & Internship Fair
+LOCATION:Brower Student Center
+DESCRIPTION:SCALE: MAJOR\n\nCareer Center's spring employer fair for TCNJ s
+ tudents. Student registration encouraged via Handshake\, not required.\n\n
+ OUTREACH NOTE: THE paid outreach route at TCNJ: employer table via Handsha
+ ke (see deadline entries). Listed three times in the Trumba campus feed (C
+ areer Center x2\, School of Business x1) with identical times.\n\nSOURCE: 
+ https://career.tcnj.edu/career-and-internship-fair/\n\n(Compiled 2026-12-1
+ 7. Verify before acting.)
 CATEGORIES:TCNJ\,MAJOR
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tcnj-lunchdaytwo-f937cbdcb0@nascentmaterials.com
-DTSTAMP:20260831T144219Z
-DTSTART:20260821T150000Z
-DTEND:20260821T170000Z
-SUMMARY:[minor] TCNJ - Lunch (Day Two)
-LOCATION:Eickhoff Hall Atrium
-DESCRIPTION:SCALE: minor\n\nLunch service.\n\nSOURCE: https://studenttransi
- tions.tcnj.edu/wp-content/uploads/sites/98/2026/08/2026-Welcome-Week-Sched
- ule-What-to-Expect.pdf\n\n(Compiled 2026-08-10. Verify before acting.)
+UID:tcnj-prepareforthecareerfair-d530d239ea@nascentmaterials.com
+DTSTAMP:20261217T152127Z
+DTSTART:20270217T180000Z
+DTEND:20270217T200000Z
+SUMMARY:[minor] TCNJ - Prepare for the Career Fair
+LOCATION:Education Building 212
+DESCRIPTION:SCALE: minor\n\nCareer Center drop-in: quick resume review\, el
+ evator-pitch practice\, questions about the fair. Registration encouraged\
+ , not required.\n\nOUTREACH NOTE: Student-facing prep session\; not open t
+ o employers.\n\nSOURCE: https://career.tcnj.edu/career-and-internship-fair
+ /\n\n(Compiled 2026-12-17. Verify before acting.)
 CATEGORIES:TCNJ\,minor
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tcnj-mandatorysessiontwocanik-4b5ef2eda6@nascentmaterials.com
-DTSTAMP:20260831T144219Z
-DTSTART:20260821T163000Z
-DTEND:20260821T204000Z
-SUMMARY:[MAJOR] TCNJ - MANDATORY Session Two - 'Can I Kiss You?'
-LOCATION:Kendall Hall Main Stage
-DESCRIPTION:SCALE: MAJOR\n\nNational speaker Mike Domitrz on consent\, resp
- ect and bystander intervention\, hosted by the Office of Anti-Violence Ini
- tiatives. Assigned slots: 12:30-1:30pm\, 2:00-3:00pm or 3:30-4:40pm - this
-  entry spans the full window.\n\nSOURCE: https://studenttransitions.tcnj.e
- du/wp-content/uploads/sites/98/2026/08/2026-Welcome-Week-Schedule-What-to-
- Expect.pdf\n\n(Compiled 2026-08-10. Verify before acting.)
+UID:tcnj-winter5week3weeksessions-4485231090@nascentmaterials.com
+DTSTAMP:20261217T152127Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:[minor] TCNJ - Winter 5-Week & 3-Week Sessions Classes End
+LOCATION:TCNJ
+DESCRIPTION:SCALE: minor\n\nWinter session classes end.\n\nSOURCE: https://
+ www.trumba.com/calendars/tcnj2026-27.ics\n\n(Compiled 2026-12-17. Verify b
+ efore acting.)
+CATEGORIES:TCNJ\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tcnj-martinlutherkingjrbirthd-6b0575aa6c@nascentmaterials.com
+DTSTAMP:20261217T152127Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:[minor] TCNJ - Martin Luther King\, Jr. birthday (no classes)
+LOCATION:TCNJ
+DESCRIPTION:SCALE: minor\n\nNo classes.\n\nSOURCE: https://www.trumba.com/c
+ alendars/tcnj2026-27.ics\n\n(Compiled 2026-12-17. Verify before acting.)
+CATEGORIES:TCNJ\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tcnj-firstdayofclassspringter-083698b1f0@nascentmaterials.com
+DTSTAMP:20261217T152127Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:[MAJOR] TCNJ - First day of class Spring Term
+LOCATION:TCNJ
+DESCRIPTION:SCALE: MAJOR\n\nSpring 2027 classes begin (Monday).\n\nOUTREACH
+  NOTE: Students return\; first week is a good window for awareness\, but i
+ nvolvement-fair tabling is RSO-only.\n\nSOURCE: https://www.trumba.com/cal
+ endars/tcnj2026-27.ics\n\n(Compiled 2026-12-17. Verify before acting.)
 CATEGORIES:TCNJ\,MAJOR
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tcnj-dinnerdaytwo-aa471ec398@nascentmaterials.com
-DTSTAMP:20260831T144219Z
-DTSTART:20260821T200000Z
-DTEND:20260821T230000Z
-SUMMARY:[minor] TCNJ - Dinner (Day Two)
-LOCATION:Eickhoff Hall Atrium
-DESCRIPTION:SCALE: minor\n\nDinner service.\n\nSOURCE: https://studenttrans
- itions.tcnj.edu/wp-content/uploads/sites/98/2026/08/2026-Welcome-Week-Sche
- dule-What-to-Expect.pdf\n\n(Compiled 2026-08-10. Verify before acting.)
+UID:tcnj-springterm-c734f856d1@nascentmaterials.com
+DTSTAMP:20261217T152127Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270522
+SUMMARY:[minor] TCNJ - Spring Term
+LOCATION:TCNJ
+DESCRIPTION:SCALE: minor\n\nSpring term span per registrar feed (feed runs 
+ Jan 25 through May 21 inclusive).\n\nSOURCE: https://www.trumba.com/calend
+ ars/tcnj2026-27.ics\n\n(Compiled 2026-12-17. Verify before acting.)
 CATEGORIES:TCNJ\,minor
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tcnj-mandatorycommunityfloorm-0da21df7e6@nascentmaterials.com
-DTSTAMP:20260831T144219Z
-DTSTART:20260821T210000Z
-DTEND:20260821T230000Z
-SUMMARY:[minor] TCNJ - MANDATORY Community Floor Meetings (Day Two)
-LOCATION:Various residence halls
-DESCRIPTION:SCALE: minor\n\nFloor community meetings.\n\nSOURCE: https://st
- udenttransitions.tcnj.edu/wp-content/uploads/sites/98/2026/08/2026-Welcome
- -Week-Schedule-What-to-Expect.pdf\n\n(Compiled 2026-08-10. Verify before a
- cting.)
+UID:tcnj-adddropweekbegins-2d89142423@nascentmaterials.com
+DTSTAMP:20261217T152127Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270203
+SUMMARY:[minor] TCNJ - Add/Drop Week begins
+LOCATION:TCNJ
+DESCRIPTION:SCALE: minor\n\nAdd/drop period\; feed entry spans Jan 25 - Feb
+  2 inclusive despite the title saying it begins.\n\nSOURCE: https://www.tr
+ umba.com/calendars/tcnj2026-27.ics\n\n(Compiled 2026-12-17. Verify before 
+ acting.)
 CATEGORIES:TCNJ\,minor
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tcnj-playfairpremeeting-88f8686d3b@nascentmaterials.com
-DTSTAMP:20260831T144219Z
-DTSTART:20260821T230000Z
-DTEND:20260821T233000Z
-SUMMARY:[minor] TCNJ - PlayFair Pre-Meeting
-LOCATION:Various locations (commuter/transfer: Brower Student Center Room 1
- 00E)
-DESCRIPTION:SCALE: minor\n\nPre-meeting ahead of PlayFair.\n\nSOURCE: https
- ://studenttransitions.tcnj.edu/wp-content/uploads/sites/98/2026/08/2026-We
- lcome-Week-Schedule-What-to-Expect.pdf\n\n(Compiled 2026-08-10. Verify bef
- ore acting.)
+UID:tcnj-lastdaytowithdrawfromthe-83a1a4b109@nascentmaterials.com
+DTSTAMP:20261217T152127Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:[minor] TCNJ - Last day to withdraw from the College with 100% refu
+ nd
+LOCATION:TCNJ
+DESCRIPTION:SCALE: minor\n\nRefund deadline.\n\nSOURCE: https://www.trumba.
+ com/calendars/tcnj2026-27.ics\n\n(Compiled 2026-12-17. Verify before actin
+ g.)
 CATEGORIES:TCNJ\,minor
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tcnj-playfair-684bec813e@nascentmaterials.com
-DTSTAMP:20260831T144219Z
-DTSTART:20260822T000000Z
-DTEND:20260822T020000Z
-SUMMARY:[MAJOR] TCNJ - PlayFair
-LOCATION:Lions Stadium
-DESCRIPTION:SCALE: MAJOR\n\nHigh-energy interactive TCNJ tradition\; hundre
- ds of students in one place.\n\nSOURCE: https://studenttransitions.tcnj.ed
- u/wp-content/uploads/sites/98/2026/08/2026-Welcome-Week-Schedule-What-to-E
- xpect.pdf\n\n(Compiled 2026-08-10. Verify before acting.)
-CATEGORIES:TCNJ\,MAJOR
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tcnj-breakfastdaythree-b8a6c45c7e@nascentmaterials.com
-DTSTAMP:20260831T144219Z
-DTSTART:20260822T110000Z
-DTEND:20260822T130000Z
-SUMMARY:[minor] TCNJ - Breakfast (Day Three)
-LOCATION:Eickhoff Hall Atrium
-DESCRIPTION:SCALE: minor\n\nBreakfast service.\n\nSOURCE: https://studenttr
- ansitions.tcnj.edu/wp-content/uploads/sites/98/2026/08/2026-Welcome-Week-S
- chedule-What-to-Expect.pdf\n\n(Compiled 2026-08-10. Verify before acting.)
+UID:tcnj-excellenceinteachingandl-f3560c11e8@nascentmaterials.com
+DTSTAMP:20261217T152127Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+SUMMARY:[minor] TCNJ - Excellence in Teaching and Learning Summit (no class
+ es during the Day Scheduling Grid)
+LOCATION:TCNJ
+DESCRIPTION:SCALE: minor\n\nFaculty summit\; no classes before 5:00 pm (per
+  campus-feed entry).\n\nSOURCE: https://www.trumba.com/calendars/tcnj2026-
+ 27.ics\n\n(Compiled 2026-12-17. Verify before acting.)
 CATEGORIES:TCNJ\,minor
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tcnj-roscoechellanewstudentpi-ee94a7602f@nascentmaterials.com
-DTSTAMP:20260831T144219Z
-DTSTART:20260822T200000Z
-DTEND:20260822T230000Z
-SUMMARY:[MAJOR] TCNJ - Roscoe-Chella: New Student Picnic
-LOCATION:Trenton Hall Lawn
-DESCRIPTION:SCALE: MAJOR\n\nTCNJ's signature Welcome Week festival: live st
- udent DJs\, lawn games\, inflatables\, interactive experiences. Dinner pro
- vided here.\n\nOUTREACH NOTE: Outdoor festival format with interactive sta
- tions - the most plausible non-fair activation opportunity of TCNJ Welcome
-  Week.\n\nSOURCE: https://studenttransitions.tcnj.edu/wp-content/uploads/s
- ites/98/2026/08/2026-Welcome-Week-Schedule-What-to-Expect.pdf\n\n(Compiled
-  2026-08-10. Verify before acting.)
-CATEGORIES:TCNJ\,MAJOR
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tcnj-mandatorycommunityfloorm-e859058ce5@nascentmaterials.com
-DTSTAMP:20260831T144219Z
-DTSTART:20260822T210000Z
-DTEND:20260822T230000Z
-SUMMARY:[minor] TCNJ - MANDATORY Community Floor Meetings (Day Three)
-LOCATION:Various residence halls
-DESCRIPTION:SCALE: minor\n\nFloor community meetings.\n\nSOURCE: https://st
- udenttransitions.tcnj.edu/wp-content/uploads/sites/98/2026/08/2026-Welcome
- -Week-Schedule-What-to-Expect.pdf\n\n(Compiled 2026-08-10. Verify before a
- cting.)
+UID:tcnj-lastdaytoapplyformayaugu-eab5bfdd16@nascentmaterials.com
+DTSTAMP:20261217T152127Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+SUMMARY:[minor] TCNJ - Last day to apply for May\, August and December 2027
+  graduations without a $35 late fee
+LOCATION:TCNJ
+DESCRIPTION:SCALE: minor\n\nStudent graduation-application deadline.\n\nSOU
+ RCE: https://www.trumba.com/calendars/tcnj2026-27.ics\n\n(Compiled 2026-12
+ -17. Verify before acting.)
 CATEGORIES:TCNJ\,minor
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tcnj-brunchdayfour-dd0d1c405b@nascentmaterials.com
-DTSTAMP:20260831T144219Z
-DTSTART:20260823T140000Z
-DTEND:20260823T160000Z
-SUMMARY:[minor] TCNJ - Brunch (Day Four)
-LOCATION:Eickhoff Hall Atrium
-DESCRIPTION:SCALE: minor\n\nBrunch service\; meal plans begin.\n\nSOURCE: h
- ttps://studenttransitions.tcnj.edu/wp-content/uploads/sites/98/2026/08/202
- 6-Welcome-Week-Schedule-What-to-Expect.pdf\n\n(Compiled 2026-08-10. Verify
+UID:tcnj-spring1stquarterends-adcd6982b3@nascentmaterials.com
+DTSTAMP:20261217T152127Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270313
+SUMMARY:[minor] TCNJ - Spring 1st Quarter ends
+LOCATION:TCNJ
+DESCRIPTION:SCALE: minor\n\nEnd of first-quarter courses.\n\nSOURCE: https:
+ //www.trumba.com/calendars/tcnj2026-27.ics\n\n(Compiled 2026-12-17. Verify
   before acting.)
 CATEGORIES:TCNJ\,minor
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tcnj-mandatorysessionthreeabe-6798868257@nascentmaterials.com
-DTSTAMP:20260831T144219Z
-DTSTART:20260823T143000Z
-DTEND:20260823T184000Z
-SUMMARY:[MAJOR] TCNJ - MANDATORY Session Three - 'A Better High'
-LOCATION:Kendall Hall Main Stage
-DESCRIPTION:SCALE: MAJOR\n\nSpeaker Dr. Matt Bellace. Assigned slots: 10:30
- -11:30am\, 12:00-1:00pm or 1:30-2:40pm - this entry spans the full window.
- \n\nSOURCE: https://studenttransitions.tcnj.edu/wp-content/uploads/sites/9
- 8/2026/08/2026-Welcome-Week-Schedule-What-to-Expect.pdf\n\n(Compiled 2026-
- 08-10. Verify before acting.)
+UID:tcnj-springbreak-9e9f2c3c1b@nascentmaterials.com
+DTSTAMP:20261217T152127Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270320
+SUMMARY:[MAJOR] TCNJ - Spring break
+LOCATION:TCNJ
+DESCRIPTION:SCALE: MAJOR\n\nSpring break\, Mon Mar 15 - Fri Mar 19 (feed DT
+ END Mar 20 exclusive).\n\nOUTREACH NOTE: Students away\; avoid scheduling 
+ outreach.\n\nSOURCE: https://www.trumba.com/calendars/tcnj2026-27.ics\n\n(
+ Compiled 2026-12-17. Verify before acting.)
 CATEGORIES:TCNJ\,MAJOR
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tcnj-returningstudentmovein-4be4ae5fb3@nascentmaterials.com
-DTSTAMP:20260831T144219Z
-DTSTART:20260823T160000Z
-DTEND:20260823T210000Z
-SUMMARY:[MAJOR] TCNJ - Returning Student Move-In
-LOCATION:Residence halls\, TCNJ
-DESCRIPTION:SCALE: MAJOR\n\nHalls reopen at 12:00pm\; students who did Drop
-  & Go can return any time after 1:00pm.\n\nSOURCE: https://housing.tcnj.ed
- u/about-us/important-dates/\n\n(Compiled 2026-08-10. Verify before acting.
- )
-CATEGORIES:TCNJ\,MAJOR
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tcnj-dinnerdayfour-dbd9dab785@nascentmaterials.com
-DTSTAMP:20260831T144219Z
-DTSTART:20260823T200000Z
-DTEND:20260824T010000Z
-SUMMARY:[minor] TCNJ - Dinner (Day Four)
-LOCATION:Eickhoff Hall Atrium
-DESCRIPTION:SCALE: minor\n\nDinner service.\n\nSOURCE: https://studenttrans
- itions.tcnj.edu/wp-content/uploads/sites/98/2026/08/2026-Welcome-Week-Sche
- dule-What-to-Expect.pdf\n\n(Compiled 2026-08-10. Verify before acting.)
+UID:tcnj-spring2ndquarterbegins-d18cf4f2ce@nascentmaterials.com
+DTSTAMP:20261217T152127Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270323
+SUMMARY:[minor] TCNJ - Spring 2nd Quarter begins
+LOCATION:TCNJ
+DESCRIPTION:SCALE: minor\n\nSecond-quarter courses begin.\n\nSOURCE: https:
+ //www.trumba.com/calendars/tcnj2026-27.ics\n\n(Compiled 2026-12-17. Verify
+  before acting.)
 CATEGORIES:TCNJ\,minor
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tcnj-mandatorycommunityfloorm-6851458d9f@nascentmaterials.com
-DTSTAMP:20260831T144219Z
-DTSTART:20260823T210000Z
-DTEND:20260823T230000Z
-SUMMARY:[minor] TCNJ - MANDATORY Community Floor Meetings (Day Four)
-LOCATION:Various residence halls
-DESCRIPTION:SCALE: minor\n\nFloor community meetings.\n\nSOURCE: https://st
- udenttransitions.tcnj.edu/wp-content/uploads/sites/98/2026/08/2026-Welcome
- -Week-Schedule-What-to-Expect.pdf\n\n(Compiled 2026-08-10. Verify before a
- cting.)
+UID:tcnj-lastdaytowithdrawfromafu-1e8a36d276@nascentmaterials.com
+DTSTAMP:20261217T152127Z
+DTSTART;VALUE=DATE:20270329
+DTEND;VALUE=DATE:20270330
+SUMMARY:[minor] TCNJ - Last day to withdraw from a full semester course wit
+ h a W (undergraduate & graduate)
+LOCATION:TCNJ
+DESCRIPTION:SCALE: minor\n\nCourse withdrawal deadline.\n\nSOURCE: https://
+ www.trumba.com/calendars/tcnj2026-27.ics\n\n(Compiled 2026-12-17. Verify b
+ efore acting.)
 CATEGORIES:TCNJ\,minor
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tcnj-academicwelcomeday-bf40abb308@nascentmaterials.com
-DTSTAMP:20260831T144219Z
-DTSTART:20260824T140000Z
-DTEND:20260824T200000Z
-SUMMARY:[MAJOR] TCNJ - Academic Welcome Day
-LOCATION:Various locations\, TCNJ
-DESCRIPTION:SCALE: MAJOR\n\nMandatory for ALL new students (first-year and 
- transfer). Meet faculty and explore your academic school. 'More informatio
- n to follow.'\n\nOUTREACH NOTE: Academic-school-segmented - the closest th
- ing to a discipline-targeted audience during Welcome Week.\n\nSOURCE: http
- s://studenttransitions.tcnj.edu/wp-content/uploads/sites/98/2026/08/2026-W
- elcome-Week-Schedule-What-to-Expect.pdf\n\n(Compiled 2026-08-10. Verify be
- fore acting.)
+UID:tcnj-fall2027andwinter2028reg-c36ede3fd8@nascentmaterials.com
+DTSTAMP:20261217T152127Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270417
+SUMMARY:[minor] TCNJ - Fall 2027 and Winter 2028 registration windows
+LOCATION:TCNJ
+DESCRIPTION:SCALE: minor\n\nCourse registration for Fall 2027 and Winter 20
+ 28.\n\nSOURCE: https://www.trumba.com/calendars/tcnj2026-27.ics\n\n(Compil
+ ed 2026-12-17. Verify before acting.)
+CATEGORIES:TCNJ\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tcnj-celebrationofstudentachi-937f6705ed@nascentmaterials.com
+DTSTAMP:20261217T152127Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270428
+SUMMARY:[MAJOR] TCNJ - Celebration of Student Achievement (COSA) (no classe
+ s during the Day Scheduling Grid)
+LOCATION:TCNJ campus (venues not published in feed)
+DESCRIPTION:SCALE: MAJOR\n\nCampus-wide showcase of student research and cr
+ eative work\; no daytime classes. Times and venues not yet published.\n\nO
+ UTREACH NOTE: Strongest academic-showcase day for seeing student research 
+ (incl. engineering/science). No vendor/exhibitor access policy found.\n\nS
+ OURCE: https://www.trumba.com/calendars/tcnj2026-27.ics\n\n(Compiled 2026-
+ 12-17. Verify before acting.)
 CATEGORIES:TCNJ\,MAJOR
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tcnj-firstdayofclassesfall202-2a87ad5a0f@nascentmaterials.com
-DTSTAMP:20260831T144219Z
-DTSTART;VALUE=DATE:20260825
-DTEND;VALUE=DATE:20260826
-SUMMARY:[MAJOR] TCNJ - First Day of Classes - Fall 2026
-LOCATION:TCNJ\, Ewing NJ
-DESCRIPTION:SCALE: MAJOR\n\nFall 2026 classes begin.\n\nSOURCE: https://stu
- denttransitions.tcnj.edu/welcome-week/\n\n(Compiled 2026-08-10. Verify bef
- ore acting.)
+UID:tcnj-lastdayspringclassesunde-bbf61719b2@nascentmaterials.com
+DTSTAMP:20261217T152127Z
+DTSTART;VALUE=DATE:20270507
+DTEND;VALUE=DATE:20270508
+SUMMARY:[MAJOR] TCNJ - Last day Spring classes (undergraduate)
+LOCATION:TCNJ
+DESCRIPTION:SCALE: MAJOR\n\nLast day of undergraduate spring classes (Frida
+ y).\n\nSOURCE: https://www.trumba.com/calendars/tcnj2026-27.ics\n\n(Compil
+ ed 2026-12-17. Verify before acting.)
 CATEGORIES:TCNJ\,MAJOR
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tcnj-deadlinetcnjcareerfairre-fc8df033c1@nascentmaterials.com
-DTSTAMP:20260831T144219Z
-DTSTART;VALUE=DATE:20260904
-DTEND;VALUE=DATE:20260905
-SUMMARY:[MAJOR] TCNJ - [DEADLINE] TCNJ Career Fair regular registration end
- s
-LOCATION:Online - Handshake
-DESCRIPTION:SCALE: MAJOR\n\nLast day for regular-rate employer registration
-  ($400 for-profit / $250 non-profit) for the TCNJ Fall Career and Internsh
- ip Fair. Late window Sep 5-11 at $500/$350 if tables remain. Non-refundabl
- e after today.\n\nOUTREACH NOTE: ACTION REQUIRED. Tables are limited and f
- irst come\, first served.\n\nSOURCE: https://career.tcnj.edu/career-and-in
- ternship-fair/\n\n(Compiled 2026-08-10. Verify before acting.)
+UID:tcnj-readingdayssaturdaytotue-af7b588998@nascentmaterials.com
+DTSTAMP:20261217T152127Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270511
+SUMMARY:[minor] TCNJ - Reading days - Saturday to Tuesday
+LOCATION:TCNJ
+DESCRIPTION:SCALE: minor\n\nReading days Sat May 8 - Mon May 10 (feed DTEND
+  May 11)\; exams start Tuesday May 11 at 5 PM.\n\nSOURCE: https://www.trum
+ ba.com/calendars/tcnj2026-27.ics\n\n(Compiled 2026-12-17. Verify before ac
+ ting.)
+CATEGORIES:TCNJ\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tcnj-examperiodbeginstuesdaya-42f0a0ef7a@nascentmaterials.com
+DTSTAMP:20261217T152127Z
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270515
+SUMMARY:[MAJOR] TCNJ - Exam period begins Tuesday at 5 PM
+LOCATION:TCNJ
+DESCRIPTION:SCALE: MAJOR\n\nFinal exams begin Tuesday May 11 at 5 PM and ru
+ n through Fri May 14.\n\nSOURCE: https://www.trumba.com/calendars/tcnj2026
+ -27.ics\n\n(Compiled 2026-12-17. Verify before acting.)
 CATEGORIES:TCNJ\,MAJOR
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tcnj-tcnjfallcareerandinterns-db86f294ab@nascentmaterials.com
-DTSTAMP:20260831T144219Z
-DTSTART:20260923T160000Z
-DTEND:20260923T190000Z
-SUMMARY:[MAJOR] TCNJ - TCNJ Fall Career and Internship Fair
-LOCATION:Brower Student Center\, TCNJ\, Ewing NJ
-DESCRIPTION:SCALE: MAJOR\n\nTCNJ's fall career and internship fair. Require
- s active full-time and/or internship postings to register.\n\nOUTREACH NOT
- E: THE ONLY OPEN VENDOR PATH AT TCNJ. The Student Involvement Fair is expl
- icitly restricted to recognized Active RSOs - outside companies cannot tab
- le and will be removed. Register via Handshake. The Career Center also run
- s a Vendor/Resource Request Form at career.tcnj.edu/online-resources/vendo
- r-resource-request-form/ for non-fair outreach.\n\nSOURCE: https://career.
- tcnj.edu/career-and-internship-fair/\n\n(Compiled 2026-08-10. Verify befor
- e acting.)
+UID:tcnj-readingdaysresumesaturda-4f1d1e86df@nascentmaterials.com
+DTSTAMP:20261217T152127Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270517
+SUMMARY:[minor] TCNJ - Reading days resume - Saturday and Sunday
+LOCATION:TCNJ
+DESCRIPTION:SCALE: minor\n\nSecond set of reading days.\n\nSOURCE: https://
+ www.trumba.com/calendars/tcnj2026-27.ics\n\n(Compiled 2026-12-17. Verify b
+ efore acting.)
+CATEGORIES:TCNJ\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tcnj-examperiodresumesmondaya-16fb34fdbb@nascentmaterials.com
+DTSTAMP:20261217T152127Z
+DTSTART;VALUE=DATE:20270517
+DTEND;VALUE=DATE:20270519
+SUMMARY:[minor] TCNJ - Exam period resumes- Monday and Tuesday until 5 PM
+LOCATION:TCNJ
+DESCRIPTION:SCALE: minor\n\nExams resume Monday May 17 through Tuesday May 
+ 18 at 5 PM. NOTE: feed entry spans only May 17\; Tuesday May 18 taken from
+  the title text.\n\nSOURCE: https://www.trumba.com/calendars/tcnj2026-27.i
+ cs\n\n(Compiled 2026-12-17. Verify before acting.)
+CATEGORIES:TCNJ\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tcnj-springcommencement-140373bee1@nascentmaterials.com
+DTSTAMP:20261217T152127Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270522
+SUMMARY:[MAJOR] TCNJ - Spring Commencement
+LOCATION:Lions Stadium (Recreation Center if severe weather)
+DESCRIPTION:SCALE: MAJOR\n\nTwo-day commencement\, Thu May 20 - Fri May 21\
+ , separate ceremonies by school. Confirmed by both registrar feed and comm
+ encement.tcnj.edu.\n\nSOURCE: https://commencement.tcnj.edu/\n\n(Compiled 
+ 2026-12-17. Verify before acting.)
 CATEGORIES:TCNJ\,MAJOR
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tcnj-labordaynoclasses-3d918d7446@nascentmaterials.com
-DTSTAMP:20260831T144219Z
-DTSTART;VALUE=DATE:20260907
-DTEND;VALUE=DATE:20260908
-SUMMARY:[MAJOR] TCNJ - Labor Day - No Classes
-LOCATION:TCNJ\, Ewing NJ
-DESCRIPTION:SCALE: MAJOR\n\nNo classes. Sep 8 runs an alternate Monday sche
- dule.\n\nSOURCE: https://academics.tcnj.edu/wp-content/uploads/sites/125/2
- 026/07/FacultyInfoCal2026-2027.pdf\n\n(Compiled 2026-08-10. Verify before 
- acting.)
-CATEGORIES:TCNJ\,MAJOR
+UID:tcnj-commencementschoolofengi-c1638c791a@nascentmaterials.com
+DTSTAMP:20261217T152127Z
+DTSTART:20270520T213000Z
+DTEND:20270520T233000Z
+SUMMARY:[minor] TCNJ - Commencement - School of Engineering Undergraduate c
+ eremony
+LOCATION:Lions Stadium
+DESCRIPTION:SCALE: minor\n\nSchool of Engineering undergraduate ceremony\, 
+ Day 1 (Thursday May 20\, 2027). Page labels times EST\; May is actually ED
+ T - times taken as local clock time.\n\nSOURCE: https://commencement.tcnj.
+ edu/\n\n(Compiled 2026-12-17. Verify before acting.)
+CATEGORIES:TCNJ\,minor
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tcnj-fallbreak-f5aca32418@nascentmaterials.com
-DTSTAMP:20260831T144219Z
-DTSTART;VALUE=DATE:20261005
-DTEND;VALUE=DATE:20261007
-SUMMARY:[MAJOR] TCNJ - Fall Break
-LOCATION:TCNJ\, Ewing NJ
-DESCRIPTION:SCALE: MAJOR\n\nTwo-day fall break.\n\nSOURCE: https://academic
- s.tcnj.edu/wp-content/uploads/sites/125/2026/07/FacultyInfoCal2026-2027.pd
- f\n\n(Compiled 2026-08-10. Verify before acting.)
-CATEGORIES:TCNJ\,MAJOR
+UID:tcnj-commencementschoolofscie-cf8ac217c0@nascentmaterials.com
+DTSTAMP:20261217T152127Z
+DTSTART:20270520T153000Z
+DTEND:20270520T173000Z
+SUMMARY:[minor] TCNJ - Commencement - School of Science Undergraduate cerem
+ ony
+LOCATION:Lions Stadium
+DESCRIPTION:SCALE: minor\n\nSchool of Science undergraduate ceremony\, Day 
+ 1 (Thursday May 20\, 2027).\n\nSOURCE: https://commencement.tcnj.edu/\n\n(
+ Compiled 2026-12-17. Verify before acting.)
+CATEGORIES:TCNJ\,minor
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tcnj-fall1stquarterends2ndqua-ae363c39ea@nascentmaterials.com
-DTSTAMP:20260831T144219Z
-DTSTART;VALUE=DATE:20261013
-DTEND;VALUE=DATE:20261015
-SUMMARY:[minor] TCNJ - Fall 1st quarter ends / 2nd quarter begins
-LOCATION:TCNJ\, Ewing NJ
-DESCRIPTION:SCALE: minor\n\nQuarter transition\; mid-semester progress repo
- rts due Oct 20.\n\nSOURCE: https://academics.tcnj.edu/wp-content/uploads/s
- ites/125/2026/07/FacultyInfoCal2026-2027.pdf\n\n(Compiled 2026-08-10. Veri
+UID:tcnj-publicspeakingpresentati-49c33f3ca2@nascentmaterials.com
+DTSTAMP:20261217T152127Z
+DTSTART:20270203T210000Z
+DTEND:20270203T223000Z
+SUMMARY:[minor] TCNJ - Public Speaking & Presentation Skills Workshop
+LOCATION:Business Building Lounge
+DESCRIPTION:SCALE: minor\n\nSchool of Business workshop with Prof. Sean O'G
+ rady (Communication Studies)\, aimed at Mayo Business Plan Competition sem
+ i-finalists. Sign-up form required.\n\nSOURCE: https://www.trumba.com/cale
+ ndars/TCNJCampusEvents.ics\n\n(Compiled 2026-12-17. Verify before acting.)
+CATEGORIES:TCNJ\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tcnj-meettheindustryexploring-912c448630@nascentmaterials.com
+DTSTAMP:20261217T152127Z
+DTSTART:20270224T220000Z
+DTEND:20270224T233000Z
+SUMMARY:[minor] TCNJ - Meet the Industry: Exploring Careers in Consumer Goo
+ ds
+LOCATION:Business Building Lounge
+DESCRIPTION:SCALE: minor\n\nSchool of Business panel with consumer-packaged
+ -goods industry speakers\, followed by networking. Same day as the Career 
+ Fair.\n\nOUTREACH NOTE: Industry-panel format run by School of Business - 
+ a possible partnership model for a materials-industry panel (inference\, n
+ ot a stated offer).\n\nSOURCE: https://www.trumba.com/calendars/TCNJCampus
+ Events.ics\n\n(Compiled 2026-12-17. Verify before acting.)
+CATEGORIES:TCNJ\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tcnj-theshadowcourtrescuingde-0c4c7857e1@nascentmaterials.com
+DTSTAMP:20261217T152127Z
+DTSTART:20270303T230000Z
+DTEND:20270304T003000Z
+SUMMARY:[minor] TCNJ - The Shadow Court: Rescuing Democracy from the Suprem
+ e Court
+LOCATION:Education Building Room 212
+DESCRIPTION:SCALE: minor\n\nFifth Annual Daryl Fair Memorial Lecture by Jul
+ ie Suk (Fordham Law). Sponsored by the TCNJ Prelaw Program and WILL.\n\nSO
+ URCE: https://www.trumba.com/calendars/TCNJCampusEvents.ics\n\n(Compiled 2
+ 026-12-17. Verify before acting.)
+CATEGORIES:TCNJ\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tcnj-professionalskillsdevelo-93178b091a@nascentmaterials.com
+DTSTAMP:20261217T152127Z
+DTSTART:20270310T220000Z
+DTEND:20270310T230000Z
+SUMMARY:[minor] TCNJ - Professional Skills Development Workshop Series: Exc
+ el Beyond the Basics
+LOCATION:Business Building 205
+DESCRIPTION:SCALE: minor\n\nSchool of Business Excel workshop\; seats limit
+ ed\, sign-up form required.\n\nSOURCE: https://www.trumba.com/calendars/TC
+ NJCampusEvents.ics\n\n(Compiled 2026-12-17. Verify before acting.)
+CATEGORIES:TCNJ\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tcnj-professionalskillsdevelo-92267093c6@nascentmaterials.com
+DTSTAMP:20261217T152127Z
+DTSTART:20270324T140000Z
+DTEND:20270324T150000Z
+SUMMARY:[minor] TCNJ - Professional Skills Development Workshop Series: AI 
+ & the Job Search: How to Stand Out in an Algorithm-Driven Hiring Process
+LOCATION:Business Building 105
+DESCRIPTION:SCALE: minor\n\nSchool of Business workshop with HR leader and 
+ alumna Colette Shalhoub. Falls during Spring 2nd Quarter.\n\nSOURCE: https
+ ://www.trumba.com/calendars/TCNJCampusEvents.ics\n\n(Compiled 2026-12-17. 
+ Verify before acting.)
+CATEGORIES:TCNJ\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tcnj-gitensteinhartsabbatical-21abc9897b@nascentmaterials.com
+DTSTAMP:20261217T152127Z
+DTSTART:20270330T163000Z
+DTEND:20270330T173000Z
+SUMMARY:[minor] TCNJ - Gitenstein-Hart Sabbatical Prize Lecture | Dr. Leigh
+ -Anne Francis
+LOCATION:Education Building 212
+DESCRIPTION:SCALE: minor\n\nPrize lecture co-sponsored by the Faculty Senat
+ e and Office of Academic Affairs\; Dr. Francis\, women's\, gender\, and se
+ xuality studies.\n\nSOURCE: https://www.trumba.com/calendars/TCNJCampusEve
+ nts.ics\n\n(Compiled 2026-12-17. Verify before acting.)
+CATEGORIES:TCNJ\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tcnj-schoolofbusinesssenioraw-30b1b386ae@nascentmaterials.com
+DTSTAMP:20261217T152127Z
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270429
+SUMMARY:[minor] TCNJ - School of Business Senior Awards Ceremony
+LOCATION:TCNJ (venue not published)
+DESCRIPTION:SCALE: minor\n\nMentioned in the Neil Gaston Award listing as t
+ he date the award is presented. Time and venue not published.\n\nSOURCE: h
+ ttps://business.tcnj.edu/scholarship-and-awards/\n\n(Compiled 2026-12-17. 
+ Verify before acting.)
+CATEGORIES:TCNJ\,minor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tcnj-tcnjwoodwindsummit2027-fe702ae473@nascentmaterials.com
+DTSTAMP:20261217T152127Z
+DTSTART:20270131T180000Z
+DTEND:20270131T220000Z
+SUMMARY:[minor] TCNJ - TCNJ Woodwind Summit 2027
+LOCATION:Mildred and Ernest E. Mayo Concert Hall and Music Building
+DESCRIPTION:SCALE: minor\n\nDepartment of Music masterclasses and recitals\
+ ; free\, registration required\; open to students\, educators\, community.
+ \n\nSOURCE: http://music.tcnj.edu/windsummit\n\n(Compiled 2026-12-17. Veri
  fy before acting.)
 CATEGORIES:TCNJ\,minor
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tcnj-springsummer2027registra-a96f530f1e@nascentmaterials.com
-DTSTAMP:20260831T144219Z
-DTSTART;VALUE=DATE:20261103
-DTEND;VALUE=DATE:20261114
-SUMMARY:[minor] TCNJ - Spring/Summer 2027 registration
-LOCATION:TCNJ\, Ewing NJ
-DESCRIPTION:SCALE: minor\n\nRegistration windows for spring and summer 2027
- .\n\nSOURCE: https://academics.tcnj.edu/wp-content/uploads/sites/125/2026/
- 07/FacultyInfoCal2026-2027.pdf\n\n(Compiled 2026-08-10. Verify before acti
- ng.)
+UID:tcnj-tcnjsaxophonesummit2027-d4f4abfe76@nascentmaterials.com
+DTSTAMP:20261217T152127Z
+DTSTART:20270206T140000Z
+DTEND:20270206T220000Z
+SUMMARY:[minor] TCNJ - TCNJ Saxophone Summit 2027
+LOCATION:Mildred and Ernest E. Mayo Concert Hall and Music Building
+DESCRIPTION:SCALE: minor\n\nDepartment of Music saxophone summit\; registra
+ tion required.\n\nSOURCE: http://music.tcnj.edu/saxsummit\n\n(Compiled 202
+ 6-12-17. Verify before acting.)
 CATEGORIES:TCNJ\,minor
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tcnj-thanksgivingbreak-0852e5b150@nascentmaterials.com
-DTSTAMP:20260831T144219Z
-DTSTART;VALUE=DATE:20261125
-DTEND;VALUE=DATE:20261128
-SUMMARY:[MAJOR] TCNJ - Thanksgiving Break
-LOCATION:TCNJ\, Ewing NJ
-DESCRIPTION:SCALE: MAJOR\n\nThree-day Thanksgiving break.\n\nSOURCE: https:
- //academics.tcnj.edu/wp-content/uploads/sites/125/2026/07/FacultyInfoCal20
- 26-2027.pdf\n\n(Compiled 2026-08-10. Verify before acting.)
-CATEGORIES:TCNJ\,MAJOR
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tcnj-lastdayofclassesundergra-a737dec8f7@nascentmaterials.com
-DTSTAMP:20260831T144219Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:[MAJOR] TCNJ - Last Day of Classes (undergraduate)
-LOCATION:TCNJ\, Ewing NJ
-DESCRIPTION:SCALE: MAJOR\n\nTCNJ ends earliest of the seven schools - it al
- so started earliest\, on Aug 25.\n\nSOURCE: https://academics.tcnj.edu/wp-
- content/uploads/sites/125/2026/07/FacultyInfoCal2026-2027.pdf\n\n(Compiled
-  2026-08-10. Verify before acting.)
-CATEGORIES:TCNJ\,MAJOR
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tcnj-readingdaysandfinalexams-c80da271a8@nascentmaterials.com
-DTSTAMP:20260831T144219Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261216
-SUMMARY:[MAJOR] TCNJ - Reading Days and Final Exams
-LOCATION:TCNJ\, Ewing NJ
-DESCRIPTION:SCALE: MAJOR\n\nUnusually interleaved: reading days Dec 5-8 (to
-  5pm)\, exams Dec 8 (5pm) - Dec 11 (8pm)\, reading days resume Dec 12-13\,
-  exams resume Dec 14-15 (to 5pm). Graduate classes end Dec 15.\n\nSOURCE: 
- https://academics.tcnj.edu/wp-content/uploads/sites/125/2026/07/FacultyInf
- oCal2026-2027.pdf\n\n(Compiled 2026-08-10. Verify before acting.)
-CATEGORIES:TCNJ\,MAJOR
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tcnj-falldegreeconferral-a595324f12@nascentmaterials.com
-DTSTAMP:20260831T144219Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-SUMMARY:[minor] TCNJ - Fall degree conferral
-LOCATION:TCNJ\, Ewing NJ
-DESCRIPTION:SCALE: minor\n\nGrades due and fall degrees conferred. NOTE: no
-  winter commencement - ceremonies are Spring only (May 20-21\, 2027). Wint
- er session begins Dec 21.\n\nSOURCE: https://academics.tcnj.edu/wp-content
- /uploads/sites/125/2026/07/FacultyInfoCal2026-2027.pdf\n\n(Compiled 2026-0
- 8-10. Verify before acting.)
+UID:tcnj-tcnjdepartmentofmusiccol-7f35db43bd@nascentmaterials.com
+DTSTAMP:20261217T152127Z
+DTSTART:20270214T003000Z
+DTEND:20270214T020000Z
+SUMMARY:[minor] TCNJ - TCNJ Department of Music Collage 2027 l Feb 27
+LOCATION:Mildred and Ernest E. Mayo Concert Hall
+DESCRIPTION:SCALE: minor\n\nThird annual Showcase Concert (collage format: 
+ bands\, choirs\, strings\, jazz\, musical theatre). Ticketed. Title says F
+ eb 27 but date\, ticket URL and description say Feb 13 - see contradiction
+ s.\n\nSOURCE: https://www.trumba.com/calendars/TCNJCampusEvents.ics\n\n(Co
+ mpiled 2026-12-17. Verify before acting.)
 CATEGORIES:TCNJ\,minor
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tcnj-homecomingandfamilyday-66ae96cf57@nascentmaterials.com
-DTSTAMP:20260831T144219Z
-DTSTART:20261010T133000Z
-DTEND:20261010T210000Z
-SUMMARY:[MAJOR] TCNJ - Homecoming and Family Day
-LOCATION:Sundial Lawn / Lions Stadium / Brower Student Center
-DESCRIPTION:SCALE: MAJOR\n\nUmbrella entry for the whole day\; roughly 30 s
- ub-events are now carried individually in this calendar. UPDATED 2026-08-2
- 4: homecoming.tcnj.edu now serves genuine 2026 content and the 'Saturday\,
-  October 11' 2025 trap is GONE. Registration $25/adult\, $15/child\; TCNJ 
- students free via the Roar app. Ticket sales open in September\, not yet l
- ive. RESIDUAL TRAP: both Homecoming pages still append 2021 COVID-era moda
- l text at the bottom (a '2021 Virtual Schedule'\, an Alumni Brunch blurb c
- iting 'April 29-30\, 2022'\, and '1 p.m.: Lions football vs. William Pater
- son University'). Ignore all of it - the 2026 football opponent is Castlet
- on at 3:00pm.\n\nOUTREACH NOTE: Highest-density day of the fall at TCNJ - 
- students plus families plus alumni.\n\nSOURCE: https://homecoming.tcnj.edu
- /homecoming-family-day/\n\n(Compiled 2026-08-10. Verify before acting.)
-CATEGORIES:TCNJ\,MAJOR
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tcnj-fallleadershipconference-e1d1930fc1@nascentmaterials.com
-DTSTAMP:20260831T144219Z
-DTSTART;VALUE=DATE:20261013
-DTEND;VALUE=DATE:20261017
-SUMMARY:[minor] TCNJ - Fall Leadership Conference
-LOCATION:Brower Student Center 100W + virtual
-DESCRIPTION:SCALE: minor\n\nWeek-long leadership conference. 2026 DATES UNP
- UBLISHED - the range shown is the 2025 pattern (Oct 13-16) and is inferenc
- e\, not confirmed.\n\nSOURCE: https://leadership.tcnj.edu/fall-leadership-
- conference/\n\n(Compiled 2026-08-10. Verify before acting.)
+UID:tcnj-tcnjbrasssummit2027-ea53fc99e4@nascentmaterials.com
+DTSTAMP:20261217T152127Z
+DTSTART:20270221T180000Z
+DTEND:20270221T230000Z
+SUMMARY:[minor] TCNJ - TCNJ Brass Summit 2027
+LOCATION:Mildred and Ernest E. Mayo Concert Hall
+DESCRIPTION:SCALE: minor\n\nDepartment of Music brass summit\; registration
+  required.\n\nSOURCE: http://music.tcnj.edu/brasssummit\n\n(Compiled 2026-
+ 12-17. Verify before acting.)
 CATEGORIES:TCNJ\,minor
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tcnj-deadlinetcnjcareerfairla-2aba3e487d@nascentmaterials.com
-DTSTAMP:20260831T144219Z
-DTSTART;VALUE=DATE:20260905
-DTEND;VALUE=DATE:20260912
-SUMMARY:[minor] TCNJ - [DEADLINE] TCNJ Career Fair late registration window
-LOCATION:Online - Handshake
-DESCRIPTION:SCALE: minor\n\nLate registration $500 for-profit / $350 non-pr
- ofit\, Sep 5-11\, only if space remains. Non-refundable after Sep 4.\n\nSO
- URCE: https://career.tcnj.edu/career-and-internship-fair/\n\n(Compiled 202
- 6-08-10. Verify before acting.)
+UID:tcnj-tcnjorchestramar2027-8cb4c770d3@nascentmaterials.com
+DTSTAMP:20261217T152127Z
+DTSTART:20270306T003000Z
+DTEND:20270306T020000Z
+SUMMARY:[minor] TCNJ - TCNJ Orchestra | Mar 2027
+LOCATION:Mildred and Ernest E. Mayo Concert Hall
+DESCRIPTION:SCALE: minor\n\nDepartment of Music orchestra concert.\n\nSOURC
+ E: https://www.trumba.com/calendars/TCNJCampusEvents.ics\n\n(Compiled 2026
+ -12-17. Verify before acting.)
 CATEGORIES:TCNJ\,minor
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tcnj-prepareforthecareerfairs-4eb9b73862@nascentmaterials.com
-DTSTAMP:20260831T144219Z
-DTSTART:20260916T170000Z
-DTEND:20260916T190000Z
-SUMMARY:[minor] TCNJ - Prepare for the Career Fair (student prep session)
-LOCATION:ED 212\, TCNJ
-DESCRIPTION:SCALE: minor\n\nStudent drop-in prep session ahead of the Sep 2
- 3 fair. Not an employer slot\, but indicates when student attention peaks.
- \n\nSOURCE: https://career.tcnj.edu/\n\n(Compiled 2026-08-10. Verify befor
- e acting.)
+UID:tcnj-tcnjchoirsmar2027-b6cb41504e@nascentmaterials.com
+DTSTAMP:20261217T152127Z
+DTSTART:20270307T003000Z
+DTEND:20270307T020000Z
+SUMMARY:[minor] TCNJ - TCNJ Choirs | Mar 2027
+LOCATION:Mildred and Ernest E. Mayo Concert Hall
+DESCRIPTION:SCALE: minor\n\nDepartment of Music choirs concert.\n\nSOURCE: 
+ https://www.trumba.com/calendars/TCNJCampusEvents.ics\n\n(Compiled 2026-12
+ -17. Verify before acting.)
 CATEGORIES:TCNJ\,minor
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tcnj-externaltablinguseofcamp-6c38ab7411@nascentmaterials.com
-DTSTAMP:20260831T144219Z
-DTSTART;VALUE=DATE:20260901
-DTEND;VALUE=DATE:20260902
-SUMMARY:[minor] TCNJ - External tabling: Use of Campus Property Policy
-LOCATION:Conference & Event Services\, TCNJ
-DESCRIPTION:SCALE: minor\n\nExternal tabling is governed by TCNJ's Use of C
- ampus Property Policy\, which explicitly covers 'members of the general pu
- blic' and comes with a campus-property map and application form on PolicyS
- tat. Event logistics go through Conference & Event Services at ces.tcnj.ed
- u. Ops contact erdiei1@tcnj.edu\, 609-771-3353. Separately\, the Career Ce
- nter's Vendor/Resource Request Form gets a resource listed on their site -
-  it is NOT a tabling permit.\n\nOUTREACH NOTE: The Career Center refuses c
- ommission-only\, MLM\, upfront-fee\, home-based and international-position
-  employers - check Nascent Materials' framing against that list. New emplo
- yer contact: Joseph Pietromonico.\n\nSOURCE: https://ces.tcnj.edu/\n\n(Com
- piled 2026-08-10. Verify before acting.)
+UID:tcnj-tcnjbandsmar2027-e65859c024@nascentmaterials.com
+DTSTAMP:20261217T152127Z
+DTSTART:20270312T003000Z
+DTEND:20270312T023000Z
+SUMMARY:[minor] TCNJ - TCNJ Bands | Mar 2027
+LOCATION:Kendall Main Stage Theatre
+DESCRIPTION:SCALE: minor\n\nDepartment of Music bands concert.\n\nSOURCE: h
+ ttps://www.trumba.com/calendars/TCNJCampusEvents.ics\n\n(Compiled 2026-12-
+ 17. Verify before acting.)
 CATEGORIES:TCNJ\,minor
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tcnj-tcnjcommunityfest2026-1136813fa3@nascentmaterials.com
-DTSTAMP:20260831T144219Z
-DTSTART:20260919T140000Z
-DTEND:20260919T200000Z
-SUMMARY:[MAJOR] TCNJ - TCNJ Community Fest 2026
-LOCATION:TCNJ campus\, Ewing NJ
-DESCRIPTION:SCALE: MAJOR\n\nJoint TCNJ / Ewing Township fall tradition: loc
- al vendors\, crafters\, car show\, community bike ride\, inflatables and f
- amily amusements. Rain or shine. The full day-by-day entertainment schedul
- e is not yet posted for 2026 - the site still shows a prior year's blocks.
- \n\nOUTREACH NOTE: STRONGEST NEW OUTREACH LEAD OF THIS PASS. An explicitly
-  vendor-and-crafter event on campus\, open to the township - unlike TCNJ's
-  Involvement Fair\, which is closed to outside organisations. Vendor and s
- ponsor PDFs on the site are dated 2026/07. Chase the vendor form.\n\nSOURC
- E: https://communityfest.tcnj.edu/\n\n(Compiled 2026-08-10. Verify before 
- acting.)
-CATEGORIES:TCNJ\,MAJOR
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tcnj-fallglobalengagementfair-fa2ffcae59@nascentmaterials.com
-DTSTAMP:20260831T144219Z
-DTSTART:20260911T150000Z
-DTEND:20260911T180000Z
-SUMMARY:[MAJOR] TCNJ - Fall Global Engagement Fair
-LOCATION:Alumni Grove\, TCNJ (rain location: Education Building 212)
-DESCRIPTION:SCALE: MAJOR\n\nOutdoor study-abroad and global programmes fair
-  run by the Arlotto Family Center for Global Engagement. NOTE: the announc
- ement post body contains a year typo reading 'September 11th\, 2025'\; the
-  post is dated 2026-08-10\, the flyer is named CGE-Fall-26\, and Sep 11 fa
- lls on a Friday in 2026 as stated. Read as 2026.\n\nOUTREACH NOTE: Table-f
- ormat outdoor fair run by a college department rather than by student gove
- rnment.\n\nSOURCE: https://cge.tcnj.edu/2026/08/10/fall-global-engagement-
- fair-on-september-11/\n\n(Compiled 2026-08-10. Verify before acting.)
-CATEGORIES:TCNJ\,MAJOR
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tcnj-transferstudentbrunchmee-5611affc9d@nascentmaterials.com
-DTSTAMP:20260831T144219Z
-DTSTART;VALUE=DATE:20260823
-DTEND;VALUE=DATE:20260824
-SUMMARY:[minor] TCNJ - Transfer Student Brunch Meet-Up
-LOCATION:TCNJ\, Ewing NJ
-DESCRIPTION:SCALE: minor\n\nTransfer-specific Welcome Week programming. Tim
- e not published.\n\nSOURCE: https://welcomeweek.tcnj.edu/\n\n(Compiled 202
- 6-08-10. Verify before acting.)
+UID:tcnj-tcnjoperatheatre-2387659ca7@nascentmaterials.com
+DTSTAMP:20261217T152127Z
+DTSTART:20270409T233000Z
+DTEND:20270410T013000Z
+SUMMARY:[minor] TCNJ - TCNJ Opera Theatre
+LOCATION:Mildred and Ernest E. Mayo Concert Hall
+DESCRIPTION:SCALE: minor\n\nDepartment of Music opera production\; ticketed
+ .\n\nSOURCE: https://www.trumba.com/calendars/TCNJCampusEvents.ics\n\n(Com
+ piled 2026-12-17. Verify before acting.)
 CATEGORIES:TCNJ\,minor
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tcnj-actiontcnjinvolvementfai-2bb881fc95@nascentmaterials.com
-DTSTAMP:20260831T144219Z
-DTSTART;VALUE=DATE:20260824
-DTEND;VALUE=DATE:20260825
-SUMMARY:[MAJOR] TCNJ - [ACTION] TCNJ Involvement Fair and RecFest dates sti
- ll unpublished
-LOCATION:Online
-DESCRIPTION:SCALE: MAJOR\n\nwelcomeweek.tcnj.edu went live on 2026-08-06 (W
- elcome Week Aug 20-24 confirmed)\, but its /full-schedule page is a JavaSc
- ript shell and the 100+ event detail is unreadable. Involvement Fair: no F
- all 2026 date anywhere. TRAP\, verified 2026-08-16: search engines surface
-  'Wednesday\, August 26' from studentlife.tcnj.edu/member-recruitment/ - t
- hat page was published 2020-08-04 and the same paragraph says 'Virtual Stu
- dent Involvement Fair' and 'contact tracing'. It is COVID-era 2020 content
- \, and because Aug 26 is a Wednesday in 2026 as well\, the day-of-week che
- ck does NOT catch it. RecFest: page modified 2026-04-07 literally reads 'N
- ext year's RecFest date is TBD'\, usually the second or third Friday of th
- e fall semester at Lions Stadium. Student Organization Summit also undated
- .\n\nOUTREACH NOTE: Also unpublished: fall add/drop and course-withdrawal 
- deadlines - the Academic and Registration Calendar page is a JS widget tha
- t returns an empty body.\n\nSOURCE: https://welcomeweek.tcnj.edu/\n\n(Comp
- iled 2026-08-10. Verify before acting.)
-CATEGORIES:TCNJ\,MAJOR
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tcnj-homecomingspiritweek-9b42fa4856@nascentmaterials.com
-DTSTAMP:20260831T144219Z
-DTSTART;VALUE=DATE:20261007
-DTEND;VALUE=DATE:20261010
-SUMMARY:[MAJOR] TCNJ - Homecoming Spirit Week
-LOCATION:TCNJ\, Ewing NJ
-DESCRIPTION:SCALE: MAJOR\n\nThree days of Homecoming lead-up programming: T
- -Shirt Swap Wed Oct 7 1:00-5:00pm on Green Lawn (rain: BSC Atrium)\; Chick
- en & Bingo Thu Oct 8 12:00-2:00pm in BSC 100\; Banner Competition Voting T
- hu Oct 8 2:00-4:00pm in the BSC Atrium\; Spirit Week Trivia Thu Oct 8 8:00
- -10:00pm in BSC 100\; Blue & Gold Lunch Fri Oct 9 11:00am-3:00pm in Eickho
- ff Hall\; Spirit Friday Fri Oct 9 11:30am-1:30pm on Green Lawn. NOTE the S
- pirit Week page carries a heading typo reading 'Schedule for Saturday\, Oc
- tober 19' above a block whose entries are all stamped 10/10 - use Oct 10 f
- or those.\n\nOUTREACH NOTE: Green Lawn and the BSC Atrium are TCNJ's two o
- utdoor/indoor high-traffic student spaces.\n\nSOURCE: https://homecoming.t
- cnj.edu/spirit-week/\n\n(Compiled 2026-08-10. Verify before acting.)
-CATEGORIES:TCNJ\,MAJOR
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tcnj-homecomingfamilystudentc-3305c91e3a@nascentmaterials.com
-DTSTAMP:20260831T144219Z
-DTSTART:20261010T133000Z
-DTEND:20261010T193000Z
-SUMMARY:[minor] TCNJ - Homecoming: Family & Student Check-In
-LOCATION:Sundial Lawn (student check-in also Education Building lobby 10:30
- am-2:00pm)
-DESCRIPTION:SCALE: minor\n\nRegistration and check-in point for Homecoming 
- and Family Day.\n\nSOURCE: https://homecoming.tcnj.edu/homecoming-family-d
- ay/\n\n(Compiled 2026-08-10. Verify before acting.)
+UID:tcnj-tcnjlyrictheaterapr2027-cd5f4f65c7@nascentmaterials.com
+DTSTAMP:20261217T152127Z
+DTSTART:20270414T233000Z
+DTEND:20270415T013000Z
+SUMMARY:[minor] TCNJ - TCNJ Lyric Theater | Apr 2027
+LOCATION:Kendall Main Stage Theatre
+DESCRIPTION:SCALE: minor\n\nDepartment of Music lyric theater performance.\
+ n\nSOURCE: https://www.trumba.com/calendars/TCNJCampusEvents.ics\n\n(Compi
+ led 2026-12-17. Verify before acting.)
 CATEGORIES:TCNJ\,minor
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tcnj-homecomingconcertonthest-e2bc52e9f9@nascentmaterials.com
-DTSTAMP:20260831T144219Z
-DTSTART:20261010T150000Z
-DTEND:20261010T160000Z
-SUMMARY:[minor] TCNJ - Homecoming: Concert on the Steps (4th annual)
-LOCATION:Music Building front lawn\, TCNJ
-DESCRIPTION:SCALE: minor\n\nBands and choirs perform on the Music Building 
- steps.\n\nSOURCE: https://homecoming.tcnj.edu/homecoming-family-day/\n\n(C
- ompiled 2026-08-10. Verify before acting.)
-CATEGORIES:TCNJ\,minor
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tcnj-homecomingmenssoccervsru-e83327d3e3@nascentmaterials.com
-DTSTAMP:20260831T144219Z
-DTSTART:20261010T150000Z
-DTEND:20261010T170000Z
-SUMMARY:[MAJOR] TCNJ - Homecoming: Men's Soccer vs. Rutgers-Newark
-LOCATION:Lions Stadium\, TCNJ
-DESCRIPTION:SCALE: MAJOR\n\nHomecoming morning match. Note this is the same
-  fixture that appears on the Rutgers-Newark calendar.\n\nSOURCE: https://h
- omecoming.tcnj.edu/homecoming-family-day/\n\n(Compiled 2026-08-10. Verify 
- before acting.)
-CATEGORIES:TCNJ\,MAJOR
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tcnj-homecomingbluegoldlunch-a90e136d58@nascentmaterials.com
-DTSTAMP:20260831T144219Z
-DTSTART:20261010T150000Z
-DTEND:20261010T190000Z
-SUMMARY:[minor] TCNJ - Homecoming: Blue & Gold Lunch
-LOCATION:Eickhoff Hall\, TCNJ
-DESCRIPTION:SCALE: minor\n\nHomecoming lunch service for students\, familie
- s and alumni.\n\nSOURCE: https://homecoming.tcnj.edu/homecoming-family-day
- /\n\n(Compiled 2026-08-10. Verify before acting.)
-CATEGORIES:TCNJ\,minor
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tcnj-homecomingschoolofengine-ca0f59a731@nascentmaterials.com
-DTSTAMP:20260831T144219Z
-DTSTART:20261010T150000Z
-DTEND:20261010T180000Z
-SUMMARY:[minor] TCNJ - Homecoming: School of Engineering Makerspace Open Ho
- use
-LOCATION:Armstrong Hall 120\, TCNJ
-DESCRIPTION:SCALE: minor\n\nVERIFY BEFORE RELYING ON THIS. As of 2026-08-31
-  this event does NOT appear anywhere on TCNJ's published Homecoming schedu
- le - all 32 entries on homecoming.tcnj.edu/homecoming-family-day/ were scr
- aped and none matches. It may have been dropped from the 2026 programme. R
- etained rather than deleted because removing a published event without con
- firmation is the more destructive error. Originally recorded as the closes
- t thing on the Homecoming schedule to a materials/engineering audience.\n\
- nOUTREACH NOTE: The closest thing on TCNJ's Homecoming schedule to a mater
- ials/engineering audience.\n\nSOURCE: https://homecoming.tcnj.edu/homecomi
- ng-family-day/\n\n(Compiled 2026-08-10. Verify before acting.)
-CATEGORIES:TCNJ\,minor
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tcnj-homecominggritnwit-384ce37bdd@nascentmaterials.com
-DTSTAMP:20260831T144219Z
-DTSTART:20261010T150000Z
-DTEND:20261010T190000Z
-SUMMARY:[minor] TCNJ - Homecoming: Grit 'N Wit
-LOCATION:Green Lawn\, TCNJ
-DESCRIPTION:SCALE: minor\n\nOutdoor obstacle-and-puzzle team competition.\n
- \nSOURCE: https://homecoming.tcnj.edu/homecoming-family-day/\n\n(Compiled 
- 2026-08-10. Verify before acting.)
-CATEGORIES:TCNJ\,minor
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tcnj-homecomingdrivingsimulat-1472ea0017@nascentmaterials.com
-DTSTAMP:20260831T144219Z
-DTSTART:20261010T140000Z
-DTEND:20261010T200000Z
-SUMMARY:[minor] TCNJ - Homecoming: Driving Simulator Trailer
-LOCATION:Brower Student Center Circle Drive\, TCNJ
-DESCRIPTION:SCALE: minor\n\nImpaired-driving simulator trailer stationed ou
- tside the student center all day.\n\nSOURCE: https://homecoming.tcnj.edu/h
- omecoming-family-day/\n\n(Compiled 2026-08-10. Verify before acting.)
-CATEGORIES:TCNJ\,minor
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tcnj-homecomingcampusscavenge-2c5eaac0e6@nascentmaterials.com
-DTSTAMP:20260831T144219Z
-DTSTART:20261010T140000Z
-DTEND:20261010T170000Z
-SUMMARY:[minor] TCNJ - Homecoming: Campus Scavenger Hunt (cityHUNT)
-LOCATION:Brower Student Center main staircase\, TCNJ
-DESCRIPTION:SCALE: minor\n\nTeam scavenger hunt across campus\; Eventbrite 
- pre-registration required.\n\nSOURCE: https://homecoming.tcnj.edu/homecomi
- ng-family-day/\n\n(Compiled 2026-08-10. Verify before acting.)
-CATEGORIES:TCNJ\,minor
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tcnj-homecominghomecomingfest-823f5c877c@nascentmaterials.com
-DTSTAMP:20260831T144219Z
-DTSTART:20261010T160000Z
-DTEND:20261010T183000Z
-SUMMARY:[minor] TCNJ - Homecoming: Homecoming Fest Mainstage
-LOCATION:Brower Student Center 100\, TCNJ
-DESCRIPTION:SCALE: minor\n\nStudent organization performances on the Homeco
- ming Fest mainstage.\n\nSOURCE: https://homecoming.tcnj.edu/homecoming-fam
- ily-day/\n\n(Compiled 2026-08-10. Verify before acting.)
-CATEGORIES:TCNJ\,minor
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tcnj-homecomingtcnjalumnihome-f68ad76578@nascentmaterials.com
-DTSTAMP:20260831T144219Z
-DTSTART:20261010T160000Z
-DTEND:20261010T200000Z
-SUMMARY:[MAJOR] TCNJ - Homecoming: TCNJ Alumni Homecoming Fest
-LOCATION:Lots 3-4\, TCNJ
-DESCRIPTION:SCALE: MAJOR\n\nAlumni tailgate festival with DJ\, food trucks 
- and a family zone. The largest single gathering of the TCNJ Homecoming day
- .\n\nSOURCE: https://homecoming.tcnj.edu/homecoming-family-day/\n\n(Compil
- ed 2026-08-10. Verify before acting.)
-CATEGORIES:TCNJ\,MAJOR
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tcnj-homecomingplanetariumsho-889fdab310@nascentmaterials.com
-DTSTAMP:20260831T144219Z
-DTSTART:20261010T160000Z
-DTEND:20261010T183000Z
-SUMMARY:[minor] TCNJ - Homecoming: Planetarium Shows (Physics Department)
-LOCATION:Science Complex P-115\, TCNJ
-DESCRIPTION:SCALE: minor\n\nThree 30-minute planetarium shows at 12:00\, 1:
- 00 and 2:00pm. Eventbrite pre-registration required\; 40 seats per show.\n
- \nSOURCE: https://homecoming.tcnj.edu/homecoming-family-day/\n\n(Compiled 
- 2026-08-10. Verify before acting.)
-CATEGORIES:TCNJ\,minor
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tcnj-homecomingfootballvscast-268bfa7aa0@nascentmaterials.com
-DTSTAMP:20260831T144219Z
-DTSTART:20261010T190000Z
-DTEND:20261010T220000Z
-SUMMARY:[MAJOR] TCNJ - Homecoming Football vs. Castleton University
-LOCATION:Lions Stadium\, TCNJ
-DESCRIPTION:SCALE: MAJOR\n\nHomecoming football game with the 38th Annual L
- ion Royalty Court presented at halftime. CAUTION: stale 2021 modal text on
-  the Homecoming pages names William Paterson at 1:00pm - that is not the 2
- 026 game.\n\nSOURCE: https://homecoming.tcnj.edu/homecoming-family-day/\n\
- n(Compiled 2026-08-10. Verify before acting.)
-CATEGORIES:TCNJ\,MAJOR
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tcnj-tcnjartgallerysharingper-acb96c0196@nascentmaterials.com
-DTSTAMP:20260831T144219Z
-DTSTART;VALUE=DATE:20260902
-DTEND;VALUE=DATE:20261019
-SUMMARY:[minor] TCNJ - TCNJ Art Gallery: Sharing Perspectives - TCNJ Bienni
- al Faculty Exhibition
-LOCATION:AIMM 115\, TCNJ Art Gallery
-DESCRIPTION:SCALE: minor\n\nBiennial faculty exhibition running the length 
- of the early fall term\; open during the Homecoming day 11:00am-2:00pm.\n\
- nSOURCE: https://homecoming.tcnj.edu/homecoming-family-day/\n\n(Compiled 2
- 026-08-10. Verify before acting.)
-CATEGORIES:TCNJ\,minor
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tcnj-communityfestcarshow-27d949bb19@nascentmaterials.com
-DTSTAMP:20260831T144219Z
-DTSTART:20260919T140000Z
-DTEND:20260919T180000Z
-SUMMARY:[minor] TCNJ - Community Fest: Car Show
-LOCATION:TCNJ campus\, Ewing NJ
-DESCRIPTION:SCALE: minor\n\nClassic car show inside Community Fest\; free t
- o spectate and free to register a vehicle. Vehicle setup from 8:30am.\n\nS
- OURCE: https://communityfest.tcnj.edu/\n\n(Compiled 2026-08-10. Verify bef
- ore acting.)
-CATEGORIES:TCNJ\,minor
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tcnj-deadlinetcnjcareerfairst-972188c545@nascentmaterials.com
-DTSTAMP:20260831T144219Z
-DTSTART;VALUE=DATE:20260916
-DTEND;VALUE=DATE:20260917
-SUMMARY:[minor] TCNJ - [DEADLINE] TCNJ Career Fair student volunteer signup
-LOCATION:Online (Google Form)
-DESCRIPTION:SCALE: minor\n\nDeadline for students to sign up to volunteer a
- t the Sep 23 Fall Career and Internship Fair.\n\nSOURCE: https://career.tc
- nj.edu/career-and-internship-fair/\n\n(Compiled 2026-08-10. Verify before 
- acting.)
-CATEGORIES:TCNJ\,minor
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tcnj-adddropperiodends-75efac2b8d@nascentmaterials.com
-DTSTAMP:20260831T144219Z
-DTSTART;VALUE=DATE:20260902
-DTEND;VALUE=DATE:20260903
-SUMMARY:[MAJOR] TCNJ - Add/Drop period ends
-LOCATION:TCNJ\, Ewing NJ
-DESCRIPTION:SCALE: MAJOR\n\nLast day of the Fall 2026 add/drop period. GAP 
- CLOSED 2026-08-31 - six earlier routes to TCNJ's add/drop dates all failed
- \; the dates come from the Trumba feed behind the academic calendar page.\
- n\nSOURCE: https://academics.tcnj.edu/academic-calendars/academic-calendar
- -2026-27/\n\n(Compiled 2026-08-10. Verify before acting.)
-CATEGORIES:TCNJ\,MAJOR
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tcnj-lastdaytowithdrawfromthe-c411a81781@nascentmaterials.com
-DTSTAMP:20260831T144219Z
-DTSTART;VALUE=DATE:20260902
-DTEND;VALUE=DATE:20260903
-SUMMARY:[MAJOR] TCNJ - Last day to withdraw from the College with 100% refu
- nd
-LOCATION:TCNJ\, Ewing NJ
-DESCRIPTION:SCALE: MAJOR\n\nFull-refund withdrawal deadline.\n\nSOURCE: htt
- ps://academics.tcnj.edu/academic-calendars/academic-calendar-2026-27/\n\n(
- Compiled 2026-08-10. Verify before acting.)
-CATEGORIES:TCNJ\,MAJOR
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tcnj-classauditperiodregulara-a8d0fbb203@nascentmaterials.com
-DTSTAMP:20260831T144219Z
-DTSTART;VALUE=DATE:20260903
-DTEND;VALUE=DATE:20260912
-SUMMARY:[minor] TCNJ - Class Audit period (Regular and 1st Quarter sessions
- )
-LOCATION:TCNJ\, Ewing NJ
-DESCRIPTION:SCALE: minor\n\nAudit declaration window.\n\nSOURCE: https://ac
- ademics.tcnj.edu/academic-calendars/academic-calendar-2026-27/\n\n(Compile
- d 2026-08-10. Verify before acting.)
-CATEGORIES:TCNJ\,minor
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tcnj-graduationapplicationope-3d9db753d2@nascentmaterials.com
-DTSTAMP:20260831T144219Z
-DTSTART;VALUE=DATE:20260826
-DTEND;VALUE=DATE:20260827
-SUMMARY:[minor] TCNJ - Graduation application opens
-LOCATION:TCNJ\, Ewing NJ
-DESCRIPTION:SCALE: minor\n\nApplications open for Winter\, Spring and Summe
- r 2027 and Fall 2027 graduation.\n\nSOURCE: https://academics.tcnj.edu/aca
- demic-calendars/academic-calendar-2026-27/\n\n(Compiled 2026-08-10. Verify
+UID:tcnj-tcnjjazzensemblemay2027-78a3c75b06@nascentmaterials.com
+DTSTAMP:20261217T152127Z
+DTSTART:20270424T233000Z
+DTEND:20270425T013000Z
+SUMMARY:[minor] TCNJ - TCNJ Jazz Ensemble | May 2027
+LOCATION:Kendall Main Stage Theatre
+DESCRIPTION:SCALE: minor\n\nDepartment of Music jazz concert. Title says Ma
+ y 2027 but scheduled April 24 - see contradictions.\n\nSOURCE: https://www
+ .trumba.com/calendars/TCNJCampusEvents.ics\n\n(Compiled 2026-12-17. Verify
   before acting.)
 CATEGORIES:TCNJ\,minor
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tcnj-followmondayschedule-944330f265@nascentmaterials.com
-DTSTAMP:20260831T144219Z
-DTSTART;VALUE=DATE:20260908
-DTEND;VALUE=DATE:20260909
-SUMMARY:[minor] TCNJ - Follow Monday schedule
-LOCATION:TCNJ\, Ewing NJ
-DESCRIPTION:SCALE: minor\n\nClass-day designation change following Labor Da
- y.\n\nSOURCE: https://academics.tcnj.edu/academic-calendars/academic-calen
- dar-2026-27/\n\n(Compiled 2026-08-10. Verify before acting.)
+UID:tcnj-tcnjorchestraapr2027-d82fb4b07d@nascentmaterials.com
+DTSTAMP:20261217T152127Z
+DTSTART:20270430T233000Z
+DTEND:20270501T010000Z
+SUMMARY:[minor] TCNJ - TCNJ Orchestra | Apr 2027
+LOCATION:Mildred and Ernest E. Mayo Concert Hall
+DESCRIPTION:SCALE: minor\n\nDepartment of Music orchestra concert.\n\nSOURC
+ E: https://www.trumba.com/calendars/TCNJCampusEvents.ics\n\n(Compiled 2026
+ -12-17. Verify before acting.)
 CATEGORIES:TCNJ\,minor
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tcnj-fall1stquartermidsemeste-235a9a40c4@nascentmaterials.com
-DTSTAMP:20260831T144219Z
-DTSTART;VALUE=DATE:20260914
-DTEND;VALUE=DATE:20260919
-SUMMARY:[minor] TCNJ - Fall 1st Quarter Mid-Semester Progress Reports
-LOCATION:TCNJ\, Ewing NJ
-DESCRIPTION:SCALE: minor\n\nProgress reporting window for 1st Quarter cours
- es.\n\nSOURCE: https://academics.tcnj.edu/academic-calendars/academic-cale
- ndar-2026-27/\n\n(Compiled 2026-08-10. Verify before acting.)
-CATEGORIES:TCNJ\,minor
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tcnj-lastdaytowithdrawfromthe-b583e53b28@nascentmaterials.com
-DTSTAMP:20260831T144219Z
-DTSTART;VALUE=DATE:20260915
-DTEND;VALUE=DATE:20260916
-SUMMARY:[minor] TCNJ - Last day to withdraw from the College with 75% refun
- d
-LOCATION:TCNJ\, Ewing NJ
-DESCRIPTION:SCALE: minor\n\n75% refund withdrawal deadline.\n\nSOURCE: http
- s://academics.tcnj.edu/academic-calendars/academic-calendar-2026-27/\n\n(C
- ompiled 2026-08-10. Verify before acting.)
-CATEGORIES:TCNJ\,minor
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tcnj-lastdaytoapplyfordecembe-c91a778a31@nascentmaterials.com
-DTSTAMP:20260831T144219Z
-DTSTART;VALUE=DATE:20260918
-DTEND;VALUE=DATE:20260919
-SUMMARY:[minor] TCNJ - Last day to apply for December 2026 graduation witho
- ut a late fee
-LOCATION:TCNJ\, Ewing NJ
-DESCRIPTION:SCALE: minor\n\nAfter this date a $35 late fee applies. (The so
- urce page spells this 'wihtout'.)\n\nSOURCE: https://academics.tcnj.edu/ac
- ademic-calendars/academic-calendar-2026-27/\n\n(Compiled 2026-08-10. Verif
- y before acting.)
-CATEGORIES:TCNJ\,minor
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tcnj-lastdaytowithdrawfroma1s-2d0b9e8e40@nascentmaterials.com
-DTSTAMP:20260831T144219Z
-DTSTART;VALUE=DATE:20260922
-DTEND;VALUE=DATE:20260923
-SUMMARY:[MAJOR] TCNJ - Last day to withdraw from a 1st Quarter course with 
- a W
-LOCATION:TCNJ\, Ewing NJ
-DESCRIPTION:SCALE: MAJOR\n\n1st Quarter course withdrawal deadline.\n\nSOUR
- CE: https://academics.tcnj.edu/academic-calendars/academic-calendar-2026-2
- 7/\n\n(Compiled 2026-08-10. Verify before acting.)
-CATEGORIES:TCNJ\,MAJOR
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tcnj-lastdaytowithdrawfromthe-e57baf28e4@nascentmaterials.com
-DTSTAMP:20260831T144219Z
-DTSTART;VALUE=DATE:20260929
-DTEND;VALUE=DATE:20260930
-SUMMARY:[minor] TCNJ - Last day to withdraw from the College with 50% refun
- d
-LOCATION:TCNJ\, Ewing NJ
-DESCRIPTION:SCALE: minor\n\n50% refund withdrawal deadline.\n\nSOURCE: http
- s://academics.tcnj.edu/academic-calendars/academic-calendar-2026-27/\n\n(C
- ompiled 2026-08-10. Verify before acting.)
-CATEGORIES:TCNJ\,minor
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tcnj-lastdaytosubmitchangeofm-30fd6ed2e8@nascentmaterials.com
-DTSTAMP:20260831T144219Z
-DTSTART;VALUE=DATE:20261002
-DTEND;VALUE=DATE:20261003
-SUMMARY:[minor] TCNJ - Last day to submit Change of Major form for Spring R
- egistration
-LOCATION:TCNJ\, Ewing NJ
-DESCRIPTION:SCALE: minor\n\nChange of major deadline ahead of spring regist
- ration.\n\nSOURCE: https://academics.tcnj.edu/academic-calendars/academic-
- calendar-2026-27/\n\n(Compiled 2026-08-10. Verify before acting.)
-CATEGORIES:TCNJ\,minor
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tcnj-fallregularmidsemesterpr-a728fe2479@nascentmaterials.com
-DTSTAMP:20260831T144219Z
-DTSTART;VALUE=DATE:20261005
-DTEND;VALUE=DATE:20261021
-SUMMARY:[minor] TCNJ - Fall Regular Mid-Semester Progress Reports
-LOCATION:TCNJ\, Ewing NJ
-DESCRIPTION:SCALE: minor\n\nProgress reporting window for full-semester cou
- rses.\n\nSOURCE: https://academics.tcnj.edu/academic-calendars/academic-ca
- lendar-2026-27/\n\n(Compiled 2026-08-10. Verify before acting.)
-CATEGORIES:TCNJ\,minor
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tcnj-fall2ndquarterbegins-80af139591@nascentmaterials.com
-DTSTAMP:20260831T144219Z
-DTSTART;VALUE=DATE:20261014
-DTEND;VALUE=DATE:20261015
-SUMMARY:[minor] TCNJ - Fall 2nd Quarter begins
-LOCATION:TCNJ\, Ewing NJ
-DESCRIPTION:SCALE: minor\n\nSecond quarter session begins.\n\nSOURCE: https
- ://academics.tcnj.edu/academic-calendars/academic-calendar-2026-27/\n\n(Co
- mpiled 2026-08-10. Verify before acting.)
-CATEGORIES:TCNJ\,minor
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tcnj-classauditperiodfall2ndq-5fa67930a0@nascentmaterials.com
-DTSTAMP:20260831T144219Z
-DTSTART;VALUE=DATE:20261019
-DTEND;VALUE=DATE:20261028
-SUMMARY:[minor] TCNJ - Class Audit period (Fall 2nd Quarter session)
-LOCATION:TCNJ\, Ewing NJ
-DESCRIPTION:SCALE: minor\n\nAudit declaration window for 2nd Quarter course
- s.\n\nSOURCE: https://academics.tcnj.edu/academic-calendars/academic-calen
- dar-2026-27/\n\n(Compiled 2026-08-10. Verify before acting.)
-CATEGORIES:TCNJ\,minor
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tcnj-lastdaytowithdrawfromful-140d4a5dd6@nascentmaterials.com
-DTSTAMP:20260831T144219Z
-DTSTART;VALUE=DATE:20261027
-DTEND;VALUE=DATE:20261028
-SUMMARY:[MAJOR] TCNJ - Last day to withdraw from full semester courses with
-  a W
-LOCATION:TCNJ\, Ewing NJ
-DESCRIPTION:SCALE: MAJOR\n\nTHE MAIN WITHDRAWAL DEADLINE\, undergraduate an
- d graduate. The same date is also the last day to request or rescind the u
- ngraded option\, the last day to withdraw from the College with a WD in al
- l courses\, and the end of 1st Quarter grading.\n\nSOURCE: https://academi
- cs.tcnj.edu/academic-calendars/academic-calendar-2026-27/\n\n(Compiled 202
- 6-08-10. Verify before acting.)
-CATEGORIES:TCNJ\,MAJOR
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tcnj-lastdaytowithdrawfromfal-960b71cf2e@nascentmaterials.com
-DTSTAMP:20260831T144219Z
-DTSTART;VALUE=DATE:20261110
-DTEND;VALUE=DATE:20261111
-SUMMARY:[MAJOR] TCNJ - Last day to withdraw from Fall 2nd Quarter courses w
- ith a W
-LOCATION:TCNJ\, Ewing NJ
-DESCRIPTION:SCALE: MAJOR\n\n2nd Quarter course withdrawal deadline.\n\nSOUR
- CE: https://academics.tcnj.edu/academic-calendars/academic-calendar-2026-2
- 7/\n\n(Compiled 2026-08-10. Verify before acting.)
-CATEGORIES:TCNJ\,MAJOR
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tcnj-lastdaytowithdrawfromthe-d218ce7482@nascentmaterials.com
-DTSTAMP:20260831T144219Z
-DTSTART;VALUE=DATE:20261117
-DTEND;VALUE=DATE:20261118
-SUMMARY:[MAJOR] TCNJ - Last day to withdraw from the College with WP or WF
-LOCATION:TCNJ\, Ewing NJ
-DESCRIPTION:SCALE: MAJOR\n\nFinal College withdrawal deadline\, carrying a 
- WP or WF grade.\n\nSOURCE: https://academics.tcnj.edu/academic-calendars/a
- cademic-calendar-2026-27/\n\n(Compiled 2026-08-10. Verify before acting.)
-CATEGORIES:TCNJ\,MAJOR
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tcnj-lateregistrationfineasse-568dc144c2@nascentmaterials.com
-DTSTAMP:20260831T144219Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:[minor] TCNJ - Late Registration Fine Assessed (Spring)
-LOCATION:TCNJ\, Ewing NJ
-DESCRIPTION:SCALE: minor\n\nSpring late-registration fine assessed.\n\nSOUR
- CE: https://academics.tcnj.edu/academic-calendars/academic-calendar-2026-2
- 7/\n\n(Compiled 2026-08-10. Verify before acting.)
-CATEGORIES:TCNJ\,minor
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tcnj-lastdaytoapplyforwinter2-7486209e2e@nascentmaterials.com
-DTSTAMP:20260831T144219Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
-SUMMARY:[minor] TCNJ - Last day to apply for Winter 2027 graduation without
-  a late fee
-LOCATION:TCNJ\, Ewing NJ
-DESCRIPTION:SCALE: minor\n\nAfter this date a $35 late fee applies.\n\nSOUR
- CE: https://academics.tcnj.edu/academic-calendars/academic-calendar-2026-2
- 7/\n\n(Compiled 2026-08-10. Verify before acting.)
-CATEGORIES:TCNJ\,minor
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tcnj-readingdaysdecember58-0bee3449a8@nascentmaterials.com
-DTSTAMP:20260831T144219Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261209
-SUMMARY:[MAJOR] TCNJ - Reading Days (December 5-8)
-LOCATION:TCNJ\, Ewing NJ
-DESCRIPTION:SCALE: MAJOR\n\nReading days from Saturday through Tuesday 5:00
- pm\, when the exam period begins.\n\nSOURCE: https://academics.tcnj.edu/ac
- ademic-calendars/academic-calendar-2026-27/\n\n(Compiled 2026-08-10. Verif
- y before acting.)
-CATEGORIES:TCNJ\,MAJOR
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tcnj-fallexamperiodfirstblock-d501fe0f05@nascentmaterials.com
-DTSTAMP:20260831T144219Z
-DTSTART;VALUE=DATE:20261208
-DTEND;VALUE=DATE:20261212
-SUMMARY:[MAJOR] TCNJ - Fall Exam Period (first block)
-LOCATION:TCNJ\, Ewing NJ
-DESCRIPTION:SCALE: MAJOR\n\nExaminations run from Tuesday 5:00pm through Fr
- iday. Reading days resume Dec 12-13 and the exam period resumes Dec 14 thr
- ough Dec 15 at 5:00pm.\n\nSOURCE: https://academics.tcnj.edu/academic-cale
- ndars/academic-calendar-2026-27/\n\n(Compiled 2026-08-10. Verify before ac
- ting.)
-CATEGORIES:TCNJ\,MAJOR
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tcnj-fallexamperiodsecondbloc-95da9aeb0c@nascentmaterials.com
-DTSTAMP:20260831T144219Z
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261216
-SUMMARY:[MAJOR] TCNJ - Fall Exam Period (second block)
-LOCATION:TCNJ\, Ewing NJ
-DESCRIPTION:SCALE: MAJOR\n\nExaminations resume Monday and run until Tuesda
- y 5:00pm. Also the last day of fall graduate classes.\n\nSOURCE: https://a
- cademics.tcnj.edu/academic-calendars/academic-calendar-2026-27/\n\n(Compil
- ed 2026-08-10. Verify before acting.)
-CATEGORIES:TCNJ\,MAJOR
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tcnj-fallexamsnowdates-2027e0d5c1@nascentmaterials.com
-DTSTAMP:20260831T144219Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261217
-SUMMARY:[minor] TCNJ - Fall Exam Snow Dates
-LOCATION:TCNJ\, Ewing NJ
-DESCRIPTION:SCALE: minor\n\nReserve dates for examinations displaced by wea
- ther.\n\nSOURCE: https://academics.tcnj.edu/academic-calendars/academic-ca
- lendar-2026-27/\n\n(Compiled 2026-08-10. Verify before acting.)
-CATEGORIES:TCNJ\,minor
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tcnj-fallgradesdue-1f801944ff@nascentmaterials.com
-DTSTAMP:20260831T144219Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-SUMMARY:[minor] TCNJ - Fall grades due
-LOCATION:TCNJ\, Ewing NJ
-DESCRIPTION:SCALE: minor\n\nFaculty grade submission deadline.\n\nSOURCE: h
- ttps://academics.tcnj.edu/academic-calendars/academic-calendar-2026-27/\n\
- n(Compiled 2026-08-10. Verify before acting.)
-CATEGORIES:TCNJ\,minor
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tcnj-winter5weeksessionbegins-15769bc748@nascentmaterials.com
-DTSTAMP:20260831T144219Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261222
-SUMMARY:[minor] TCNJ - Winter 5-Week Session begins
-LOCATION:TCNJ\, Ewing NJ
-DESCRIPTION:SCALE: minor\n\nWinter term begins. Last day to add W5 courses 
- is Dec 22\; last day to drop with a 100% refund is Dec 24.\n\nSOURCE: http
- s://academics.tcnj.edu/academic-calendars/academic-calendar-2026-27/\n\n(C
- ompiled 2026-08-10. Verify before acting.)
-CATEGORIES:TCNJ\,minor
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tcnj-makeupdayformondaychrist-3bd238b2f2@nascentmaterials.com
-DTSTAMP:20260831T144219Z
-DTSTART;VALUE=DATE:20261224
-DTEND;VALUE=DATE:20261225
-SUMMARY:[minor] TCNJ - Make-up day for Monday Christmas holiday
-LOCATION:TCNJ\, Ewing NJ
-DESCRIPTION:SCALE: minor\n\nClass-day designation change.\n\nSOURCE: https:
- //academics.tcnj.edu/academic-calendars/academic-calendar-2026-27/\n\n(Com
- piled 2026-08-10. Verify before acting.)
-CATEGORIES:TCNJ\,minor
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tcnj-spiritweektshirtswap-165a85b677@nascentmaterials.com
-DTSTAMP:20260831T144219Z
-DTSTART:20261007T170000Z
-DTEND:20261007T210000Z
-SUMMARY:[minor] TCNJ - Spirit Week: T-Shirt Swap
-LOCATION:Green Lawn\, TCNJ (rain location Brower Student Center Atrium)
-DESCRIPTION:SCALE: minor\n\nOpens Spirit Week 2026.\n\nSOURCE: https://home
- coming.tcnj.edu/spirit-week/\n\n(Compiled 2026-08-10. Verify before acting
- .)
-CATEGORIES:TCNJ\,minor
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tcnj-spiritweekchickenbingo-360a8330d7@nascentmaterials.com
-DTSTAMP:20260831T144219Z
-DTSTART:20261008T160000Z
-DTEND:20261008T180000Z
-SUMMARY:[minor] TCNJ - Spirit Week: Chicken & Bingo
-LOCATION:Brower Student Center Room 100\, TCNJ
-DESCRIPTION:SCALE: minor\n\nSpirit Week programming.\n\nSOURCE: https://hom
- ecoming.tcnj.edu/spirit-week/\n\n(Compiled 2026-08-10. Verify before actin
- g.)
-CATEGORIES:TCNJ\,minor
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tcnj-spiritweekbannercompetit-70eff17e2a@nascentmaterials.com
-DTSTAMP:20260831T144219Z
-DTSTART:20261008T180000Z
-DTEND:20261008T200000Z
-SUMMARY:[minor] TCNJ - Spirit Week: Banner Competition Voting
-LOCATION:Brower Student Center Atrium\, TCNJ
-DESCRIPTION:SCALE: minor\n\nVoting on student organisation banners\; prizes
-  of $300\, $200 and $100.\n\nSOURCE: https://homecoming.tcnj.edu/spirit-we
- ek/\n\n(Compiled 2026-08-10. Verify before acting.)
-CATEGORIES:TCNJ\,minor
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tcnj-spiritweektrivia-e11752e27f@nascentmaterials.com
-DTSTAMP:20260831T144219Z
-DTSTART:20261009T000000Z
-DTEND:20261009T020000Z
-SUMMARY:[minor] TCNJ - Spirit Week: Trivia
-LOCATION:Brower Student Center Room 100\, TCNJ
-DESCRIPTION:SCALE: minor\n\nSpirit Week trivia night.\n\nSOURCE: https://ho
- mecoming.tcnj.edu/spirit-week/\n\n(Compiled 2026-08-10. Verify before acti
- ng.)
-CATEGORIES:TCNJ\,minor
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tcnj-spiritweekblueandgoldlun-a66596390e@nascentmaterials.com
-DTSTAMP:20260831T144219Z
-DTSTART:20261009T150000Z
-DTEND:20261009T190000Z
-SUMMARY:[minor] TCNJ - Spirit Week: Blue and Gold Lunch
-LOCATION:Eickhoff Hall\, TCNJ
-DESCRIPTION:SCALE: minor\n\nSpirit Week lunch.\n\nSOURCE: https://homecomin
- g.tcnj.edu/spirit-week/\n\n(Compiled 2026-08-10. Verify before acting.)
-CATEGORIES:TCNJ\,minor
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tcnj-spiritweekspiritfriday-1004beb610@nascentmaterials.com
-DTSTAMP:20260831T144219Z
-DTSTART:20261009T153000Z
-DTEND:20261009T173000Z
-SUMMARY:[minor] TCNJ - Spirit Week: Spirit Friday
-LOCATION:Green Lawn\, TCNJ
-DESCRIPTION:SCALE: minor\n\nCloses Spirit Week ahead of Homecoming Saturday
- . NOTE: the Spirit Week page still carries a heading typo reading 'Schedul
- e for Saturday\, October 19'\; every entry beneath it is stamped 10/10 and
-  Oct 10 is correct.\n\nSOURCE: https://homecoming.tcnj.edu/spirit-week/\n\
- n(Compiled 2026-08-10. Verify before acting.)
-CATEGORIES:TCNJ\,minor
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tcnj-homecomingfamilycheckin-40dba6f127@nascentmaterials.com
-DTSTAMP:20260831T144219Z
-DTSTART:20261010T133000Z
-DTEND:20261010T193000Z
-SUMMARY:[MAJOR] TCNJ - Homecoming: Family Check-In
-LOCATION:Sundial Lawn\, TCNJ
-DESCRIPTION:SCALE: MAJOR\n\nFamily check-in for Homecoming and Family Day.\
- n\nSOURCE: https://homecoming.tcnj.edu/homecoming-family-day/\n\n(Compiled
-  2026-08-10. Verify before acting.)
-CATEGORIES:TCNJ\,MAJOR
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tcnj-homecomingstudentcheckin-7021698c57@nascentmaterials.com
-DTSTAMP:20260831T144219Z
-DTSTART:20261010T133000Z
-DTEND:20261010T193000Z
-SUMMARY:[MAJOR] TCNJ - Homecoming: Student Check-In (Sundial Lawn)
-LOCATION:Sundial Lawn\, TCNJ
-DESCRIPTION:SCALE: MAJOR\n\nStudent check-in.\n\nSOURCE: https://homecoming
- .tcnj.edu/homecoming-family-day/\n\n(Compiled 2026-08-10. Verify before ac
- ting.)
-CATEGORIES:TCNJ\,MAJOR
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tcnj-homecomingstudentcheckin-e8ecbb7ac4@nascentmaterials.com
-DTSTAMP:20260831T144219Z
-DTSTART:20261010T143000Z
-DTEND:20261010T180000Z
-SUMMARY:[MAJOR] TCNJ - Homecoming: Student Check-In (Education Building)
-LOCATION:Education Building\, TCNJ
-DESCRIPTION:SCALE: MAJOR\n\nSecond student check-in location.\n\nSOURCE: ht
- tps://homecoming.tcnj.edu/homecoming-family-day/\n\n(Compiled 2026-08-10. 
- Verify before acting.)
-CATEGORIES:TCNJ\,MAJOR
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tcnj-homecominggeneralinforma-146848df1e@nascentmaterials.com
-DTSTAMP:20260831T144219Z
-DTSTART:20261010T133000Z
-DTEND:20261010T193000Z
-SUMMARY:[minor] TCNJ - Homecoming: General Information Table
-LOCATION:Brower Student Center walkway\, TCNJ
-DESCRIPTION:SCALE: minor\n\nHomecoming and Family information table. Times 
- conflict within the source entry: the header says 9:30am-3:30pm and the bo
- dy says 10:00am-3:00pm.\n\nSOURCE: https://homecoming.tcnj.edu/homecoming-
- family-day/\n\n(Compiled 2026-08-10. Verify before acting.)
-CATEGORIES:TCNJ\,minor
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tcnj-homecomingbonsaibarwithm-aa0a513550@nascentmaterials.com
-DTSTAMP:20260831T144219Z
-DTSTART:20261010T150000Z
-DTEND:20261010T173000Z
-SUMMARY:[minor] TCNJ - Homecoming: Bonsai Bar with Mocktails
-LOCATION:Education Building Room 113\, TCNJ
-DESCRIPTION:SCALE: minor\n\nTwo sessions\, 11:00am-12:00pm and 12:30-1:30pm
- . Carries an extra ticket fee.\n\nSOURCE: https://homecoming.tcnj.edu/home
- coming-family-day/\n\n(Compiled 2026-08-10. Verify before acting.)
-CATEGORIES:TCNJ\,minor
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tcnj-homecomingcaricaturearti-828703248c@nascentmaterials.com
-DTSTAMP:20260831T144219Z
-DTSTART:20261010T150000Z
-DTEND:20261010T183000Z
-SUMMARY:[minor] TCNJ - Homecoming: Caricature Artists
-LOCATION:Brower Student Center Room 222\, TCNJ
-DESCRIPTION:SCALE: minor\n\nCaricature artists.\n\nSOURCE: https://homecomi
- ng.tcnj.edu/homecoming-family-day/\n\n(Compiled 2026-08-10. Verify before 
+UID:tcnj-tcnjchoirswindensembleap-a6aba88edb@nascentmaterials.com
+DTSTAMP:20261217T152127Z
+DTSTART:20270501T233000Z
+DTEND:20270502T010000Z
+SUMMARY:[minor] TCNJ - TCNJ Choirs & Wind Ensemble | Apr 2027
+LOCATION:Kendall Main Stage Theatre
+DESCRIPTION:SCALE: minor\n\nDepartment of Music concert. Title says Apr 202
+ 7 but scheduled May 1 - see contradictions.\n\nSOURCE: https://www.trumba.
+ com/calendars/TCNJCampusEvents.ics\n\n(Compiled 2026-12-17. Verify before 
  acting.)
 CATEGORIES:TCNJ\,minor
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tcnj-homecomingmirrorxphotobo-1890672b83@nascentmaterials.com
-DTSTAMP:20260831T144219Z
-DTSTART:20261010T150000Z
-DTEND:20261010T190000Z
-SUMMARY:[minor] TCNJ - Homecoming: Mirror X Photo Booth
-LOCATION:Brower Student Center\, TCNJ
-DESCRIPTION:SCALE: minor\n\nPhoto booth.\n\nSOURCE: https://homecoming.tcnj
- .edu/homecoming-family-day/\n\n(Compiled 2026-08-10. Verify before acting.
- )
+UID:tcnj-tcnjbandswindorchestraan-bc824850a9@nascentmaterials.com
+DTSTAMP:20261217T152127Z
+DTSTART:20270506T233000Z
+DTEND:20270507T013000Z
+SUMMARY:[minor] TCNJ - TCNJ Bands: Wind Orchestra and Concert Band | May 20
+ 27
+LOCATION:Kendall Main Stage Theatre
+DESCRIPTION:SCALE: minor\n\nDepartment of Music final bands concert.\n\nSOU
+ RCE: https://www.trumba.com/calendars/TCNJCampusEvents.ics\n\n(Compiled 20
+ 26-12-17. Verify before acting.)
 CATEGORIES:TCNJ\,minor
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tcnj-homecomingroamerphotoboo-321053fdc3@nascentmaterials.com
-DTSTAMP:20260831T144219Z
-DTSTART:20261010T150000Z
-DTEND:20261010T180000Z
-SUMMARY:[minor] TCNJ - Homecoming: Roamer Photo Booth
-LOCATION:TCNJ campus
-DESCRIPTION:SCALE: minor\n\nRoaming photo booth.\n\nSOURCE: https://homecom
- ing.tcnj.edu/homecoming-family-day/\n\n(Compiled 2026-08-10. Verify before
-  acting.)
-CATEGORIES:TCNJ\,minor
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tcnj-homecomingprofessionalsp-6a0049e763@nascentmaterials.com
-DTSTAMP:20260831T144219Z
-DTSTART:20261010T150000Z
-DTEND:20261010T190000Z
-SUMMARY:[minor] TCNJ - Homecoming: Professional Spirit Photos
-LOCATION:Bronze Lion Statue\, TCNJ
-DESCRIPTION:SCALE: minor\n\nProfessional photographs at the Bronze Lion.\n\
- nSOURCE: https://homecoming.tcnj.edu/homecoming-family-day/\n\n(Compiled 2
- 026-08-10. Verify before acting.)
-CATEGORIES:TCNJ\,minor
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tcnj-homecomingmagician-5be96f588a@nascentmaterials.com
-DTSTAMP:20260831T144219Z
-DTSTART:20261010T153000Z
-DTEND:20261010T173000Z
-SUMMARY:[minor] TCNJ - Homecoming: Magician
-LOCATION:TCNJ campus
-DESCRIPTION:SCALE: minor\n\nStrolling magician.\n\nSOURCE: https://homecomi
- ng.tcnj.edu/homecoming-family-day/\n\n(Compiled 2026-08-10. Verify before 
- acting.)
-CATEGORIES:TCNJ\,minor
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tcnj-homecomingstiltwalker-3a3d7ad31d@nascentmaterials.com
-DTSTAMP:20260831T144219Z
-DTSTART:20261010T173000Z
-DTEND:20261010T193000Z
-SUMMARY:[minor] TCNJ - Homecoming: Stilt Walker
-LOCATION:TCNJ campus
-DESCRIPTION:SCALE: minor\n\nStilt walker.\n\nSOURCE: https://homecoming.tcn
- j.edu/homecoming-family-day/\n\n(Compiled 2026-08-10. Verify before acting
- .)
-CATEGORIES:TCNJ\,minor
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tcnj-homecomingplaylistbingo-d7b3eca568@nascentmaterials.com
-DTSTAMP:20260831T144219Z
-DTSTART:20261010T153000Z
-DTEND:20261010T180000Z
-SUMMARY:[minor] TCNJ - Homecoming: Playlist Bingo
-LOCATION:Education Building Room 115\, TCNJ
-DESCRIPTION:SCALE: minor\n\nTwo sessions\, 11:30am-12:30pm and 1:00-2:00pm.
- \n\nSOURCE: https://homecoming.tcnj.edu/homecoming-family-day/\n\n(Compile
- d 2026-08-10. Verify before acting.)
-CATEGORIES:TCNJ\,minor
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tcnj-homecomingfamilythinkfas-ad88bc9eb0@nascentmaterials.com
-DTSTAMP:20260831T144219Z
-DTSTART:20261010T160000Z
-DTEND:20261010T183000Z
-SUMMARY:[minor] TCNJ - Homecoming: Family ThinkFast
-LOCATION:Brower Student Center Room 225\, TCNJ
-DESCRIPTION:SCALE: minor\n\nInteractive game show\, two sessions at 12:00-1
- :00pm and 1:30-2:30pm\, with a $200 prize.\n\nSOURCE: https://homecoming.t
- cnj.edu/homecoming-family-day/\n\n(Compiled 2026-08-10. Verify before acti
- ng.)
-CATEGORIES:TCNJ\,minor
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tcnj-homecomingsportsinflatab-1adfa47eeb@nascentmaterials.com
-DTSTAMP:20260831T144219Z
-DTSTART:20261010T150000Z
-DTEND:20261010T190000Z
-SUMMARY:[minor] TCNJ - Homecoming: Sports Inflatable\, Face Painters and La
- wn Games
-LOCATION:Sundial Lawn\, TCNJ
-DESCRIPTION:SCALE: minor\n\nOutdoor activity area.\n\nSOURCE: https://homec
- oming.tcnj.edu/homecoming-family-day/\n\n(Compiled 2026-08-10. Verify befo
- re acting.)
-CATEGORIES:TCNJ\,minor
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tcnj-homecominghallofchampion-dc4f7038d8@nascentmaterials.com
-DTSTAMP:20260831T144219Z
-DTSTART:20261010T150000Z
-DTEND:20261010T190000Z
-SUMMARY:[minor] TCNJ - Homecoming: Hall of Champions Self-Guided Tour
-LOCATION:Packer Hall\, TCNJ
-DESCRIPTION:SCALE: minor\n\nSelf-guided tour.\n\nSOURCE: https://homecoming
- .tcnj.edu/homecoming-family-day/\n\n(Compiled 2026-08-10. Verify before ac
- ting.)
-CATEGORIES:TCNJ\,minor
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tcnj-homecomingtourofthehydro-22f3009a52@nascentmaterials.com
-DTSTAMP:20260831T144219Z
-DTSTART:20261010T160000Z
-DTEND:20261010T180000Z
-SUMMARY:[minor] TCNJ - Homecoming: Tour of the Hydroponics Lab
-LOCATION:Armstrong Hall Room 103\, TCNJ
-DESCRIPTION:SCALE: minor\n\nGuided tour of the hydroponics laboratory.\n\nO
- UTREACH NOTE: One of the few science-facility openings on the Homecoming s
- chedule now that the Makerspace Open House cannot be found on the publishe
- d programme.\n\nSOURCE: https://homecoming.tcnj.edu/homecoming-family-day/
- \n\n(Compiled 2026-08-10. Verify before acting.)
-CATEGORIES:TCNJ\,minor
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tcnj-homecomingtcnjartgallery-72e15f3750@nascentmaterials.com
-DTSTAMP:20260831T144219Z
-DTSTART:20261010T150000Z
-DTEND:20261010T180000Z
-SUMMARY:[minor] TCNJ - Homecoming: TCNJ Art Gallery
-LOCATION:AIMM Room 115\, TCNJ
-DESCRIPTION:SCALE: minor\n\nArt gallery open during Homecoming.\n\nSOURCE: 
- https://homecoming.tcnj.edu/homecoming-family-day/\n\n(Compiled 2026-08-10
- . Verify before acting.)
-CATEGORIES:TCNJ\,minor
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tcnj-outofthestudiotcnjbienni-8fd3ca65fd@nascentmaterials.com
-DTSTAMP:20260831T144219Z
-DTSTART:20260909T200000Z
-DTEND:20260909T220000Z
-SUMMARY:[MAJOR] TCNJ - Out of the Studio: TCNJ Biennial Faculty Exhibition 
- Opening & Panel
-LOCATION:College Art Gallery\, TCNJ
-DESCRIPTION:SCALE: MAJOR\n\nOpening and panel for the biennial faculty exhi
- bition.\n\nSOURCE: https://www.trumba.com/calendars/TCNJCampusEvents\n\n(C
- ompiled 2026-08-10. Verify before acting.)
-CATEGORIES:TCNJ\,MAJOR
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tcnj-mayobusinessplancompetit-6024a142c9@nascentmaterials.com
-DTSTAMP:20260831T144219Z
-DTSTART:20260916T160000Z
-DTEND:20260916T170000Z
-SUMMARY:[minor] TCNJ - Mayo Business Plan Competition Kick Off and Informat
- ion Session
-LOCATION:TCNJ\, Ewing NJ
-DESCRIPTION:SCALE: minor\n\nKick-off for the Mayo Business Plan Competition
- . Registration for the competition closes Sep 2\; Intent to Compete and St
- udents Looking for a Team open Sep 17.\n\nOUTREACH NOTE: Student venture c
- ompetitions commonly take external judges\, mentors and sponsors - a low-c
- ost route to a technical student audience. Worth one email to the School o
- f Business.\n\nSOURCE: https://www.trumba.com/calendars/TCNJCampusEvents\n
- \n(Compiled 2026-08-10. Verify before acting.)
-CATEGORIES:TCNJ\,minor
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tcnj-tcnjfreebookfair-a8632449da@nascentmaterials.com
-DTSTAMP:20260831T144219Z
-DTSTART:20260917T133000Z
-DTEND:20260918T200000Z
-SUMMARY:[minor] TCNJ - TCNJ Free Book Fair
-LOCATION:TCNJ\, Ewing NJ
-DESCRIPTION:SCALE: minor\n\nTwo-day free book fair.\n\nSOURCE: https://www.
- trumba.com/calendars/TCNJCampusEvents\n\n(Compiled 2026-08-10. Verify befo
- re acting.)
-CATEGORIES:TCNJ\,minor
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tcnj-tcnjbringonetakeonebookf-3955ed1f23@nascentmaterials.com
-DTSTAMP:20260831T144219Z
-DTSTART:20260919T143000Z
-DTEND:20260919T180000Z
-SUMMARY:[minor] TCNJ - TCNJ Bring One Take One Book Fair
-LOCATION:TCNJ\, Ewing NJ
-DESCRIPTION:SCALE: minor\n\nBook swap event.\n\nSOURCE: https://www.trumba.
- com/calendars/TCNJCampusEvents\n\n(Compiled 2026-08-10. Verify before acti
- ng.)
-CATEGORIES:TCNJ\,minor
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tcnj-booklaunchjudabennett-787cd680af@nascentmaterials.com
-DTSTAMP:20260831T144219Z
-DTSTART:20260929T163000Z
-DTEND:20260929T173000Z
-SUMMARY:[minor] TCNJ - Book Launch: Juda Bennett
-LOCATION:TCNJ\, Ewing NJ
-DESCRIPTION:SCALE: minor\n\nFaculty book launch.\n\nSOURCE: https://www.tru
- mba.com/calendars/TCNJCampusEvents\n\n(Compiled 2026-08-10. Verify before 
- acting.)
-CATEGORIES:TCNJ\,minor
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tcnj-billduedateoctober-8e5deca623@nascentmaterials.com
-DTSTAMP:20260831T144219Z
-DTSTART;VALUE=DATE:20261026
-DTEND;VALUE=DATE:20261027
-SUMMARY:[minor] TCNJ - Bill Due Date (October)
-LOCATION:TCNJ\, Ewing NJ
-DESCRIPTION:SCALE: minor\n\nStudent account payment deadline.\n\nSOURCE: ht
- tps://www.trumba.com/calendars/TCNJCampusEvents\n\n(Compiled 2026-08-10. V
- erify before acting.)
-CATEGORIES:TCNJ\,minor
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tcnj-billduedatenovember-9a9d76796f@nascentmaterials.com
-DTSTAMP:20260831T144219Z
-DTSTART;VALUE=DATE:20261124
-DTEND;VALUE=DATE:20261125
-SUMMARY:[minor] TCNJ - Bill Due Date (November)
-LOCATION:TCNJ\, Ewing NJ
-DESCRIPTION:SCALE: minor\n\nStudent account payment deadline.\n\nSOURCE: ht
- tps://www.trumba.com/calendars/TCNJCampusEvents\n\n(Compiled 2026-08-10. V
- erify before acting.)
-CATEGORIES:TCNJ\,minor
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tcnj-tcnjbandswindensembleand-b7263ead78@nascentmaterials.com
-DTSTAMP:20260831T144219Z
-DTSTART:20261011T200000Z
-DTEND:20261011T220000Z
-SUMMARY:[minor] TCNJ - TCNJ Bands: Wind Ensemble and Wind Orchestra
-LOCATION:Kendall Hall\, TCNJ
-DESCRIPTION:SCALE: minor\n\nFall band concert.\n\nSOURCE: https://www.trumb
- a.com/calendars/TCNJCampusEvents\n\n(Compiled 2026-08-10. Verify before ac
- ting.)
-CATEGORIES:TCNJ\,minor
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tcnj-josebeviaandfriends-8811be7e88@nascentmaterials.com
-DTSTAMP:20260831T144219Z
-DTSTART:20261013T233000Z
-DTEND:20261014T013000Z
-SUMMARY:[minor] TCNJ - Jose Bevia and Friends
-LOCATION:Mayo Concert Hall\, TCNJ
-DESCRIPTION:SCALE: minor\n\nFaculty artist recital.\n\nSOURCE: https://www.
- trumba.com/calendars/TCNJCampusEvents\n\n(Compiled 2026-08-10. Verify befo
- re acting.)
-CATEGORIES:TCNJ\,minor
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tcnj-tcnjchoirsoctober-8653fb3d21@nascentmaterials.com
-DTSTAMP:20260831T144219Z
-DTSTART:20261016T233000Z
-DTEND:20261017T013000Z
-SUMMARY:[minor] TCNJ - TCNJ Choirs (October)
-LOCATION:Mayo Concert Hall\, TCNJ
-DESCRIPTION:SCALE: minor\n\nFall choral concert.\n\nSOURCE: https://www.tru
- mba.com/calendars/TCNJCampusEvents\n\n(Compiled 2026-08-10. Verify before 
- acting.)
-CATEGORIES:TCNJ\,minor
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tcnj-tcnjstudentshowcaserecit-fddef2ebb4@nascentmaterials.com
-DTSTAMP:20260831T144219Z
-DTSTART:20261030T233000Z
-DTEND:20261031T013000Z
-SUMMARY:[minor] TCNJ - TCNJ Student Showcase Recital
-LOCATION:Mayo Concert Hall\, TCNJ
-DESCRIPTION:SCALE: minor\n\nStudent showcase recital.\n\nSOURCE: https://ww
- w.trumba.com/calendars/TCNJCampusEvents\n\n(Compiled 2026-08-10. Verify be
- fore acting.)
-CATEGORIES:TCNJ\,minor
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tcnj-tcnjorchestra-58b76e916c@nascentmaterials.com
-DTSTAMP:20260831T144219Z
-DTSTART:20261107T003000Z
-DTEND:20261107T023000Z
-SUMMARY:[minor] TCNJ - TCNJ Orchestra
-LOCATION:Mayo Concert Hall\, TCNJ
-DESCRIPTION:SCALE: minor\n\nFall orchestra concert.\n\nSOURCE: https://www.
- trumba.com/calendars/TCNJCampusEvents\n\n(Compiled 2026-08-10. Verify befo
- re acting.)
-CATEGORIES:TCNJ\,minor
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tcnj-tcnjjazzensemble-7fda5f9320@nascentmaterials.com
-DTSTAMP:20260831T144219Z
-DTSTART:20261114T003000Z
-DTEND:20261114T023000Z
-SUMMARY:[minor] TCNJ - TCNJ Jazz Ensemble
-LOCATION:Kendall Hall\, TCNJ
-DESCRIPTION:SCALE: minor\n\nJazz ensemble concert.\n\nSOURCE: https://www.t
- rumba.com/calendars/TCNJCampusEvents\n\n(Compiled 2026-08-10. Verify befor
- e acting.)
-CATEGORIES:TCNJ\,minor
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tcnj-tcnjvocalsummit-0918f80b47@nascentmaterials.com
-DTSTAMP:20260831T144219Z
-DTSTART:20261114T150000Z
-DTEND:20261114T210000Z
-SUMMARY:[minor] TCNJ - TCNJ Vocal Summit
-LOCATION:Mayo Concert Hall\, TCNJ
-DESCRIPTION:SCALE: minor\n\nDay-long vocal summit.\n\nSOURCE: https://www.t
- rumba.com/calendars/TCNJCampusEvents\n\n(Compiled 2026-08-10. Verify befor
- e acting.)
-CATEGORIES:TCNJ\,minor
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tcnj-tcnjbandsnovember-87c1903424@nascentmaterials.com
-DTSTAMP:20260831T144219Z
-DTSTART:20261121T003000Z
-DTEND:20261121T023000Z
-SUMMARY:[minor] TCNJ - TCNJ Bands (November)
-LOCATION:Kendall Hall\, TCNJ
-DESCRIPTION:SCALE: minor\n\nFall band concert.\n\nSOURCE: https://www.trumb
- a.com/calendars/TCNJCampusEvents\n\n(Compiled 2026-08-10. Verify before ac
- ting.)
-CATEGORIES:TCNJ\,minor
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tcnj-tcnjchoirsnovember-38cf769fd9@nascentmaterials.com
-DTSTAMP:20260831T144219Z
-DTSTART:20261122T003000Z
-DTEND:20261122T023000Z
-SUMMARY:[minor] TCNJ - TCNJ Choirs (November)
-LOCATION:Mayo Concert Hall\, TCNJ
-DESCRIPTION:SCALE: minor\n\nChoral concert.\n\nSOURCE: https://www.trumba.c
- om/calendars/TCNJCampusEvents\n\n(Compiled 2026-08-10. Verify before actin
- g.)
-CATEGORIES:TCNJ\,minor
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tcnj-tcnjhonorsfestivalconcer-51f8be21fd@nascentmaterials.com
-DTSTAMP:20260831T144219Z
-DTSTART:20261122T210000Z
-DTEND:20261122T230000Z
-SUMMARY:[minor] TCNJ - TCNJ Honors Festival Concert
-LOCATION:Kendall Hall\, TCNJ
-DESCRIPTION:SCALE: minor\n\nHonors Festival concert\, following rehearsals 
- on Nov 15\, Nov 21 and Nov 22.\n\nSOURCE: https://www.trumba.com/calendars
- /TCNJCampusEvents\n\n(Compiled 2026-08-10. Verify before acting.)
-CATEGORIES:TCNJ\,minor
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tcnj-tcnjconcertocompetition-012746b8cf@nascentmaterials.com
-DTSTAMP:20260831T144219Z
-DTSTART:20261202T230000Z
-DTEND:20261203T020000Z
-SUMMARY:[minor] TCNJ - TCNJ Concerto Competition
-LOCATION:Mayo Concert Hall\, TCNJ
-DESCRIPTION:SCALE: minor\n\nAnnual concerto competition.\n\nSOURCE: https:/
- /www.trumba.com/calendars/TCNJCampusEvents\n\n(Compiled 2026-08-10. Verify
-  before acting.)
-CATEGORIES:TCNJ\,minor
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tcnj-musictechnologyshowcase-719604494d@nascentmaterials.com
-DTSTAMP:20260831T144219Z
-DTSTART:20261201T173000Z
-DTEND:20261201T183000Z
-SUMMARY:[minor] TCNJ - Music Technology Showcase
-LOCATION:Mayo Concert Hall\, TCNJ
-DESCRIPTION:SCALE: minor\n\nMusic technology student showcase.\n\nSOURCE: h
- ttps://www.trumba.com/calendars/TCNJCampusEvents\n\n(Compiled 2026-08-10. 
- Verify before acting.)
-CATEGORIES:TCNJ\,minor
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tcnj-tcnjexternalaccessrunsth-8e9cad5944@nascentmaterials.com
-DTSTAMP:20260831T144219Z
-DTSTART;VALUE=DATE:20260902
-DTEND;VALUE=DATE:20260903
-SUMMARY:[MAJOR] TCNJ - TCNJ external access runs through Conference and Eve
- nt Services
-LOCATION:Conference and Event Services\, TCNJ\, Ewing NJ
-DESCRIPTION:SCALE: MAJOR\n\nREFERENCE ENTRY\, not a scheduled event. Confer
- ence and Event Services states it supports 'external organizations seeking
-  to host events or conferences on our beautiful campus'. Rental fees: 'Fac
- ility rental fees vary depending on the space type and services required. 
- Once you submit an inquiry form\, our team will provide a customized estim
- ate.' Free visitor parking. Booking runs through the BookIT! system. Exter
- nal client contact: Melissa Gaynor\, gaynorm@tcnj.edu\, 609-771-3077.\n\nO
- UTREACH NOTE: CONFIRMED IN POLICY TEXT THIS PASS: the Student Involvement 
- Fair is 'exclusively open to recognized and Active RSOs'\, and 'standing w
- ith promotional materials or using another organization's table will resul
- t in the organization being promptly asked to leave'. There is no vendor o
- r sponsor tier on that event\, so Conference and Event Services and the Se
- p 23 career fair are the only two open doors. Community Fest sponsorship a
- lso remains open even though the vendor application closed Aug 20.\n\nSOUR
- CE: https://ces.tcnj.edu/plan-an-event/visiting-groups/inquiries/\n\n(Comp
- iled 2026-08-10. Verify before acting.)
-CATEGORIES:TCNJ\,MAJOR
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

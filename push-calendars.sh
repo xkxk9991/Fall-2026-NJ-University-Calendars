@@ -18,7 +18,7 @@ set -uo pipefail
 # keeps existing references working for anything that does have Desktop access.
 REPO="$HOME/fall-2026-calendars-repo"
 LOG="$HOME/Library/Logs/campus-calendars-push.log"
-EXPECTED_FILES=8
+EXPECTED_FILES=3
 
 mkdir -p "$(dirname "$LOG")"
 
